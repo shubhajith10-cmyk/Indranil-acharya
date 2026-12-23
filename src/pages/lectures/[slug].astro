@@ -26,7 +26,6 @@ const photos: Array<{ src: string; alt: string; caption?: string; credit?: strin
         <a href="/">Profile</a> &rsaquo; <a href="/lectures/">Invited Lectures</a> &rsaquo; <span>{lecture.title}</span>
       </nav>
 
-      <!-- Title-and-date banner when photos are absent, or featured photo gallery when present -->
       {photos.length === 0 ? (
         <div class="surface-card" style="background-color: var(--bottle-green); color: var(--pale-yellow); border-left: 6px solid var(--golden-yellow); margin-bottom: 1.5rem;">
           <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem;">
@@ -47,13 +46,37 @@ const photos: Array<{ src: string; alt: string; caption?: string; credit?: strin
               id="featuredLectureImg"
               src={photos[0].src}
               alt={photos[0].alt || lecture.title}
-              style="display: block; width: 100%; max-height: 480px; object-fit: contain; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+              width="960"
+              height="540"
+              style="display: block; width: 100%; max-height: 480px; object-fit: contain; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm); cursor: pointer;"
             />
-            {photos[0].caption && (
-              <figcaption style="margin-top: 0.5rem; font-size: 0.92rem;">{photos[0].caption}</figcaption>
-            )}
+            <figcaption style="margin-top: 0.65rem; font-size: 0.92rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
+              <span id="featuredCaption">
+                {photos[0].caption || lecture.title}
+                {photos[0].credit ? ` — ${photos[0].credit}` : ''}
+              </span>
+              <button type="button" class="btn btn-outline-light" id="enlargeLectureImgBtn">
+                Enlarge Image
+              </button>
+            </figcaption>
           </figure>
-          <h1 class="serif" style="font-size: clamp(1.65rem, 3.2vw, 2.45rem); color: var(--bottle-green); margin-top: 1rem;">
+
+          {photos.length > 1 && (
+            <div class="lec-thumbs" role="group" aria-label="Lecture Image Gallery" style="margin-top: 0.9rem;">
+              {photos.map((ph, idx) => (
+                <button
+                  type="button"
+                  class={`lec-thumb-btn ${idx === 0 ? 'active' : ''}`}
+                  data-photo-idx={idx}
+                  aria-label={`Show image ${idx + 1}: ${ph.alt || lecture.title}`}
+                >
+                  <img src={ph.src} alt="" width="160" height="90" />
+                </button>
+              ))}
+            </div>
+          )}
+
+          <h1 class="serif" style="font-size: clamp(1.65rem, 3.2vw, 2.45rem); color: var(--bottle-green); margin-top: 1.1rem;">
             {lecture.title}
           </h1>
         </div>
@@ -118,7 +141,65 @@ const photos: Array<{ src: string; alt: string; caption?: string; credit?: strin
     </div>
   </section>
 
+  {photos.length > 0 && (
+    <div class="modal-backdrop" id="lecLightbox" role="dialog" aria-modal="true" aria-labelledby="lecLightboxTitle">
+      <div class="modal-panel" style="width: min(920px, 100%);">
+        <div style="display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.75rem;">
+          <h2 id="lecLightboxTitle" class="serif" style="color: var(--bottle-green); font-size: 1.15rem;">
+            {lecture.title}
+          </h2>
+          <button type="button" class="btn btn-primary" id="lecLightboxClose">Close</button>
+        </div>
+
+        <img
+          id="lecLightboxImg"
+          src={photos[0].src}
+          alt={photos[0].alt || lecture.title}
+          style="display: block; width: 100%; height: auto; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+        />
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: 0.75rem;">
+          <span id="lecLightboxCaption" style="font-size: 0.92rem;">{photos[0].caption || ''}</span>
+          {photos.length > 1 && (
+            <div style="display: flex; gap: 0.5rem;">
+              <button type="button" class="btn btn-outline-light" id="lecPrevBtn">Previous</button>
+              <button type="button" class="btn btn-outline-light" id="lecNextBtn">Next</button>
+            </div>
+          )}
+        </div>
+      </div>
+    </div>
+  )}
+
   <style>
+    .lec-thumbs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .lec-thumb-btn {
+      padding: 2px;
+      border: 2px solid var(--antique-brass);
+      border-radius: var(--radius-sm);
+      background-color: var(--deep-pine);
+      cursor: pointer;
+      min-height: 44px;
+    }
+
+    .lec-thumb-btn.active {
+      border-color: var(--golden-yellow);
+      box-shadow: 0 0 0 2px var(--bottle-green);
+    }
+
+    .lec-thumb-btn img {
+      display: block;
+      width: 144px;
+      height: 81px;
+      object-fit: cover;
+      border-radius: 2px;
+    }
+
     .lec-dl {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -139,4 +220,78 @@ const photos: Array<{ src: string; alt: string; caption?: string; credit?: strin
       font-size: 0.98rem;
     }
   </style>
+
+  <script is:inline define:vars={{ photos }}>
+    window.__LEC_PHOTOS__ = photos;
+  </script>
+
+  <script>
+    const photosList = (window as any).__LEC_PHOTOS__ || [];
+    let currentIdx = 0;
+
+    const featuredImg = document.getElementById('featuredLectureImg') as HTMLImageElement | null;
+    const featuredCaption = document.getElementById('featuredCaption');
+    const thumbBtns = Array.from(document.querySelectorAll('.lec-thumb-btn')) as HTMLButtonElement[];
+
+    const lightbox = document.getElementById('lecLightbox');
+    const lbImg = document.getElementById('lecLightboxImg') as HTMLImageElement | null;
+    const lbCaption = document.getElementById('lecLightboxCaption');
+    const enlargeBtn = document.getElementById('enlargeLectureImgBtn');
+    const closeBtn = document.getElementById('lecLightboxClose');
+    const prevBtn = document.getElementById('lecPrevBtn');
+    const nextBtn = document.getElementById('lecNextBtn');
+
+    function showPhoto(idx: number) {
+      if (!photosList.length) return;
+      currentIdx = (idx + photosList.length) % photosList.length;
+      const p = photosList[currentIdx];
+      if (featuredImg) {
+        featuredImg.src = p.src;
+        featuredImg.alt = p.alt || '';
+      }
+      if (featuredCaption) {
+        featuredCaption.textContent = p.caption ? `${p.caption}${p.credit ? ` — ${p.credit}` : ''}` : '';
+      }
+      if (lbImg) {
+        lbImg.src = p.src;
+        lbImg.alt = p.alt || '';
+      }
+      if (lbCaption) {
+        lbCaption.textContent = p.caption || '';
+      }
+      thumbBtns.forEach((b, i) => b.classList.toggle('active', i === currentIdx));
+    }
+
+    thumbBtns.forEach((btn) => {
+      btn.addEventListener('click', () => showPhoto(Number(btn.dataset.photoIdx) || 0));
+    });
+
+    function openLightbox() {
+      showPhoto(currentIdx);
+      lightbox?.classList.add('open');
+      closeBtn?.focus();
+    }
+
+    function closeLightbox() {
+      lightbox?.classList.remove('open');
+      enlargeBtn?.focus();
+    }
+
+    enlargeBtn?.addEventListener('click', openLightbox);
+    featuredImg?.addEventListener('click', openLightbox);
+    closeBtn?.addEventListener('click', closeLightbox);
+    prevBtn?.addEventListener('click', () => showPhoto(currentIdx - 1));
+    nextBtn?.addEventListener('click', () => showPhoto(currentIdx + 1));
+
+    lightbox?.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!lightbox?.classList.contains('open')) return;
+      if (e.key === 'Escape') closeLightbox();
+      else if (e.key === 'ArrowLeft' && photosList.length > 1) showPhoto(currentIdx - 1);
+      else if (e.key === 'ArrowRight' && photosList.length > 1) showPhoto(currentIdx + 1);
+    });
+  </script>
 </BaseLayout>

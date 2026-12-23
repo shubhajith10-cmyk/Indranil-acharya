@@ -58,24 +58,39 @@ const levels = Array.from(
             data-text={`${l.title} ${l.organizer} ${l.venue} ${l.date} ${l.level || ''}`.toLowerCase()}
             data-level={l.level || ''}
           >
-            <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
-              {l.level && <span class="badge-pill">{l.level}</span>}
-              <span style="font-size: 0.88rem;">{l.date}</span>
-            </div>
-            <h2 class="record-title" style="margin-top: 0.35rem;">
-              <a href={`/lectures/${l.slug}/`}>{l.title}</a>
-            </h2>
-            <div class="record-meta">
-              <strong>Organized By:</strong> {l.organizer} &middot; <strong>Venue:</strong> {l.venue}
-            </div>
-            <div style="margin-top: 0.6rem;">
-              <a
-                class="btn btn-primary"
-                href={`/lectures/${l.slug}/`}
-                aria-label={`See More about ${l.title}`}
-              >
-                See More
-              </a>
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; align-items: start;">
+              {l.photos && l.photos.length > 0 && (
+                <a href={`/lectures/${l.slug}/`} style="flex-shrink: 0; display: block;">
+                  <img
+                    src={l.photos[0].src}
+                    alt={l.photos[0].alt || l.title}
+                    width="192"
+                    height="108"
+                    style="display: block; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+                  />
+                </a>
+              )}
+              <div style="flex: 1 1 260px;">
+                <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                  {l.level && <span class="badge-pill">{l.level}</span>}
+                  <span style="font-size: 0.88rem;">{l.date}</span>
+                </div>
+                <h2 class="record-title" style="margin-top: 0.35rem;">
+                  <a href={`/lectures/${l.slug}/`}>{l.title}</a>
+                </h2>
+                <div class="record-meta">
+                  <strong>Organized By:</strong> {l.organizer} &middot; <strong>Venue:</strong> {l.venue}
+                </div>
+                <div style="margin-top: 0.6rem;">
+                  <a
+                    class="btn btn-primary"
+                    href={`/lectures/${l.slug}/`}
+                    aria-label={`See More about ${l.title}`}
+                  >
+                    See More
+                  </a>
+                </div>
+              </div>
             </div>
           </article>
         ))}

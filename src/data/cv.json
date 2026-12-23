@@ -719,8 +719,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 1,
-      "cover": null,
-      "coverAlt": "Designed title card for A Review of Geographical Imaginations: Literature and the \"Spatial Turn\"",
+      "cover": "/images/books/book-01-a-review-of-geographical-imaginations-literature-and-the/cover.svg",
+      "coverAlt": "Demo cover image for A Review of Geographical Imaginations: Literature and the \"Spatial Turn\"",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [
@@ -742,8 +742,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 2,
-      "cover": null,
-      "coverAlt": "Designed title card for BHARATIYA BHASHA LOK SARVEKSHAN, PASCHIM BANGAL KI BHASHAEN",
+      "cover": "/images/books/book-02-bharatiya-bhasha-lok-sarvekshan-paschim-bangal-ki-bhasha/cover.svg",
+      "coverAlt": "Demo cover image for BHARATIYA BHASHA LOK SARVEKSHAN, PASCHIM BANGAL KI BHASHAEN",
       "buyLinks": [
         {
           "seller": "Amazon India",
@@ -771,8 +771,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 3,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 11",
+      "cover": "/images/books/book-03-janajati-darpan-volume-11/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 11",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -791,8 +791,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 4,
-      "cover": null,
-      "coverAlt": "Designed title card for Society, Culture and Indigenous Worldview of Lodha Sabar People",
+      "cover": "/images/books/book-04-society-culture-and-indigenous-worldview-of-lodha-sabar/cover.svg",
+      "coverAlt": "Demo cover image for Society, Culture and Indigenous Worldview of Lodha Sabar People",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -811,8 +811,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 5,
-      "cover": null,
-      "coverAlt": "Designed title card for Selected Writings of Anil Gharai: Dalit Literature from Bangla",
+      "cover": "/images/books/book-05-selected-writings-of-anil-gharai-dalit-literature-from-b/cover.svg",
+      "coverAlt": "Demo cover image for Selected Writings of Anil Gharai: Dalit Literature from Bangla",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -832,8 +832,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 6,
-      "cover": null,
-      "coverAlt": "Designed title card for Roots and Routes, vol.2: Writings from the Sunderbans",
+      "cover": "/images/books/book-06-roots-and-routes-vol-2-writings-from-the-sunderbans/cover.svg",
+      "coverAlt": "Demo cover image for Roots and Routes, vol.2: Writings from the Sunderbans",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -852,8 +852,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 7,
-      "cover": null,
-      "coverAlt": "Designed title card for The Almond Flowers and Other Stories: Bangla Dalit Stories of Anil Gharai",
+      "cover": "/images/books/book-07-the-almond-flowers-and-other-stories-bangla-dalit-storie/cover.svg",
+      "coverAlt": "Demo cover image for The Almond Flowers and Other Stories: Bangla Dalit Stories of Anil Gharai",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -872,8 +872,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 8,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 9",
+      "cover": "/images/books/book-08-janajati-darpan-volume-9/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 9",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -892,8 +892,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 9,
-      "cover": null,
-      "coverAlt": "Designed title card for Geographical Imaginations: Literature and the “Spatial Turn”",
+      "cover": "/images/books/book-09-geographical-imaginations-literature-and-the-spatial-tur/cover.svg",
+      "coverAlt": "Demo cover image for Geographical Imaginations: Literature and the “Spatial Turn”",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -912,8 +912,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 10,
-      "cover": null,
-      "coverAlt": "Designed title card for Mahatma Gandhi in Bangla",
+      "cover": "/images/books/book-10-mahatma-gandhi-in-bangla/cover.svg",
+      "coverAlt": "Demo cover image for Mahatma Gandhi in Bangla",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -932,8 +932,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 11,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 8",
+      "cover": "/images/books/book-11-janajati-darpan-volume-8/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 8",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -952,8 +952,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 12,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 7, ISBN 978-93-82158- 74-5",
+      "cover": "/images/books/book-12-janajati-darpan-volume-7-isbn-978-93-82158-74-5/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 7, ISBN 978-93-82158- 74-5",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -972,8 +972,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 13,
-      "cover": null,
-      "coverAlt": "Designed title card for Disaster, Holocaust and Dystopian Literature, ISBN 978-81-946799-3- 6",
+      "cover": "/images/books/book-13-disaster-holocaust-and-dystopian-literature-isbn-978-81/cover.svg",
+      "coverAlt": "Demo cover image for Disaster, Holocaust and Dystopian Literature, ISBN 978-81-946799-3- 6",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -992,8 +992,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 14,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 3 ISBN:978-81-932737- 8-4",
+      "cover": "/images/books/book-14-janajati-darpan-volume-3-isbn-978-81-932737-8-4/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 3 ISBN:978-81-932737- 8-4",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1012,8 +1012,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 15,
-      "cover": null,
-      "coverAlt": "Designed title card for The Languages of West Bengal; PLSI Vol.31, part-2,ISBN: 978-93- 5287-841-3",
+      "cover": "/images/books/book-15-the-languages-of-west-bengal-plsi-vol-31-part-2-isbn-978/cover.svg",
+      "coverAlt": "Demo cover image for The Languages of West Bengal; PLSI Vol.31, part-2,ISBN: 978-93- 5287-841-3",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1032,8 +1032,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 16,
-      "cover": null,
-      "coverAlt": "Designed title card for Revisiting Indigenous Identity in Santal Folktales: A Critical Study (by Arpita Raj)",
+      "cover": "/images/books/book-16-revisiting-indigenous-identity-in-santal-folktales-a-cri/cover.svg",
+      "coverAlt": "Demo cover image for Revisiting Indigenous Identity in Santal Folktales: A Critical Study (by Arpita Raj)",
       "buyLinks": [],
       "description": null,
       "sourceUrls": []
@@ -1051,8 +1051,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 17,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 2(ISBN:9788193273746)",
+      "cover": "/images/books/book-17-janajati-darpan-volume-2-isbn-9788193273746/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 2(ISBN:9788193273746)",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1071,8 +1071,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 18,
-      "cover": null,
-      "coverAlt": "Designed title card for Janajati Darpan volume 1(ISBN:978-81- 932737-4-6)",
+      "cover": "/images/books/book-18-janajati-darpan-volume-1-isbn-978-81-932737-4-6/cover.svg",
+      "coverAlt": "Demo cover image for Janajati Darpan volume 1(ISBN:978-81- 932737-4-6)",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1091,8 +1091,8 @@
       "status": "Published",
       "sourcePage": 5,
       "sourceOrder": 19,
-      "cover": null,
-      "coverAlt": "Designed title card for Smritibiloper Pore (After Amnesia by G.N. Devy)",
+      "cover": "/images/books/book-19-smritibiloper-pore-after-amnesia-by-g-n-devy/cover.svg",
+      "coverAlt": "Demo cover image for Smritibiloper Pore (After Amnesia by G.N. Devy)",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1111,8 +1111,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 20,
-      "cover": null,
-      "coverAlt": "Designed title card for Paschimbanger Bhasha (People's Linguistic Survey of India, Vol. 31, Part-3)",
+      "cover": "/images/books/book-20-paschimbanger-bhasha-people-s-linguistic-survey-of-india/cover.svg",
+      "coverAlt": "Demo cover image for Paschimbanger Bhasha (People's Linguistic Survey of India, Vol. 31, Part-3)",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1131,8 +1131,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 21,
-      "cover": null,
-      "coverAlt": "Designed title card for Listen to the Flames: Texts and Readings from the Margins",
+      "cover": "/images/books/book-21-listen-to-the-flames-texts-and-readings-from-the-margins/cover.svg",
+      "coverAlt": "Demo cover image for Listen to the Flames: Texts and Readings from the Margins",
       "buyLinks": [],
       "description": null,
       "sourceUrls": []
@@ -1150,8 +1150,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 22,
-      "cover": null,
-      "coverAlt": "Designed title card for Towards Social Change: Essays on Dalit Literature",
+      "cover": "/images/books/book-22-towards-social-change-essays-on-dalit-literature/cover.svg",
+      "coverAlt": "Demo cover image for Towards Social Change: Essays on Dalit Literature",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1170,8 +1170,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 23,
-      "cover": null,
-      "coverAlt": "Designed title card for Many Coloured Glass: A Compulsory English Textbook for V.U.",
+      "cover": "/images/books/book-23-many-coloured-glass-a-compulsory-english-textbook-for-v/cover.svg",
+      "coverAlt": "Demo cover image for Many Coloured Glass: A Compulsory English Textbook for V.U.",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1190,8 +1190,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 24,
-      "cover": null,
-      "coverAlt": "Designed title card for Survival and Other Stories: Dalit Bangla Fiction in Translation",
+      "cover": "/images/books/book-24-survival-and-other-stories-dalit-bangla-fiction-in-trans/cover.svg",
+      "coverAlt": "Demo cover image for Survival and Other Stories: Dalit Bangla Fiction in Translation",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1210,8 +1210,8 @@
       "status": "Published",
       "sourcePage": 6,
       "sourceOrder": 25,
-      "cover": null,
-      "coverAlt": "Designed title card for Beyond a Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot",
+      "cover": "/images/books/book-25-beyond-a-sense-of-belonging-race-class-and-gender-in-the/cover.svg",
+      "coverAlt": "Demo cover image for Beyond a Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1229,8 +1229,8 @@
       "status": "Forthcoming",
       "sourcePage": 1,
       "sourceOrder": 26,
-      "cover": null,
-      "coverAlt": "Designed title card for Tribal Languages of Eastern India",
+      "cover": "/images/books/book-f01-tribal-languages-of-eastern-india/cover.svg",
+      "coverAlt": "Demo cover image for Tribal Languages of Eastern India",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1248,8 +1248,8 @@
       "status": "Forthcoming",
       "sourcePage": 1,
       "sourceOrder": 27,
-      "cover": null,
-      "coverAlt": "Designed title card for Ananta Draghima: Anil Gharai",
+      "cover": "/images/books/book-f02-ananta-draghima-anil-gharai/cover.svg",
+      "coverAlt": "Demo cover image for Ananta Draghima: Anil Gharai",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1267,8 +1267,8 @@
       "status": "Forthcoming",
       "sourcePage": 1,
       "sourceOrder": 28,
-      "cover": null,
-      "coverAlt": "Designed title card for Selected Writings of Shyamali Haldar Naskar",
+      "cover": "/images/books/book-f03-selected-writings-of-shyamali-haldar-naskar/cover.svg",
+      "coverAlt": "Demo cover image for Selected Writings of Shyamali Haldar Naskar",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1286,8 +1286,8 @@
       "status": "Forthcoming",
       "sourcePage": 1,
       "sourceOrder": 29,
-      "cover": null,
-      "coverAlt": "Designed title card for Selected Plays of Raju Das",
+      "cover": "/images/books/book-f04-selected-plays-of-raju-das/cover.svg",
+      "coverAlt": "Demo cover image for Selected Plays of Raju Das",
       "buyLinks": [],
       "description": null,
       "sourceUrls": [],
@@ -1696,7 +1696,20 @@
       "date": "2026-06-10",
       "sourcePage": 9,
       "sourceOrder": 1,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-001-the-depiction-of-dalit-in-indian-literature/photo-1.svg",
+          "alt": "Demo lecture banner for The depiction of Dalit in Indian Literature",
+          "caption": "Demo Lecture Card — The depiction of Dalit in Indian Literature (2026-06-10)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-001-the-depiction-of-dalit-in-indian-literature/photo-2.svg",
+          "alt": "Demo venue card for The depiction of Dalit in Indian Literature",
+          "caption": "Demo Venue Card — Deutsch-Indische Gesellschaft Köln / Indo-German Society Cologne (Cologne, Germany)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "INTERNATIONAL",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128890"
@@ -1711,7 +1724,20 @@
       "date": "2026-06-08",
       "sourcePage": 9,
       "sourceOrder": 2,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-002-joseph-c-miller-memorial-lecture/photo-1.svg",
+          "alt": "Demo lecture banner for Joseph C. Miller Memorial Lecture",
+          "caption": "Demo Lecture Card — Joseph C. Miller Memorial Lecture (2026-06-08)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-002-joseph-c-miller-memorial-lecture/photo-2.svg",
+          "alt": "Demo venue card for Joseph C. Miller Memorial Lecture",
+          "caption": "Demo Venue Card — University of Bonn, Germany (University of Bonn, Germany)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "INTERNATIONAL",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128894"
@@ -1726,7 +1752,20 @@
       "date": "2026-04-13",
       "sourcePage": 9,
       "sourceOrder": 3,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-003-dialogues-in-dis-continuities/photo-1.svg",
+          "alt": "Demo lecture banner for Dialogues in (Dis)Continuities",
+          "caption": "Demo Lecture Card — Dialogues in (Dis)Continuities (2026-04-13)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-003-dialogues-in-dis-continuities/photo-2.svg",
+          "alt": "Demo venue card for Dialogues in (Dis)Continuities",
+          "caption": "Demo Venue Card — Department of English, Aliah University (Online)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "REGIONAL",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=130278"
@@ -1741,7 +1780,20 @@
       "date": "2026-03-12",
       "sourcePage": 9,
       "sourceOrder": 4,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-004-indian-knowledge-system-iks-and-its-impact-on-innovation/photo-1.svg",
+          "alt": "Demo lecture banner for INDIAN KNOWLEDGE SYSTEM (IKS) AND ITS IMPACT ON INNOVATION, ENTREPRENEURSHIP AND TECHNOLOGY DEVELOPMENT (IKS-IIETD-2026",
+          "caption": "Demo Lecture Card — INDIAN KNOWLEDGE SYSTEM (IKS) AND ITS IMPACT ON INNOVATION, ENTREPRENEURSHIP AND TECHNOLOGY DEVELOPMENT (IKS-IIETD-2026 (2026-03-12)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-004-indian-knowledge-system-iks-and-its-impact-on-innovation/photo-2.svg",
+          "alt": "Demo venue card for INDIAN KNOWLEDGE SYSTEM (IKS) AND ITS IMPACT ON INNOVATION, ENTREPRENEURSHIP AND TECHNOLOGY DEVELOPMENT (IKS-IIETD-2026",
+          "caption": "Demo Venue Card — NALBARI COLLEGE, ASSAM (NALBARI COLLEGE)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "NATIONAL"
     },
@@ -1755,7 +1807,20 @@
       "date": "2026-02-06",
       "sourcePage": 9,
       "sourceOrder": 5,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-005-viksit-bharat-2047-accelerating-nation-building-through/photo-1.svg",
+          "alt": "Demo lecture banner for Viksit Bharat@2047: Accelerating Nation- Building through Inclusive Education and Literature",
+          "caption": "Demo Lecture Card — Viksit Bharat@2047: Accelerating Nation- Building through Inclusive Education and Literature (2026-02-06)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-005-viksit-bharat-2047-accelerating-nation-building-through/photo-2.svg",
+          "alt": "Demo venue card for Viksit Bharat@2047: Accelerating Nation- Building through Inclusive Education and Literature",
+          "caption": "Demo Venue Card — Tamralipta Mahavidyalaya (Department of English and Education of Tamralipta Mahavidyalaya)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "STATE",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128413"
@@ -1770,7 +1835,20 @@
       "date": "2026-01-30",
       "sourcePage": 9,
       "sourceOrder": 6,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-006-tusu-machhani-and-other-kudmali-folk-songs/photo-1.svg",
+          "alt": "Demo lecture banner for Tusu, Machhani, and other Kudmali Folk Songs",
+          "caption": "Demo Lecture Card — Tusu, Machhani, and other Kudmali Folk Songs (2026-01-30)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-006-tusu-machhani-and-other-kudmali-folk-songs/photo-2.svg",
+          "alt": "Demo venue card for Tusu, Machhani, and other Kudmali Folk Songs",
+          "caption": "Demo Venue Card — Sidho, Kanho Birsa University, Purulia (Department of Kudmali, Sidho, Kanho Birsa University, Purulia)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "REGIONAL",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128524"
@@ -1785,7 +1863,20 @@
       "date": "2026-01-24",
       "sourcePage": 9,
       "sourceOrder": 7,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-007-challenges-and-politics-of-multilingual-translation-in-t/photo-1.svg",
+          "alt": "Demo lecture banner for CHALLENGES AND POLITICS OF MULTILINGUAL TRANSLATION IN THE CONTEXT OF EASTERN INDIA: INDIGENOUS PERSPECTIVES",
+          "caption": "Demo Lecture Card — CHALLENGES AND POLITICS OF MULTILINGUAL TRANSLATION IN THE CONTEXT OF EASTERN INDIA: INDIGENOUS PERSPECTIVES (2026-01-24)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-007-challenges-and-politics-of-multilingual-translation-in-t/photo-2.svg",
+          "alt": "Demo venue card for CHALLENGES AND POLITICS OF MULTILINGUAL TRANSLATION IN THE CONTEXT OF EASTERN INDIA: INDIGENOUS PERSPECTIVES",
+          "caption": "Demo Venue Card — SOUTH ASIAN EXCHANGES INTERNATIONAL CONFERENCE (ZOOM ONLINE MEETING)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "INTERNATIONAL",
       "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128655"
@@ -1800,7 +1891,20 @@
       "date": "2026-01-13",
       "sourcePage": 9,
       "sourceOrder": 8,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-008-aestheticism-in-art-and-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Aestheticism in Art and Literature",
+          "caption": "Demo Lecture Card — Aestheticism in Art and Literature (2026-01-13)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-008-aestheticism-in-art-and-literature/photo-2.svg",
+          "alt": "Demo venue card for Aestheticism in Art and Literature",
+          "caption": "Demo Venue Card — Midnapore College (Midnapore College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null,
       "level": "REGIONAL"
     },
@@ -1814,7 +1918,20 @@
       "date": "Dec 3 2025",
       "sourcePage": 9,
       "sourceOrder": 9,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-009-endangered-languages-and-cultures-of-eastern-india-an-in/photo-1.svg",
+          "alt": "Demo lecture banner for Endangered Languages and Cultures of Eastern India: An Inquest",
+          "caption": "Demo Lecture Card — Endangered Languages and Cultures of Eastern India: An Inquest (Dec 3 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-009-endangered-languages-and-cultures-of-eastern-india-an-in/photo-2.svg",
+          "alt": "Demo venue card for Endangered Languages and Cultures of Eastern India: An Inquest",
+          "caption": "Demo Venue Card — Vidyasagar University (B.N.Sasmal Hall)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1827,7 +1944,20 @@
       "date": "Nov 28 2025",
       "sourcePage": 9,
       "sourceOrder": 10,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-010-online-refresher-course-on-literary-studies-at-the-cross/photo-1.svg",
+          "alt": "Demo lecture banner for Online Refresher Course on Literary Studies at the Crossroads",
+          "caption": "Demo Lecture Card — Online Refresher Course on Literary Studies at the Crossroads (Nov 28 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-010-online-refresher-course-on-literary-studies-at-the-cross/photo-2.svg",
+          "alt": "Demo venue card for Online Refresher Course on Literary Studies at the Crossroads",
+          "caption": "Demo Venue Card — University of Calcutta (Google Meet)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1840,7 +1970,20 @@
       "date": "Nov 21 2025",
       "sourcePage": 9,
       "sourceOrder": 11,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-011-ramananda-college/photo-1.svg",
+          "alt": "Demo lecture banner for Ramananda College",
+          "caption": "Demo Lecture Card — Ramananda College (Nov 21 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-011-ramananda-college/photo-2.svg",
+          "alt": "Demo venue card for Ramananda College",
+          "caption": "Demo Venue Card — Ramananda College (Department of English, Ramananda College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1853,7 +1996,20 @@
       "date": "Sep 4 2025",
       "sourcePage": 9,
       "sourceOrder": 12,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-012-the-field-as-text-ethnographic-and-empirical-methods-in/photo-1.svg",
+          "alt": "Demo lecture banner for The Field as Text: Ethnographic and Empirical Methods in English Studies",
+          "caption": "Demo Lecture Card — The Field as Text: Ethnographic and Empirical Methods in English Studies (Sep 4 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-012-the-field-as-text-ethnographic-and-empirical-methods-in/photo-2.svg",
+          "alt": "Demo venue card for The Field as Text: Ethnographic and Empirical Methods in English Studies",
+          "caption": "Demo Venue Card — Rama Devi Women's University, Bhubaneswar (Department of English, Rama Devi Women's University, Bhubaneswar)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1866,7 +2022,20 @@
       "date": "Jul 25 2025",
       "sourcePage": 9,
       "sourceOrder": 13,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-013-biographies-histories-narratives-subjects/photo-1.svg",
+          "alt": "Demo lecture banner for Biographies: Histories, Narratives, Subjects",
+          "caption": "Demo Lecture Card — Biographies: Histories, Narratives, Subjects (Jul 25 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-013-biographies-histories-narratives-subjects/photo-2.svg",
+          "alt": "Demo venue card for Biographies: Histories, Narratives, Subjects",
+          "caption": "Demo Venue Card — Dharanidhar University (South Campus of Dharanidhar University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1879,7 +2048,20 @@
       "date": "Apr 29 2025",
       "sourcePage": 9,
       "sourceOrder": 14,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-014-different-endangered-folk-cultures-and-traditions-of-nor/photo-1.svg",
+          "alt": "Demo lecture banner for Different Endangered Folk-cultures and Traditions of (northern) West Bengal",
+          "caption": "Demo Lecture Card — Different Endangered Folk-cultures and Traditions of (northern) West Bengal (Apr 29 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-014-different-endangered-folk-cultures-and-traditions-of-nor/photo-2.svg",
+          "alt": "Demo venue card for Different Endangered Folk-cultures and Traditions of (northern) West Bengal",
+          "caption": "Demo Venue Card — Department of English, Raiganj University (Department of English)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1892,7 +2074,20 @@
       "date": "Apr 9 2025",
       "sourcePage": 9,
       "sourceOrder": 15,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-015-exploring-sustainability-literary-environmentalism-and-e/photo-1.svg",
+          "alt": "Demo lecture banner for Exploring Sustainability, Literary Environmentalism And Ecological Ethics In Indian Sub-Continental Studies",
+          "caption": "Demo Lecture Card — Exploring Sustainability, Literary Environmentalism And Ecological Ethics In Indian Sub-Continental Studies (Apr 9 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-015-exploring-sustainability-literary-environmentalism-and-e/photo-2.svg",
+          "alt": "Demo venue card for Exploring Sustainability, Literary Environmentalism And Ecological Ethics In Indian Sub-Continental Studies",
+          "caption": "Demo Venue Card — Deshbandhu College (Conference Hall, Science Block)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1905,7 +2100,20 @@
       "date": "Mar 29 2025",
       "sourcePage": 9,
       "sourceOrder": 16,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-016-indian-drama-society-culture-tradition-and-heritage/photo-1.svg",
+          "alt": "Demo lecture banner for Indian Drama: Society-Culture, Tradition and Heritage",
+          "caption": "Demo Lecture Card — Indian Drama: Society-Culture, Tradition and Heritage (Mar 29 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-016-indian-drama-society-culture-tradition-and-heritage/photo-2.svg",
+          "alt": "Demo venue card for Indian Drama: Society-Culture, Tradition and Heritage",
+          "caption": "Demo Venue Card — Ateswartala Sansktitika Manch, Department of Bengali, Vidyasagar University, Jana Sanskriti, Centre for the Theatre of the Oppressed (Ateswartala Sansktitika Manch)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1918,7 +2126,20 @@
       "date": "Mar 26 2025",
       "sourcePage": 9,
       "sourceOrder": 17,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-017-envisioning-janjatiya-gaurav-the-legacy-of-birsa-munda-a/photo-1.svg",
+          "alt": "Demo lecture banner for Envisioning Janjatiya Gaurav: The Legacy of Birsa Munda and the Decolonisation of 'Global' Indigenous Studies",
+          "caption": "Demo Lecture Card — Envisioning Janjatiya Gaurav: The Legacy of Birsa Munda and the Decolonisation of 'Global' Indigenous Studies (Mar 26 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-017-envisioning-janjatiya-gaurav-the-legacy-of-birsa-munda-a/photo-2.svg",
+          "alt": "Demo venue card for Envisioning Janjatiya Gaurav: The Legacy of Birsa Munda and the Decolonisation of 'Global' Indigenous Studies",
+          "caption": "Demo Venue Card — Durgapur Women's College (College Auditorium)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1931,7 +2152,20 @@
       "date": "Feb 21 2025",
       "sourcePage": 9,
       "sourceOrder": 18,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-018-linguistic-diversity-identity-and-inclusivity-cultural-s/photo-1.svg",
+          "alt": "Demo lecture banner for Linguistic Diversity, Identity, and Inclusivity: Cultural Significance of Mother Tongues",
+          "caption": "Demo Lecture Card — Linguistic Diversity, Identity, and Inclusivity: Cultural Significance of Mother Tongues (Feb 21 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-018-linguistic-diversity-identity-and-inclusivity-cultural-s/photo-2.svg",
+          "alt": "Demo venue card for Linguistic Diversity, Identity, and Inclusivity: Cultural Significance of Mother Tongues",
+          "caption": "Demo Venue Card — Bhatter College, Datan (Bhatter College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1944,7 +2178,20 @@
       "date": "Feb 7 2025",
       "sourcePage": 9,
       "sourceOrder": 19,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-019-national-youth-day/photo-1.svg",
+          "alt": "Demo lecture banner for National Youth Day",
+          "caption": "Demo Lecture Card — National Youth Day (Feb 7 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-019-national-youth-day/photo-2.svg",
+          "alt": "Demo venue card for National Youth Day",
+          "caption": "Demo Venue Card — Department of English, S.R. Fatepuria College (Conference Hall)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1957,7 +2204,20 @@
       "date": "Jan 28 2025",
       "sourcePage": 9,
       "sourceOrder": 20,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-020-reviving-and-reimagining-indigenous-knowledge-traditions/photo-1.svg",
+          "alt": "Demo lecture banner for Reviving and Reimagining Indigenous Knowledge Traditions in Contemporary Discourses",
+          "caption": "Demo Lecture Card — Reviving and Reimagining Indigenous Knowledge Traditions in Contemporary Discourses (Jan 28 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-020-reviving-and-reimagining-indigenous-knowledge-traditions/photo-2.svg",
+          "alt": "Demo venue card for Reviving and Reimagining Indigenous Knowledge Traditions in Contemporary Discourses",
+          "caption": "Demo Venue Card — Rajiv Gandhi University, Arunachal Pradesh (Rajiv Gandhi University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1970,7 +2230,20 @@
       "date": "Jan 23 2025",
       "sourcePage": 9,
       "sourceOrder": 21,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-021-world-of-folk-narratives-universality-varieties-and-meth/photo-1.svg",
+          "alt": "Demo lecture banner for World of Folk Narratives: Universality, Varieties and Methodology",
+          "caption": "Demo Lecture Card — World of Folk Narratives: Universality, Varieties and Methodology (Jan 23 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-021-world-of-folk-narratives-universality-varieties-and-meth/photo-2.svg",
+          "alt": "Demo venue card for World of Folk Narratives: Universality, Varieties and Methodology",
+          "caption": "Demo Venue Card — The Asiatic Society, Kolkata (Vidyasagar Hall, The Asiatic Society)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1983,7 +2256,20 @@
       "date": "Jan 15 2025",
       "sourcePage": 9,
       "sourceOrder": 22,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-022-national-youth-day/photo-1.svg",
+          "alt": "Demo lecture banner for National Youth Day",
+          "caption": "Demo Lecture Card — National Youth Day (Jan 15 2025)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-022-national-youth-day/photo-2.svg",
+          "alt": "Demo venue card for National Youth Day",
+          "caption": "Demo Venue Card — NSS unit of K.D. College of Commerce & General Studies (K.D. College of Commerce and General Studies)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -1996,7 +2282,20 @@
       "date": "Aug 8 2024",
       "sourcePage": 9,
       "sourceOrder": 23,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-023-importance-of-field-based-research-in-english-studies/photo-1.svg",
+          "alt": "Demo lecture banner for Importance of Field based Research in English Studies",
+          "caption": "Demo Lecture Card — Importance of Field based Research in English Studies (Aug 8 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-023-importance-of-field-based-research-in-english-studies/photo-2.svg",
+          "alt": "Demo venue card for Importance of Field based Research in English Studies",
+          "caption": "Demo Venue Card — Department of English, SBSS Mahavidyalaya (Goaltore)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2009,7 +2308,20 @@
       "date": "Aug 3 2024",
       "sourcePage": 9,
       "sourceOrder": 24,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-024-translation-of-dalit-and-tribal-literature-problems-and/photo-1.svg",
+          "alt": "Demo lecture banner for Translation of Dalit and Tribal Literature: Problems and Prospects",
+          "caption": "Demo Lecture Card — Translation of Dalit and Tribal Literature: Problems and Prospects (Aug 3 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-024-translation-of-dalit-and-tribal-literature-problems-and/photo-2.svg",
+          "alt": "Demo venue card for Translation of Dalit and Tribal Literature: Problems and Prospects",
+          "caption": "Demo Venue Card — Ramakrishna Mission Residential College Narendrapur (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2022,7 +2334,20 @@
       "date": "Jul 17 2024",
       "sourcePage": 9,
       "sourceOrder": 25,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-025-translating-dalit-and-tribal-literature-of-eastern-india/photo-1.svg",
+          "alt": "Demo lecture banner for Translating Dalit and Tribal Literature of Eastern India: Problems and Prospects",
+          "caption": "Demo Lecture Card — Translating Dalit and Tribal Literature of Eastern India: Problems and Prospects (Jul 17 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-025-translating-dalit-and-tribal-literature-of-eastern-india/photo-2.svg",
+          "alt": "Demo venue card for Translating Dalit and Tribal Literature of Eastern India: Problems and Prospects",
+          "caption": "Demo Venue Card — Shri Shikshayatan College, Kolkata (Google Meet platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2035,7 +2360,20 @@
       "date": "Jul 5 2024",
       "sourcePage": 9,
       "sourceOrder": 26,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-026-translation-as-a-skill-and-art/photo-1.svg",
+          "alt": "Demo lecture banner for Translation as a Skill and Art",
+          "caption": "Demo Lecture Card — Translation as a Skill and Art (Jul 5 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-026-translation-as-a-skill-and-art/photo-2.svg",
+          "alt": "Demo venue card for Translation as a Skill and Art",
+          "caption": "Demo Venue Card — CENTIL, Department of Comparative Literature, Jadavpur University (Department of Comparative Literature, Jadavpur University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2048,7 +2386,20 @@
       "date": "Jun 28 2024",
       "sourcePage": 10,
       "sourceOrder": 27,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-027-documentation-and-preservation-of-cultural-performance-t/photo-1.svg",
+          "alt": "Demo lecture banner for Documentation and Preservation of Cultural Performance Texts",
+          "caption": "Demo Lecture Card — Documentation and Preservation of Cultural Performance Texts (Jun 28 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-027-documentation-and-preservation-of-cultural-performance-t/photo-2.svg",
+          "alt": "Demo venue card for Documentation and Preservation of Cultural Performance Texts",
+          "caption": "Demo Venue Card — Narajole Raj College, One Day Workshop on Documentation of Cultural Texts (Smart Auditorium, Narajole Raj College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2061,7 +2412,20 @@
       "date": "May 30 2024",
       "sourcePage": 10,
       "sourceOrder": 28,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-028-spoken-english-and-personality-development/photo-1.svg",
+          "alt": "Demo lecture banner for Spoken English and Personality Development",
+          "caption": "Demo Lecture Card — Spoken English and Personality Development (May 30 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-028-spoken-english-and-personality-development/photo-2.svg",
+          "alt": "Demo venue card for Spoken English and Personality Development",
+          "caption": "Demo Venue Card — Department of Sociology (Aninda Basu Roy Memorial Hall, V.U.)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2074,7 +2438,20 @@
       "date": "May 5 2024",
       "sourcePage": 10,
       "sourceOrder": 29,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-029-crisis-of-folk-performance-traditions-in-bengal/photo-1.svg",
+          "alt": "Demo lecture banner for Crisis of Folk Performance Traditions in Bengal",
+          "caption": "Demo Lecture Card — Crisis of Folk Performance Traditions in Bengal (May 5 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-029-crisis-of-folk-performance-traditions-in-bengal/photo-2.svg",
+          "alt": "Demo venue card for Crisis of Folk Performance Traditions in Bengal",
+          "caption": "Demo Venue Card — Bangiya Sahitya Samskriti Parishad, Dhaka, Bangladesh (Bangladesh Shilpakala Academy, Dhaka)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2087,7 +2464,20 @@
       "date": "Apr 19 2024",
       "sourcePage": 10,
       "sourceOrder": 30,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-030-dr-b-r-ambedkar-and-the-dalit-literary-movement/photo-1.svg",
+          "alt": "Demo lecture banner for Dr B. R. Ambedkar and the Dalit Literary Movement",
+          "caption": "Demo Lecture Card — Dr B. R. Ambedkar and the Dalit Literary Movement (Apr 19 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-030-dr-b-r-ambedkar-and-the-dalit-literary-movement/photo-2.svg",
+          "alt": "Demo venue card for Dr B. R. Ambedkar and the Dalit Literary Movement",
+          "caption": "Demo Venue Card — Department of Anthropology, University of Calcutta (Iyer Hall, Ballygunge Science College, University of Calcutta)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2100,7 +2490,20 @@
       "date": "Apr 5 2024",
       "sourcePage": 10,
       "sourceOrder": 31,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-031-endangered-languages-and-cultures-of-eastern-india/photo-1.svg",
+          "alt": "Demo lecture banner for ENDANGERED LANGUAGES AND CULTURES OF EASTERN INDIA",
+          "caption": "Demo Lecture Card — ENDANGERED LANGUAGES AND CULTURES OF EASTERN INDIA (Apr 5 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-031-endangered-languages-and-cultures-of-eastern-india/photo-2.svg",
+          "alt": "Demo venue card for ENDANGERED LANGUAGES AND CULTURES OF EASTERN INDIA",
+          "caption": "Demo Venue Card — Ramakrishna Mission Institute of Culture, Golpark (Ramakrishna Mission Institute of Culture, Golpark)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2113,7 +2516,20 @@
       "date": "Apr 2 2024",
       "sourcePage": 10,
       "sourceOrder": 32,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-032-representation-of-disaster-in-the-poetry-of-select-india/photo-1.svg",
+          "alt": "Demo lecture banner for Representation of Disaster in the Poetry of Select Indian Indigenous Languages",
+          "caption": "Demo Lecture Card — Representation of Disaster in the Poetry of Select Indian Indigenous Languages (Apr 2 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-032-representation-of-disaster-in-the-poetry-of-select-india/photo-2.svg",
+          "alt": "Demo venue card for Representation of Disaster in the Poetry of Select Indian Indigenous Languages",
+          "caption": "Demo Venue Card — Department of English, Bodoland University (Department of English, Bodoland University, Kokrajhar, Assam)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2126,7 +2542,20 @@
       "date": "Mar 22 2024",
       "sourcePage": 10,
       "sourceOrder": 33,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-033-translating-tribal-literature-of-eastern-india-problems/photo-1.svg",
+          "alt": "Demo lecture banner for Translating Tribal Literature of Eastern India: Problems and Prospects",
+          "caption": "Demo Lecture Card — Translating Tribal Literature of Eastern India: Problems and Prospects (Mar 22 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-033-translating-tribal-literature-of-eastern-india-problems/photo-2.svg",
+          "alt": "Demo venue card for Translating Tribal Literature of Eastern India: Problems and Prospects",
+          "caption": "Demo Venue Card — Department of Comparative Indian, Language and Literature, University of Calcutta (University of Calcutta)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2139,7 +2568,20 @@
       "date": "Mar 22 2024",
       "sourcePage": 10,
       "sourceOrder": 34,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-034-history-of-translation-of-tribal-literature-in-india-pro/photo-1.svg",
+          "alt": "Demo lecture banner for History of Translation of Tribal Literature in India: Problems and Prospects",
+          "caption": "Demo Lecture Card — History of Translation of Tribal Literature in India: Problems and Prospects (Mar 22 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-034-history-of-translation-of-tribal-literature-in-india-pro/photo-2.svg",
+          "alt": "Demo venue card for History of Translation of Tribal Literature in India: Problems and Prospects",
+          "caption": "Demo Venue Card — Department of Comparative Indian Languages and Literature, University of Calcutta (Department of Comparative Indian Languages and Literature, University of Calcutta)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2152,7 +2594,20 @@
       "date": "Mar 20 2024",
       "sourcePage": 10,
       "sourceOrder": 35,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-035-eco-consciousness-and-indigeneity-a-study-of-select-trib/photo-1.svg",
+          "alt": "Demo lecture banner for Eco-consciousness and Indigeneity: A Study of Select Tribal Communities in Eastern India",
+          "caption": "Demo Lecture Card — Eco-consciousness and Indigeneity: A Study of Select Tribal Communities in Eastern India (Mar 20 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-035-eco-consciousness-and-indigeneity-a-study-of-select-trib/photo-2.svg",
+          "alt": "Demo venue card for Eco-consciousness and Indigeneity: A Study of Select Tribal Communities in Eastern India",
+          "caption": "Demo Venue Card — Department of Humanities (English), Midnapore City College (Department of Humanities (English), Midnapore City College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2165,7 +2620,20 @@
       "date": "Mar 20 2024",
       "sourcePage": 10,
       "sourceOrder": 36,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-036-decolonising-nature-literary-contexts/photo-1.svg",
+          "alt": "Demo lecture banner for Decolonising Nature: Literary Contexts",
+          "caption": "Demo Lecture Card — Decolonising Nature: Literary Contexts (Mar 20 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-036-decolonising-nature-literary-contexts/photo-2.svg",
+          "alt": "Demo venue card for Decolonising Nature: Literary Contexts",
+          "caption": "Demo Venue Card — Department of Humanities (English), Midnapore City College (Midnapore City College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2178,7 +2646,20 @@
       "date": "Mar 10 2024",
       "sourcePage": 10,
       "sourceOrder": 37,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-037-revisiting-indian-indigenous-literature-in-translation-a/photo-1.svg",
+          "alt": "Demo lecture banner for Revisiting Indian Indigenous Literature in Translation: A Study in the Context of Endangerment",
+          "caption": "Demo Lecture Card — Revisiting Indian Indigenous Literature in Translation: A Study in the Context of Endangerment (Mar 10 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-037-revisiting-indian-indigenous-literature-in-translation-a/photo-2.svg",
+          "alt": "Demo venue card for Revisiting Indian Indigenous Literature in Translation: A Study in the Context of Endangerment",
+          "caption": "Demo Venue Card — Journal of South Asian Exchanges (Online Platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2191,7 +2672,20 @@
       "date": "Feb 5 2024",
       "sourcePage": 10,
       "sourceOrder": 38,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-038-rc-in-modern-indian-languages/photo-1.svg",
+          "alt": "Demo lecture banner for RC in Modern Indian Languages",
+          "caption": "Demo Lecture Card — RC in Modern Indian Languages (Feb 5 2024)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-038-rc-in-modern-indian-languages/photo-2.svg",
+          "alt": "Demo venue card for RC in Modern Indian Languages",
+          "caption": "Demo Venue Card — The University of Burdwan (Online Platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2204,7 +2698,20 @@
       "date": "Aug 11 2023",
       "sourcePage": 10,
       "sourceOrder": 39,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-039-anthropology-of-literature-negotiating-cultural-paradigm/photo-1.svg",
+          "alt": "Demo lecture banner for Anthropology of Literature: Negotiating Cultural Paradigms",
+          "caption": "Demo Lecture Card — Anthropology of Literature: Negotiating Cultural Paradigms (Aug 11 2023)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-039-anthropology-of-literature-negotiating-cultural-paradigm/photo-2.svg",
+          "alt": "Demo venue card for Anthropology of Literature: Negotiating Cultural Paradigms",
+          "caption": "Demo Venue Card — United Indian Anthropology Forum (UIAF) for World Anthropology Congress, 2023 (Kalinga Institute of Social Sciences (KISS))",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2217,7 +2724,20 @@
       "date": "Aug 3 2023",
       "sourcePage": 10,
       "sourceOrder": 40,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-040-translation-of-bhasha-literature-some-reflections/photo-1.svg",
+          "alt": "Demo lecture banner for Translation of Bhasha Literature: Some Reflections",
+          "caption": "Demo Lecture Card — Translation of Bhasha Literature: Some Reflections (Aug 3 2023)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-040-translation-of-bhasha-literature-some-reflections/photo-2.svg",
+          "alt": "Demo venue card for Translation of Bhasha Literature: Some Reflections",
+          "caption": "Demo Venue Card — Centre for Translation for Indian Literatures, Department of Comparative Literature, Jadavpur University (Online Platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2230,7 +2750,20 @@
       "date": "Jul 15 2023",
       "sourcePage": 10,
       "sourceOrder": 41,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-041-new-trends-in-literary-studies-a-study-of-the-dnt-litera/photo-1.svg",
+          "alt": "Demo lecture banner for New Trends in Literary Studies: A Study of the DNT Literature of India",
+          "caption": "Demo Lecture Card — New Trends in Literary Studies: A Study of the DNT Literature of India (Jul 15 2023)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-041-new-trends-in-literary-studies-a-study-of-the-dnt-litera/photo-2.svg",
+          "alt": "Demo venue card for New Trends in Literary Studies: A Study of the DNT Literature of India",
+          "caption": "Demo Venue Card — UGC HRDC, Banaras Hindu University (Online Platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2243,7 +2776,20 @@
       "date": "Apr 26 2023",
       "sourcePage": 10,
       "sourceOrder": 42,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-042-endangered-indigenous-languages-of-south-asia-with-speci/photo-1.svg",
+          "alt": "Demo lecture banner for Endangered Indigenous Languages of South Asia with special reference to the Indian Situation",
+          "caption": "Demo Lecture Card — Endangered Indigenous Languages of South Asia with special reference to the Indian Situation (Apr 26 2023)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-042-endangered-indigenous-languages-of-south-asia-with-speci/photo-2.svg",
+          "alt": "Demo venue card for Endangered Indigenous Languages of South Asia with special reference to the Indian Situation",
+          "caption": "Demo Venue Card — Department of English, University of Gour Banga (Department of English, University of Gour Banga, Malda, West Bengal)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2256,7 +2802,20 @@
       "date": "Apr 22 2023",
       "sourcePage": 10,
       "sourceOrder": 43,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-043-identity-in-lodha-sabar-and-kharia-sabar-folk-narratives/photo-1.svg",
+          "alt": "Demo lecture banner for Identity in Lodha Sabar and Kharia Sabar Folk Narratives",
+          "caption": "Demo Lecture Card — Identity in Lodha Sabar and Kharia Sabar Folk Narratives (Apr 22 2023)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-043-identity-in-lodha-sabar-and-kharia-sabar-folk-narratives/photo-2.svg",
+          "alt": "Demo venue card for Identity in Lodha Sabar and Kharia Sabar Folk Narratives",
+          "caption": "Demo Venue Card — Central Sahitya Akademi and Odisha Sahitya Akademi (Odisha Sahitya Akademi, Bhubaneswar)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2269,7 +2828,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 44,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-044-english-studies-and-the-question-of-interdisciplinarity/photo-1.svg",
+          "alt": "Demo lecture banner for English Studies and the Question of Interdisciplinarity: A Study of Ethnographic Methods",
+          "caption": "Demo Lecture Card — English Studies and the Question of Interdisciplinarity: A Study of Ethnographic Methods (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-044-english-studies-and-the-question-of-interdisciplinarity/photo-2.svg",
+          "alt": "Demo venue card for English Studies and the Question of Interdisciplinarity: A Study of Ethnographic Methods",
+          "caption": "Demo Venue Card — Department of Comparative Literature under the aegis of UGC HRDC, Jadavpur University, 08.01.2021, refresher course (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2282,7 +2854,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 45,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-045-indigenous-literatures-of-australia-and-india-a-comparat/photo-1.svg",
+          "alt": "Demo lecture banner for Indigenous Literatures of Australia and India: A Comparatist Perspective in the Context of Endangerment, 22 January 2021",
+          "caption": "Demo Lecture Card — Indigenous Literatures of Australia and India: A Comparatist Perspective in the Context of Endangerment, 22 January 2021 (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-045-indigenous-literatures-of-australia-and-india-a-comparat/photo-2.svg",
+          "alt": "Demo venue card for Indigenous Literatures of Australia and India: A Comparatist Perspective in the Context of Endangerment, 22 January 2021",
+          "caption": "Demo Venue Card — Calcutta Comparatists 1919, the University of Calcutta (Streamyard online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2295,7 +2880,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 46,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-046-comparative-literary-study-of-indigenous-languages-in-th/photo-1.svg",
+          "alt": "Demo lecture banner for Comparative Literary Study of Indigenous Languages in the context of Endangerment",
+          "caption": "Demo Lecture Card — Comparative Literary Study of Indigenous Languages in the context of Endangerment (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-046-comparative-literary-study-of-indigenous-languages-in-th/photo-2.svg",
+          "alt": "Demo venue card for Comparative Literary Study of Indigenous Languages in the context of Endangerment",
+          "caption": "Demo Venue Card — UGC Refresher Course organised by the Department of Comparative Literature, University of Calcutta, 13 March 2021 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2308,7 +2906,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 47,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-047-promotion-of-tribal-languages-and-scripts-academic-persp/photo-1.svg",
+          "alt": "Demo lecture banner for Promotion of Tribal Languages and Scripts- Academic Perspective",
+          "caption": "Demo Lecture Card — Promotion of Tribal Languages and Scripts- Academic Perspective (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-047-promotion-of-tribal-languages-and-scripts-academic-persp/photo-2.svg",
+          "alt": "Demo venue card for Promotion of Tribal Languages and Scripts- Academic Perspective",
+          "caption": "Demo Venue Card — Tata Metaliks Limited, Regional Samvaad, 31st March, 2021 (Streamyard online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2321,7 +2932,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 48,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-048-aesthetics-of-dalit-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Aesthetics of Dalit Literature",
+          "caption": "Demo Lecture Card — Aesthetics of Dalit Literature (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-048-aesthetics-of-dalit-literature/photo-2.svg",
+          "alt": "Demo venue card for Aesthetics of Dalit Literature",
+          "caption": "Demo Venue Card — Department of English, Jadavpur University, 7&8 April, 2021 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2334,7 +2958,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 49,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-049-literature-from-the-margins-an-indian-indigenous-context/photo-1.svg",
+          "alt": "Demo lecture banner for Literature from the margins: An Indian Indigenous Context",
+          "caption": "Demo Lecture Card — Literature from the margins: An Indian Indigenous Context (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-049-literature-from-the-margins-an-indian-indigenous-context/photo-2.svg",
+          "alt": "Demo venue card for Literature from the margins: An Indian Indigenous Context",
+          "caption": "Demo Venue Card — Folklore Foundation, Bhuvaneswar, 23rd May 2021 (Zoom online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2347,7 +2984,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 50,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-050-quality-research-and-citation-in-humanities/photo-1.svg",
+          "alt": "Demo lecture banner for Quality Research and Citation in Humanities",
+          "caption": "Demo Lecture Card — Quality Research and Citation in Humanities (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-050-quality-research-and-citation-in-humanities/photo-2.svg",
+          "alt": "Demo venue card for Quality Research and Citation in Humanities",
+          "caption": "Demo Venue Card — Vidyasagar University Teachers Association 7 July 2021 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2360,7 +3010,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 51,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-051-field-survey-and-documentation-of-dalit-and-tribal-cultu/photo-1.svg",
+          "alt": "Demo lecture banner for Field Survey and Documentation of Dalit and Tribal Cultural Texts",
+          "caption": "Demo Lecture Card — Field Survey and Documentation of Dalit and Tribal Cultural Texts (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-051-field-survey-and-documentation-of-dalit-and-tribal-cultu/photo-2.svg",
+          "alt": "Demo venue card for Field Survey and Documentation of Dalit and Tribal Cultural Texts",
+          "caption": "Demo Venue Card — Bhatter College Dantan 4 July 2021 (Zoom online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2373,7 +3036,20 @@
       "date": "Jan 1 2021",
       "sourcePage": 10,
       "sourceOrder": 52,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-052-redefining-language-in-the-modern-digital-era/photo-1.svg",
+          "alt": "Demo lecture banner for Redefining Language in the Modern Digital Era",
+          "caption": "Demo Lecture Card — Redefining Language in the Modern Digital Era (Jan 1 2021)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-052-redefining-language-in-the-modern-digital-era/photo-2.svg",
+          "alt": "Demo venue card for Redefining Language in the Modern Digital Era",
+          "caption": "Demo Venue Card — Ambedkar College Tripura 1 July 2021 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2386,7 +3062,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 10,
       "sourceOrder": 53,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-053-online-lecture-on-translation-of-dalit-and-adivasi-liter/photo-1.svg",
+          "alt": "Demo lecture banner for Online lecture on \"Translation of Dalit and Adivasi Literature: Issues, Challenges and Strategies \"",
+          "caption": "Demo Lecture Card — Online lecture on \"Translation of Dalit and Adivasi Literature: Issues, Challenges and Strategies \" (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-053-online-lecture-on-translation-of-dalit-and-adivasi-liter/photo-2.svg",
+          "alt": "Demo venue card for Online lecture on \"Translation of Dalit and Adivasi Literature: Issues, Challenges and Strategies \"",
+          "caption": "Demo Venue Card — Motilal Nehru College, University of Delhi, 2nd June 2020 (Google Meet platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2399,7 +3088,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 10,
       "sourceOrder": 54,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-054-online-lecture-on-dr-ambedkar-and-the-idea-of-untouchabi/photo-1.svg",
+          "alt": "Demo lecture banner for Online lecture on \"Dr Ambedkar and the Idea of Untouchability in Indian Society\"",
+          "caption": "Demo Lecture Card — Online lecture on \"Dr Ambedkar and the Idea of Untouchability in Indian Society\" (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-054-online-lecture-on-dr-ambedkar-and-the-idea-of-untouchabi/photo-2.svg",
+          "alt": "Demo venue card for Online lecture on \"Dr Ambedkar and the Idea of Untouchability in Indian Society\"",
+          "caption": "Demo Venue Card — Midnapore College Autonomous, 11th June 2020 (Google Meet platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2412,7 +3114,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 10,
       "sourceOrder": 55,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-055-online-lecture-on-dalit-literature-an-overview/photo-1.svg",
+          "alt": "Demo lecture banner for Online lecture on \"Dalit Literature: An Overview\"",
+          "caption": "Demo Lecture Card — Online lecture on \"Dalit Literature: An Overview\" (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-055-online-lecture-on-dalit-literature-an-overview/photo-2.svg",
+          "alt": "Demo venue card for Online lecture on \"Dalit Literature: An Overview\"",
+          "caption": "Demo Venue Card — Kharagpur College PG Section and Egra SSB College, 24th June 2020 (Google Meet platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2425,7 +3140,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 10,
       "sourceOrder": 56,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-056-tribal-language-and-literature-an-introduction/photo-1.svg",
+          "alt": "Demo lecture banner for Tribal Language and Literature: An Introduction",
+          "caption": "Demo Lecture Card — Tribal Language and Literature: An Introduction (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-056-tribal-language-and-literature-an-introduction/photo-2.svg",
+          "alt": "Demo venue card for Tribal Language and Literature: An Introduction",
+          "caption": "Demo Venue Card — Amity University, Institute of English Studies, Kolkata, 02.07.2020 (Microsoft Team platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2438,7 +3166,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 57,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-057-indigenous-languages-oral-literature-and-tribal-culture/photo-1.svg",
+          "alt": "Demo lecture banner for Indigenous Languages, Oral Literature and Tribal Culture",
+          "caption": "Demo Lecture Card — Indigenous Languages, Oral Literature and Tribal Culture (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-057-indigenous-languages-oral-literature-and-tribal-culture/photo-2.svg",
+          "alt": "Demo venue card for Indigenous Languages, Oral Literature and Tribal Culture",
+          "caption": "Demo Venue Card — Pune Writers Group on 20th June 2020 (Zoom Platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2451,7 +3192,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 58,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-058-theory-of-cultural-marginality-and-the-study-of-dalit-li/photo-1.svg",
+          "alt": "Demo lecture banner for Theory of Cultural Marginality and the Study of Dalit Literature",
+          "caption": "Demo Lecture Card — Theory of Cultural Marginality and the Study of Dalit Literature (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-058-theory-of-cultural-marginality-and-the-study-of-dalit-li/photo-2.svg",
+          "alt": "Demo venue card for Theory of Cultural Marginality and the Study of Dalit Literature",
+          "caption": "Demo Venue Card — National Webinar on Cultural Theory organised by Scott Christian Autonomous College, M.S.University Tamil Nadu on 30.07.2020 (Zoom Online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2464,7 +3218,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 59,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-059-australian-aboriginal-writings-and-indian-indigenous-lit/photo-1.svg",
+          "alt": "Demo lecture banner for Australian Aboriginal Writings and Indian Indigenous Literature: A Study in the Context of Endangerment",
+          "caption": "Demo Lecture Card — Australian Aboriginal Writings and Indian Indigenous Literature: A Study in the Context of Endangerment (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-059-australian-aboriginal-writings-and-indian-indigenous-lit/photo-2.svg",
+          "alt": "Demo venue card for Australian Aboriginal Writings and Indian Indigenous Literature: A Study in the Context of Endangerment",
+          "caption": "Demo Venue Card — Faculty of Arts Communication and Indic Studies, Sri Sri University, Odisha, 13 August 2020 (Zoom Online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2477,7 +3244,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 60,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-060-literature-of-the-marginalised-a-study-in-the-indian-con/photo-1.svg",
+          "alt": "Demo lecture banner for Literature of the Marginalised: A Study in the Indian Context",
+          "caption": "Demo Lecture Card — Literature of the Marginalised: A Study in the Indian Context (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-060-literature-of-the-marginalised-a-study-in-the-indian-con/photo-2.svg",
+          "alt": "Demo venue card for Literature of the Marginalised: A Study in the Indian Context",
+          "caption": "Demo Venue Card — Department of English, University of Gour Banga, Malda, September 02, 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2490,7 +3270,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 61,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-061-childhood-and-intersectionality-in-the-context-of-indian/photo-1.svg",
+          "alt": "Demo lecture banner for Childhood and Intersectionality in the context of Indian Dalit Literature in ICSSR sponsored national webinar",
+          "caption": "Demo Lecture Card — Childhood and Intersectionality in the context of Indian Dalit Literature in ICSSR sponsored national webinar (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-061-childhood-and-intersectionality-in-the-context-of-indian/photo-2.svg",
+          "alt": "Demo venue card for Childhood and Intersectionality in the context of Indian Dalit Literature in ICSSR sponsored national webinar",
+          "caption": "Demo Venue Card — H.M.Memorial College Dakshineswar, Kolkata, 13 September 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2503,7 +3296,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 62,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-062-dalit-literature-an-introduction/photo-1.svg",
+          "alt": "Demo lecture banner for Dalit Literature: An Introduction",
+          "caption": "Demo Lecture Card — Dalit Literature: An Introduction (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-062-dalit-literature-an-introduction/photo-2.svg",
+          "alt": "Demo venue card for Dalit Literature: An Introduction",
+          "caption": "Demo Venue Card — Midnapore City College, September 16, 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2516,7 +3322,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 63,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-063-marginalised-literature-an-overview/photo-1.svg",
+          "alt": "Demo lecture banner for Marginalised Literature: An Overview",
+          "caption": "Demo Lecture Card — Marginalised Literature: An Overview (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-063-marginalised-literature-an-overview/photo-2.svg",
+          "alt": "Demo venue card for Marginalised Literature: An Overview",
+          "caption": "Demo Venue Card — Department of English, SBSSM College on 26th September 2020 (StreamYard online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2529,7 +3348,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 64,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-064-translation-of-bhasha-literature-some-reflections/photo-1.svg",
+          "alt": "Demo lecture banner for Translation of Bhasha Literature: Some Reflections",
+          "caption": "Demo Lecture Card — Translation of Bhasha Literature: Some Reflections (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-064-translation-of-bhasha-literature-some-reflections/photo-2.svg",
+          "alt": "Demo venue card for Translation of Bhasha Literature: Some Reflections",
+          "caption": "Demo Venue Card — Centre for the Translation of Indian Literature(CENTIL) Jadavpur University 27th September 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2542,7 +3374,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 65,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-065-reflections-on-the-poetry-of-w-b-yeats/photo-1.svg",
+          "alt": "Demo lecture banner for Reflections on the Poetry of W.B. Yeats",
+          "caption": "Demo Lecture Card — Reflections on the Poetry of W.B. Yeats (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-065-reflections-on-the-poetry-of-w-b-yeats/photo-2.svg",
+          "alt": "Demo venue card for Reflections on the Poetry of W.B. Yeats",
+          "caption": "Demo Venue Card — Nabagram Hiralal Pal College on 29.09.2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2555,7 +3400,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 66,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-066-politics-of-indigeneity-in-the-indian-context-some-liter/photo-1.svg",
+          "alt": "Demo lecture banner for Politics of Indigeneity in the Indian Context: Some Literary Reflections",
+          "caption": "Demo Lecture Card — Politics of Indigeneity in the Indian Context: Some Literary Reflections (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-066-politics-of-indigeneity-in-the-indian-context-some-liter/photo-2.svg",
+          "alt": "Demo venue card for Politics of Indigeneity in the Indian Context: Some Literary Reflections",
+          "caption": "Demo Venue Card — International Webinar organised by Jhargram Raj Govt. College, Girls Wing 14 October 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2568,7 +3426,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 67,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-067-literature-from-the-margins-an-indian-indigenous-perspec/photo-1.svg",
+          "alt": "Demo lecture banner for Literature from the Margins: An Indian Indigenous Perspective",
+          "caption": "Demo Lecture Card — Literature from the Margins: An Indian Indigenous Perspective (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-067-literature-from-the-margins-an-indian-indigenous-perspec/photo-2.svg",
+          "alt": "Demo venue card for Literature from the Margins: An Indian Indigenous Perspective",
+          "caption": "Demo Venue Card — Department of English, Central University of Rajasthan, 21 October 2020 (Zoom online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2581,7 +3452,20 @@
       "date": "Jan 1 2020",
       "sourcePage": 11,
       "sourceOrder": 68,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-068-recent-trends-in-indigenous-languages-and-literature-a-s/photo-1.svg",
+          "alt": "Demo lecture banner for Recent Trends in Indigenous Languages and Literature: A Study of DNT Literature",
+          "caption": "Demo Lecture Card — Recent Trends in Indigenous Languages and Literature: A Study of DNT Literature (Jan 1 2020)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-068-recent-trends-in-indigenous-languages-and-literature-a-s/photo-2.svg",
+          "alt": "Demo venue card for Recent Trends in Indigenous Languages and Literature: A Study of DNT Literature",
+          "caption": "Demo Venue Card — UGC HRDC The University of Burdwan organized Refresher Course, 14th December 2020 (Google Meet online platform)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2594,7 +3478,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 69,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-069-translation-of-indigenous-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Translation of Indigenous Literature",
+          "caption": "Demo Lecture Card — Translation of Indigenous Literature (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-069-translation-of-indigenous-literature/photo-2.svg",
+          "alt": "Demo venue card for Translation of Indigenous Literature",
+          "caption": "Demo Venue Card — CENTIL,Department of Comparative Literature, 25 January 2019 (Jadavpur University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2607,7 +3504,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 70,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-070-earnest-hemingway-the-old-man-and-the-sea/photo-1.svg",
+          "alt": "Demo lecture banner for Earnest Hemingway The Old Man and the Sea",
+          "caption": "Demo Lecture Card — Earnest Hemingway The Old Man and the Sea (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-070-earnest-hemingway-the-old-man-and-the-sea/photo-2.svg",
+          "alt": "Demo venue card for Earnest Hemingway The Old Man and the Sea",
+          "caption": "Demo Venue Card — Netaji Subhas Open University ICT Enabled Lecture Series; 20 April 2019 (NSOU Salt Lake Campus)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2620,7 +3530,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 71,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-071-1-linguistic-ecology-of-india-2-endangered-languages-of/photo-1.svg",
+          "alt": "Demo lecture banner for 1. Linguistic Ecology of India, 2. Endangered Languages of West Bengal, 3. Translation Studies",
+          "caption": "Demo Lecture Card — 1. Linguistic Ecology of India, 2. Endangered Languages of West Bengal, 3. Translation Studies (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-071-1-linguistic-ecology-of-india-2-endangered-languages-of/photo-2.svg",
+          "alt": "Demo venue card for 1. Linguistic Ecology of India, 2. Endangered Languages of West Bengal, 3. Translation Studies",
+          "caption": "Demo Venue Card — UGC HRDC Ranchi University; 01& 02 August 2019 (Ranchi University Jharkhand)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2633,7 +3556,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 72,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-072-seneca-thyestes-ancient-european-classics-series-audiovi/photo-1.svg",
+          "alt": "Demo lecture banner for Seneca Thyestes Ancient European Classics series, Audiovisual Lecture",
+          "caption": "Demo Lecture Card — Seneca Thyestes Ancient European Classics series, Audiovisual Lecture (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-072-seneca-thyestes-ancient-european-classics-series-audiovi/photo-2.svg",
+          "alt": "Demo venue card for Seneca Thyestes Ancient European Classics series, Audiovisual Lecture",
+          "caption": "Demo Venue Card — Netaji Subhas Open University, 31 October 2019 (Media Centre, NSOU Salt Lake campus)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2646,7 +3582,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 73,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-073-multilingualism-and-translation-issues-and-innovations/photo-1.svg",
+          "alt": "Demo lecture banner for Multilingualism and Translation: Issues and Innovations",
+          "caption": "Demo Lecture Card — Multilingualism and Translation: Issues and Innovations (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-073-multilingualism-and-translation-issues-and-innovations/photo-2.svg",
+          "alt": "Demo venue card for Multilingualism and Translation: Issues and Innovations",
+          "caption": "Demo Venue Card — Centre for Applied Linguistics and Translation Studies (University of Hyderabad , 13 November 2019)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2659,7 +3608,20 @@
       "date": "Jan 1 2019",
       "sourcePage": 11,
       "sourceOrder": 74,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-074-endangerment-of-minor-language-literature-in-the-post-co/photo-1.svg",
+          "alt": "Demo lecture banner for Endangerment of Minor Language Literature in the Post-Colonial Era",
+          "caption": "Demo Lecture Card — Endangerment of Minor Language Literature in the Post-Colonial Era (Jan 1 2019)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-074-endangerment-of-minor-language-literature-in-the-post-co/photo-2.svg",
+          "alt": "Demo venue card for Endangerment of Minor Language Literature in the Post-Colonial Era",
+          "caption": "Demo Venue Card — Human Resource Development Centre, Burdwan University;UGC Refresher Course; 21st December 2019 (The University of Burdwan)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2672,7 +3634,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 75,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-075-question-of-identity-and-the-endangered-tribal-languages/photo-1.svg",
+          "alt": "Demo lecture banner for Question of Identity and the Endangered Tribal Languages of Bengal: An Inquest",
+          "caption": "Demo Lecture Card — Question of Identity and the Endangered Tribal Languages of Bengal: An Inquest (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-075-question-of-identity-and-the-endangered-tribal-languages/photo-2.svg",
+          "alt": "Demo venue card for Question of Identity and the Endangered Tribal Languages of Bengal: An Inquest",
+          "caption": "Demo Venue Card — School of Language, Literature and Culture Studies, JNU, 15&16 March (Department of English, Jawaharlal Nehru University, New Delhi)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2685,7 +3660,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 76,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-076-bangla-dalit-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Bangla Dalit Literature",
+          "caption": "Demo Lecture Card — Bangla Dalit Literature (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-076-bangla-dalit-literature/photo-2.svg",
+          "alt": "Demo venue card for Bangla Dalit Literature",
+          "caption": "Demo Venue Card — Debra College, Midnapore, 8th January (Department of English, Debra College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2698,7 +3686,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 77,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-077-translation-of-dalit-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Translation of Dalit Literature",
+          "caption": "Demo Lecture Card — Translation of Dalit Literature (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-077-translation-of-dalit-literature/photo-2.svg",
+          "alt": "Demo venue card for Translation of Dalit Literature",
+          "caption": "Demo Venue Card — Hijli College, Midnapore, 7th March (Hijli College, Midnapore)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2711,7 +3712,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 78,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-078-understanding-our-time/photo-1.svg",
+          "alt": "Demo lecture banner for Understanding Our Time",
+          "caption": "Demo Lecture Card — Understanding Our Time (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-078-understanding-our-time/photo-2.svg",
+          "alt": "Demo venue card for Understanding Our Time",
+          "caption": "Demo Venue Card — SAMAS 2018; Dakshinayan 29&30 January (Wardha and Nagpur, Maharastra)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2724,7 +3738,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 79,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-079-future-of-printed-book-in-the-age-of-e-book/photo-1.svg",
+          "alt": "Demo lecture banner for Future of Printed Book in the Age of E-book",
+          "caption": "Demo Lecture Card — Future of Printed Book in the Age of E-book (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-079-future-of-printed-book-in-the-age-of-e-book/photo-2.svg",
+          "alt": "Demo venue card for Future of Printed Book in the Age of E-book",
+          "caption": "Demo Venue Card — The Times of India Group (Press Corner, Kolkata International Book Fair)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2737,7 +3764,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 80,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-080-endangered-languages-of-west-bengal-language-documentati/photo-1.svg",
+          "alt": "Demo lecture banner for Endangered Languages of West Bengal & Language Documentation",
+          "caption": "Demo Lecture Card — Endangered Languages of West Bengal & Language Documentation (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-080-endangered-languages-of-west-bengal-language-documentati/photo-2.svg",
+          "alt": "Demo venue card for Endangered Languages of West Bengal & Language Documentation",
+          "caption": "Demo Venue Card — UGC-Human Resource Development Centre, the University of Burdwan; 12th July, 2018 (Burdwan University Summer School)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2750,7 +3790,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 81,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-081-1-endangered-languages-and-cultures-2-language-documenta/photo-1.svg",
+          "alt": "Demo lecture banner for 1. Endangered Languages and Cultures 2. Language Documentation",
+          "caption": "Demo Lecture Card — 1. Endangered Languages and Cultures 2. Language Documentation (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-081-1-endangered-languages-and-cultures-2-language-documenta/photo-2.svg",
+          "alt": "Demo venue card for 1. Endangered Languages and Cultures 2. Language Documentation",
+          "caption": "Demo Venue Card — UGC- Human Resource Development Centre, Ranchi University, Jharkhand; 9th August, 2018; invited Resource Person (Ranchi University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2763,7 +3816,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 82,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-082-henry-fielding-and-the-early-18th-century-english-novel/photo-1.svg",
+          "alt": "Demo lecture banner for Henry Fielding and the early 18th Century English Novel T.S. Eliot and English Literary Criticism",
+          "caption": "Demo Lecture Card — Henry Fielding and the early 18th Century English Novel T.S. Eliot and English Literary Criticism (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-082-henry-fielding-and-the-early-18th-century-english-novel/photo-2.svg",
+          "alt": "Demo venue card for Henry Fielding and the early 18th Century English Novel T.S. Eliot and English Literary Criticism",
+          "caption": "Demo Venue Card — Department of English (PG), Midnapore College (Autonomous); 21st August, 2018 (Midnapore College)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2776,7 +3842,20 @@
       "date": "Jan 1 2018",
       "sourcePage": 11,
       "sourceOrder": 83,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-083-critical-theory-recent-trends-in-english-studies/photo-1.svg",
+          "alt": "Demo lecture banner for Critical Theory: Recent Trends in English Studies",
+          "caption": "Demo Lecture Card — Critical Theory: Recent Trends in English Studies (Jan 1 2018)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-083-critical-theory-recent-trends-in-english-studies/photo-2.svg",
+          "alt": "Demo venue card for Critical Theory: Recent Trends in English Studies",
+          "caption": "Demo Venue Card — Department of English, Ravenshaw University, Cuttack, Odisha; 05 November, 2018. (Department of English, Ravenshaw University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2789,7 +3868,20 @@
       "date": "Jan 1 2017",
       "sourcePage": 11,
       "sourceOrder": 84,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-084-dr-ambedkar-and-bangla-dalit-writing/photo-1.svg",
+          "alt": "Demo lecture banner for Dr Ambedkar and Bangla Dalit Writing",
+          "caption": "Demo Lecture Card — Dr Ambedkar and Bangla Dalit Writing (Jan 1 2017)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-084-dr-ambedkar-and-bangla-dalit-writing/photo-2.svg",
+          "alt": "Demo venue card for Dr Ambedkar and Bangla Dalit Writing",
+          "caption": "Demo Venue Card — Department of English and Cultural Studies, the University of Burdwan (The University of Burdwan 26&27 December)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2802,7 +3894,20 @@
       "date": "Jan 1 2017",
       "sourcePage": 11,
       "sourceOrder": 85,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-085-folklore-studies-a-threatened-discipline-in-the-indian-a/photo-1.svg",
+          "alt": "Demo lecture banner for Folklore Studies: A Threatened Discipline in the Indian Academia",
+          "caption": "Demo Lecture Card — Folklore Studies: A Threatened Discipline in the Indian Academia (Jan 1 2017)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-085-folklore-studies-a-threatened-discipline-in-the-indian-a/photo-2.svg",
+          "alt": "Demo venue card for Folklore Studies: A Threatened Discipline in the Indian Academia",
+          "caption": "Demo Venue Card — Indian Folklore Congress, 16-18 November (Manipur Central University, Imphal)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2815,7 +3920,20 @@
       "date": "Jan 1 2017",
       "sourcePage": 11,
       "sourceOrder": 86,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-086-writing-the-margins-negotiating-the-politics-of-translat/photo-1.svg",
+          "alt": "Demo lecture banner for Writing the Margins: Negotiating the Politics of Translating Dalit Literature",
+          "caption": "Demo Lecture Card — Writing the Margins: Negotiating the Politics of Translating Dalit Literature (Jan 1 2017)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-086-writing-the-margins-negotiating-the-politics-of-translat/photo-2.svg",
+          "alt": "Demo venue card for Writing the Margins: Negotiating the Politics of Translating Dalit Literature",
+          "caption": "Demo Venue Card — Routledge and West Bengal State University Barasat (Department of English, West Bengal State University, 22-24 November)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2828,7 +3946,20 @@
       "date": "Jan 1 2017",
       "sourcePage": 11,
       "sourceOrder": 87,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-087-dalit-literature-in-the-curriculum/photo-1.svg",
+          "alt": "Demo lecture banner for Dalit Literature in the Curriculum",
+          "caption": "Demo Lecture Card — Dalit Literature in the Curriculum (Jan 1 2017)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-087-dalit-literature-in-the-curriculum/photo-2.svg",
+          "alt": "Demo venue card for Dalit Literature in the Curriculum",
+          "caption": "Demo Venue Card — Government College, Dantan-II, Midnapore, 21st December (Government College, Dantan-II, Midnapore)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2841,7 +3972,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 88,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-088-mother-tongue-education-at-primary-level-a-case-study-of/photo-1.svg",
+          "alt": "Demo lecture banner for Mother Tongue Education at Primary Level- A Case Study of West Bengal",
+          "caption": "Demo Lecture Card — Mother Tongue Education at Primary Level- A Case Study of West Bengal (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-088-mother-tongue-education-at-primary-level-a-case-study-of/photo-2.svg",
+          "alt": "Demo venue card for Mother Tongue Education at Primary Level- A Case Study of West Bengal",
+          "caption": "Demo Venue Card — Ghuman Bahubhasha Sahitya Sammelan, 4th April (Ghuman, Beas, Punjab)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2854,7 +3998,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 89,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-089-unwritten-literature-oral-tradition/photo-1.svg",
+          "alt": "Demo lecture banner for Unwritten Literature/Oral Tradition",
+          "caption": "Demo Lecture Card — Unwritten Literature/Oral Tradition (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-089-unwritten-literature-oral-tradition/photo-2.svg",
+          "alt": "Demo venue card for Unwritten Literature/Oral Tradition",
+          "caption": "Demo Venue Card — Central Sahitya Akademi, 18&19 February (Sahitya Akademi, New Delhi)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2867,7 +4024,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 90,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-090-language-documentation/photo-1.svg",
+          "alt": "Demo lecture banner for Language Documentation",
+          "caption": "Demo Lecture Card — Language Documentation (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-090-language-documentation/photo-2.svg",
+          "alt": "Demo venue card for Language Documentation",
+          "caption": "Demo Venue Card — Linguistic Research Unit, Indian Statistical Institute, 17-21 October (Department of Linguistics, Manipur Central University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2880,7 +4050,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 91,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-091-tribal-language-endangerment-and-extinction-towards-a-ne/photo-1.svg",
+          "alt": "Demo lecture banner for Tribal Language Endangerment and Extinction: Towards a New Paradigm",
+          "caption": "Demo Lecture Card — Tribal Language Endangerment and Extinction: Towards a New Paradigm (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-091-tribal-language-endangerment-and-extinction-towards-a-ne/photo-2.svg",
+          "alt": "Demo venue card for Tribal Language Endangerment and Extinction: Towards a New Paradigm",
+          "caption": "Demo Venue Card — Sidho-Kanho-Birsa University,Purulia, 7-8 December (Sidho-Kanho-Birsa University, Purulia)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2893,7 +4076,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 92,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-092-endangered-folk-drama-of-bengal/photo-1.svg",
+          "alt": "Demo lecture banner for Endangered Folk Drama of Bengal",
+          "caption": "Demo Lecture Card — Endangered Folk Drama of Bengal (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-092-endangered-folk-drama-of-bengal/photo-2.svg",
+          "alt": "Demo venue card for Endangered Folk Drama of Bengal",
+          "caption": "Demo Venue Card — Academic Staff College, Banaras Hindu University, 06-26 December (physical presentation did not happen; sent ppt & documentary for screening)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2906,7 +4102,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 93,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-093-bangla-dalit-literature/photo-1.svg",
+          "alt": "Demo lecture banner for Bangla Dalit Literature",
+          "caption": "Demo Lecture Card — Bangla Dalit Literature (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-093-bangla-dalit-literature/photo-2.svg",
+          "alt": "Demo venue card for Bangla Dalit Literature",
+          "caption": "Demo Venue Card — Oxford University Press (India International Centre, New Delhi, 7th April)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2919,7 +4128,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 94,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-094-endangered-languages-of-bengal/photo-1.svg",
+          "alt": "Demo lecture banner for Endangered Languages of Bengal",
+          "caption": "Demo Lecture Card — Endangered Languages of Bengal (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-094-endangered-languages-of-bengal/photo-2.svg",
+          "alt": "Demo venue card for Endangered Languages of Bengal",
+          "caption": "Demo Venue Card — Linguistic Research Unit, Indian Statistical Institute, Kolkata, 10-12 February (Indian Statistical Institute, Kolkata)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2932,7 +4154,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 95,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-095-dalit-literature-and-endangered-tribal-languages/photo-1.svg",
+          "alt": "Demo lecture banner for Dalit Literature and Endangered Tribal Languages",
+          "caption": "Demo Lecture Card — Dalit Literature and Endangered Tribal Languages (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-095-dalit-literature-and-endangered-tribal-languages/photo-2.svg",
+          "alt": "Demo venue card for Dalit Literature and Endangered Tribal Languages",
+          "caption": "Demo Venue Card — British Council, Kolkata, 4th November (British Council Library, Kolkata)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2945,7 +4180,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 96,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-096-literary-interpretation-of-nature/photo-1.svg",
+          "alt": "Demo lecture banner for Literary Interpretation of Nature",
+          "caption": "Demo Lecture Card — Literary Interpretation of Nature (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-096-literary-interpretation-of-nature/photo-2.svg",
+          "alt": "Demo venue card for Literary Interpretation of Nature",
+          "caption": "Demo Venue Card — NSS Unit, Vidyasagar University, 11th August (Department of Sociology, Vidyasagar University)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2958,7 +4206,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 97,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-097-quest-for-identity-in-the-poetry-of-yeats-and-eliot/photo-1.svg",
+          "alt": "Demo lecture banner for Quest for Identity in the Poetry of Yeats and Eliot",
+          "caption": "Demo Lecture Card — Quest for Identity in the Poetry of Yeats and Eliot (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-097-quest-for-identity-in-the-poetry-of-yeats-and-eliot/photo-2.svg",
+          "alt": "Demo venue card for Quest for Identity in the Poetry of Yeats and Eliot",
+          "caption": "Demo Venue Card — SBSS College, Goaltore, 23rd September (Goaltore, Midnapore)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2971,7 +4232,20 @@
       "date": "Jan 1 2016",
       "sourcePage": 12,
       "sourceOrder": 98,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-098-politics-of-exclusion-in-indian-folk-theatre-a-study-of/photo-1.svg",
+          "alt": "Demo lecture banner for Politics of Exclusion in Indian Folk Theatre: A Study of some Endangered Forms of South Bengal",
+          "caption": "Demo Lecture Card — Politics of Exclusion in Indian Folk Theatre: A Study of some Endangered Forms of South Bengal (Jan 1 2016)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-098-politics-of-exclusion-in-indian-folk-theatre-a-study-of/photo-2.svg",
+          "alt": "Demo venue card for Politics of Exclusion in Indian Folk Theatre: A Study of some Endangered Forms of South Bengal",
+          "caption": "Demo Venue Card — Aliah University Kolkata, 14 January, 2016 (Aliah University Kolkata)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2984,7 +4258,20 @@
       "date": "Jan 1 2015",
       "sourcePage": 12,
       "sourceOrder": 99,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-099-threatened-languages-of-west-bengal/photo-1.svg",
+          "alt": "Demo lecture banner for Threatened Languages of West Bengal",
+          "caption": "Demo Lecture Card — Threatened Languages of West Bengal (Jan 1 2015)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-099-threatened-languages-of-west-bengal/photo-2.svg",
+          "alt": "Demo venue card for Threatened Languages of West Bengal",
+          "caption": "Demo Venue Card — Tata Steel Jamshedpur & Bhasha Baroda, 15-18 November (Jamshedpur, Tata Steel Tribal Conclave)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -2997,7 +4284,20 @@
       "date": "Jan 1 2015",
       "sourcePage": 12,
       "sourceOrder": 100,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-100-peoples-linguistic-survey-of-india-and-the-role-of-g-n-d/photo-1.svg",
+          "alt": "Demo lecture banner for Peoples Linguistic Survey of India and the Role of G.N.Devy",
+          "caption": "Demo Lecture Card — Peoples Linguistic Survey of India and the Role of G.N.Devy (Jan 1 2015)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-100-peoples-linguistic-survey-of-india-and-the-role-of-g-n-d/photo-2.svg",
+          "alt": "Demo venue card for Peoples Linguistic Survey of India and the Role of G.N.Devy",
+          "caption": "Demo Venue Card — Bhasha Research and Publication Centre, Baroda, July 25 (Baroda)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3010,7 +4310,20 @@
       "date": "Jan 1 2014",
       "sourcePage": 12,
       "sourceOrder": 101,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-101-language-in-education-policy-and-practice-in-india-the-c/photo-1.svg",
+          "alt": "Demo lecture banner for Language in Education Policy and Practice in India: The Case of West Bengal",
+          "caption": "Demo Lecture Card — Language in Education Policy and Practice in India: The Case of West Bengal (Jan 1 2014)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-101-language-in-education-policy-and-practice-in-india-the-c/photo-2.svg",
+          "alt": "Demo venue card for Language in Education Policy and Practice in India: The Case of West Bengal",
+          "caption": "Demo Venue Card — State Council of Educational Research & Training, C.G., 21-23 February (Raipur, C.G.)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3023,7 +4336,20 @@
       "date": "Jan 1 2013",
       "sourcePage": 12,
       "sourceOrder": 102,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-102-orienting-trainers-introspecting-on-pcp-delivery/photo-1.svg",
+          "alt": "Demo lecture banner for Orienting Trainers: Introspecting on PCP Delivery",
+          "caption": "Demo Lecture Card — Orienting Trainers: Introspecting on PCP Delivery (Jan 1 2013)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-102-orienting-trainers-introspecting-on-pcp-delivery/photo-2.svg",
+          "alt": "Demo venue card for Orienting Trainers: Introspecting on PCP Delivery",
+          "caption": "Demo Venue Card — Netaji Subhas Open University (NSOU, Kolkata)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3036,7 +4362,20 @@
       "date": "Jan 1 2013",
       "sourcePage": 12,
       "sourceOrder": 103,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-103-documentation-of-community-ethnography-and-eco-cultural/photo-1.svg",
+          "alt": "Demo lecture banner for Documentation of community ethnography and eco-cultural study in West Bengal",
+          "caption": "Demo Lecture Card — Documentation of community ethnography and eco-cultural study in West Bengal (Jan 1 2013)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-103-documentation-of-community-ethnography-and-eco-cultural/photo-2.svg",
+          "alt": "Demo venue card for Documentation of community ethnography and eco-cultural study in West Bengal",
+          "caption": "Demo Venue Card — Bhasha, Baroda, IGNOU &Lalit Kala Akademi New Delhi, 5-7 September (IGNOU& Sahitya Akademi, New Delhi)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3049,7 +4388,20 @@
       "date": "Jan 1 2012",
       "sourcePage": 12,
       "sourceOrder": 104,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-104-west-bengal-languages-in-global-languages-meet/photo-1.svg",
+          "alt": "Demo lecture banner for West Bengal languages in global languages meet",
+          "caption": "Demo Lecture Card — West Bengal languages in global languages meet (Jan 1 2012)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-104-west-bengal-languages-in-global-languages-meet/photo-2.svg",
+          "alt": "Demo venue card for West Bengal languages in global languages meet",
+          "caption": "Demo Venue Card — BHASHA, Baroda (Baroda)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3062,7 +4414,20 @@
       "date": "Jan 1 2012",
       "sourcePage": 12,
       "sourceOrder": 105,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-105-translation-ideology-and-politics-in-the-21st-century/photo-1.svg",
+          "alt": "Demo lecture banner for Translation, Ideology and Politics in the 21st Century",
+          "caption": "Demo Lecture Card — Translation, Ideology and Politics in the 21st Century (Jan 1 2012)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-105-translation-ideology-and-politics-in-the-21st-century/photo-2.svg",
+          "alt": "Demo venue card for Translation, Ideology and Politics in the 21st Century",
+          "caption": "Demo Venue Card — IGNOU (New Delhi)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3075,7 +4440,20 @@
       "date": "Jan 1 2011",
       "sourcePage": 12,
       "sourceOrder": 106,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-106-international-conference-on-public-diplomacy-in-theory-a/photo-1.svg",
+          "alt": "Demo lecture banner for international conference on Public Diplomacy in theory and practice",
+          "caption": "Demo Lecture Card — international conference on Public Diplomacy in theory and practice (Jan 1 2011)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-106-international-conference-on-public-diplomacy-in-theory-a/photo-2.svg",
+          "alt": "Demo venue card for international conference on Public Diplomacy in theory and practice",
+          "caption": "Demo Venue Card — Deakin University and Rajdhani College, university of Delhi (India International Centre, New Delhi)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     },
     {
@@ -3088,7 +4466,20 @@
       "date": "Jan 1 2011",
       "sourcePage": 12,
       "sourceOrder": 107,
-      "photos": [],
+      "photos": [
+        {
+          "src": "/images/lectures/lec-107-west-bengal-languages/photo-1.svg",
+          "alt": "Demo lecture banner for West Bengal languages",
+          "caption": "Demo Lecture Card — West Bengal languages (Jan 1 2011)",
+          "credit": "Editorial Demo Card"
+        },
+        {
+          "src": "/images/lectures/lec-107-west-bengal-languages/photo-2.svg",
+          "alt": "Demo venue card for West Bengal languages",
+          "caption": "Demo Venue Card — Central University of Rajasthan (Ajmer)",
+          "credit": "Editorial Demo Card"
+        }
+      ],
       "description": null
     }
   ],
