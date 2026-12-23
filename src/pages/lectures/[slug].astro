@@ -1,0 +1,142 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import cv from '../../data/cv.json';
+
+export function getStaticPaths() {
+  return cv.invitedLectures.map((lecture) => ({
+    params: { slug: lecture.slug },
+    props: { lecture },
+  }));
+}
+
+const { lecture } = Astro.props;
+const photos: Array<{ src: string; alt: string; caption?: string; credit?: string }> = Array.isArray(lecture.photos)
+  ? lecture.photos
+  : [];
+---
+
+<BaseLayout
+  title={`${lecture.title} — Invited Lectures — Prof. Indranil Acharya`}
+  description={`Invited lecture by Prof. Indranil Acharya: ${lecture.title} (${lecture.organizer}, ${lecture.date}).`}
+  activeNav="lectures"
+>
+  <section class="section-band">
+    <div class="container">
+      <nav aria-label="Breadcrumb" style="font-size: 0.92rem; margin-bottom: 1.25rem;">
+        <a href="/">Profile</a> &rsaquo; <a href="/lectures/">Invited Lectures</a> &rsaquo; <span>{lecture.title}</span>
+      </nav>
+
+      <!-- Title-and-date banner when photos are absent, or featured photo gallery when present -->
+      {photos.length === 0 ? (
+        <div class="surface-card" style="background-color: var(--bottle-green); color: var(--pale-yellow); border-left: 6px solid var(--golden-yellow); margin-bottom: 1.5rem;">
+          <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.5rem;">
+            {lecture.level && <span class="badge-pill">{lecture.level}</span>}
+            <span style="font-size: 0.95rem; color: var(--golden-yellow); font-weight: 600;">{lecture.date}</span>
+          </div>
+          <h1 class="serif" style="font-size: clamp(1.65rem, 3.2vw, 2.45rem); color: var(--pale-yellow);">
+            {lecture.title}
+          </h1>
+          <p style="margin: 0.6rem 0 0; color: var(--softer-butter);">
+            Speaker: {lecture.speaker}
+          </p>
+        </div>
+      ) : (
+        <div class="surface-card" style="margin-bottom: 1.5rem;">
+          <figure style="margin: 0;">
+            <img
+              id="featuredLectureImg"
+              src={photos[0].src}
+              alt={photos[0].alt || lecture.title}
+              style="display: block; width: 100%; max-height: 480px; object-fit: contain; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+            />
+            {photos[0].caption && (
+              <figcaption style="margin-top: 0.5rem; font-size: 0.92rem;">{photos[0].caption}</figcaption>
+            )}
+          </figure>
+          <h1 class="serif" style="font-size: clamp(1.65rem, 3.2vw, 2.45rem); color: var(--bottle-green); margin-top: 1rem;">
+            {lecture.title}
+          </h1>
+        </div>
+      )}
+
+      <div class="surface-card">
+        <h2 class="section-heading" style="font-size: 1.35rem; margin-bottom: 0.85rem;">Lecture Details</h2>
+        <dl class="lec-dl">
+          <div>
+            <dt>Speaker</dt>
+            <dd>{lecture.speaker}</dd>
+          </div>
+          <div>
+            <dt>Date</dt>
+            <dd>{lecture.date}</dd>
+          </div>
+          <div>
+            <dt>Organized By / Host Institution</dt>
+            <dd>{lecture.organizer}</dd>
+          </div>
+          <div>
+            <dt>Venue / Location</dt>
+            <dd>{lecture.venue}</dd>
+          </div>
+          {lecture.level && (
+            <div>
+              <dt>Conference Level</dt>
+              <dd>{lecture.level}</dd>
+            </div>
+          )}
+        </dl>
+
+        <div style="margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--rule-light);">
+          <h2 class="section-heading" style="font-size: 1.25rem;">About the Lecture</h2>
+          {lecture.description ? (
+            <p>{lecture.description}</p>
+          ) : (
+            <p>
+              Recorded in Prof. Indranil Acharya's authoritative CV (page {lecture.sourcePage}, {cv.meta.recordDateDisplay}).
+              {photos.length === 0 ? ' No event photographs or abstract are recorded for this entry.' : ''}
+            </p>
+          )}
+        </div>
+
+        {lecture.certificateUrl && (
+          <div style="margin-top: 1rem;">
+            <a
+              class="btn btn-primary"
+              href={lecture.certificateUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Certificate (External IQAC Document)
+            </a>
+          </div>
+        )}
+
+        <div style="margin-top: 1.25rem;">
+          <a class="btn btn-outline-light" href="/lectures/">Back to Lectures</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .lec-dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem 1.25rem;
+      margin: 0;
+    }
+
+    .lec-dl dt {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--bottle-green);
+    }
+
+    .lec-dl dd {
+      margin: 0.15rem 0 0;
+      font-size: 0.98rem;
+    }
+  </style>
+</BaseLayout>

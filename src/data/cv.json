@@ -1,0 +1,5264 @@
+{
+  "meta": {
+    "recordDate": "2026-05-28",
+    "recordDateDisplay": "28 May 2026",
+    "cvFile": "/cv/Prof-Indranil-Acharya-CV-2026-05-28.pdf",
+    "cvFileLabel": "Download CV (PDF, 28 May 2026)"
+  },
+  "profile": {
+    "name": "Prof. Indranil Acharya",
+    "designation": "Professor and Former Head",
+    "department": "Department of English Literature, Language, and Cultural Studies",
+    "university": "Vidyasagar University",
+    "shortIntro": "Prof. Indranil Acharya studies how literature, language and performance carry the histories of communities in eastern India. His work spans Dalit and Indigenous writing in translation, oral traditions and endangered folk theatre in Bengal.",
+    "featuredFellowship": {
+      "title": "Fulbright-Nehru Academic and Professional Excellence Fellowship (Research)",
+      "session": "2024–2025",
+      "host": "University of Wisconsin–Madison, USA"
+    },
+    "email": "indranil@mail.vidyasagar.ac.in",
+    "phoneDisplay": "+91 3222 298-254 / Centrex-254",
+    "phoneTel": "tel:+913222298254",
+    "portrait": "/images/indranil-acharya-portrait.jpg",
+    "ceremonyPhoto": "/images/indranil-acharya-ceremony.jpg",
+    "academicProfiles": [
+      {
+        "label": "VIDWAN",
+        "url": "https://vidwan.inflibnet.ac.in/profile/227743"
+      },
+      {
+        "label": "ORCID",
+        "url": "https://orcid.org/0000-0003-3622-1027"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/authid/detail.uri?authorId=55230175300"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/citations?user=MDmk4bUAAAAJ&hl=en"
+      }
+    ]
+  },
+  "biography": [
+    "Professor Indranil Acharya is a professor and former Head of the Department of English Literature, Language, and Cultural Studies, Vidyasagar University. An alumnus of Purulia and Narendrapur Ramakrishna Mission, Presidency College, and the University of Calcutta, Professor Acharya received the Indira Chatterjee Memorial Award and UGC NET-Junior Research Fellowship at different times in his academic career.",
+    "He is also the recipient of the prestigious Fulbright-Nehru Academic and Professional Excellence Fellowship (Research) in 2024–2025 academic session. He had been to the University of Wisconsin-Madison, USA, to pursue his research on the endangered folk performance traditions of South Asia. Dr Acharya has served as a Visiting Professor at the University of Delhi (2019–2020) and the University of East Anglia, United Kingdom (2024–2025).",
+    "He is the Chief Editor of Janajati Darpan and Indigenous Wisdom, two international journals of Indigenous Studies. In 2023, Dr Acharya was selected as the Jury Member of the Sahitya Akademi Yuva Puraskar. He has also served as the Chairperson and Member Coordinator of the NAAC Peer Team over the last five years. Dr Acharya was conferred Anil Gharai Memorial Award for his lifetime contribution to the translation of Dalit Literature. He is currently the Coordinator of the Centre for Translation and Foreign Language Studies at Vidyasagar University. Dr Acharya became a full Professor on 17.11.2015."
+  ],
+  "academicInterests": [
+    "Professor Indranil Acharya completed his doctoral research on the problematics of identity in the British Modernist poetry with special reference to W.B. Yeats and T.S. Eliot. Inspired by the anthropological interests of Yeats and Eliot, he took up active research in the domain of Indigenous Studies in 2005. He was also drawn to a comparative study of the Australian Aboriginal literature and completed a UGC MRP in 2008. He continued to explore the unrepresented literary traditions of the Dalit and Tribal communities of Eastern India as the Deputy Coordinator of a UGC-SAP-Departmental Research Support Scheme from 2009 to 2013. Later, he focused on the endangered folk performance traditions of Bengal and completed a UGC Major Research Project in 2015. He has also worked in UGC Innovative Research Project from 2015–2017. Dr Acharya has been actively interested in Translation Studies, Minority Studies, Performance Studies, Endangered Language Studies, and Academic Social Responsibility for the last fifteen years.",
+    "He has authored many books in diverse fields of knowledge. His books are: Beyond the Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot (SSS Publications, 2011), Survival and Other Stories (Orient Blackswan, 2012), Many Coloured Glass (Macmillan, 2013), Towards Social Change: Essays on Dalit Literature (Orient Blackswan, 2014), Listen to the Flames (Oxford University Press, 2016), Paschimbanger Bhasha (Orient Blackswan, 2017), Smritibiloper Pore (Orient Blackswan, 2017), The Languages of West Bengal (Orient Blackswan, 2019), Mahatma Gandhi in Bangla (Bharatiya Vidya Bhavan, 2022), Geographical Imaginations: Literature and the Spatial Turn (Oxford University Press, 2022), The Almond Flowers and Other Stories (Orient Blackswan, 2022), Writings from the Sundarbans (Orient Blackswan, 2023), Selected Writings of Anil Gharai (Routledge, 2024), Selected Writings of Shyamali Haldar Naskar (Routledge, 2027, forthcoming), Selected Plays of Raju Das (Routledge, 2027, forthcoming), Tribal Languages of Eastern India (Orient Blackswan, 2026, forthcoming), Ananta Draghima: Anil Gharai (Niyogi Books, 2026, forthcoming)."
+  ],
+  "education": [
+    {
+      "id": "edu-01",
+      "degree": "Ph.D.",
+      "institute": "VIDYASAGAR UNIVERSITY",
+      "year": "2004",
+      "sourcePage": 2
+    },
+    {
+      "id": "edu-02",
+      "degree": "M.A.",
+      "institute": "UNIVERSITY OF CALCUTTA",
+      "year": "1997",
+      "sourcePage": 2
+    },
+    {
+      "id": "edu-03",
+      "degree": "B.A.",
+      "institute": "UNIVERSITY OF CALCUTTA",
+      "year": "1995",
+      "sourcePage": 2
+    }
+  ],
+  "phdThesis": {
+    "id": "thesis-01",
+    "title": "The Problematics of Identity in the Poetry of Yeats and Eliot",
+    "awardingInstitute": "Vidyasagar University (per Educational Qualification)",
+    "sourcePage": 2
+  },
+  "career": [
+    {
+      "id": "car-01",
+      "position": "Guest Faculty",
+      "department": "Department of English",
+      "institution": "Narendrapur R.K. Mission Residential College, Kolkata",
+      "period": "1998–1999",
+      "order": 1,
+      "sourcePage": 2,
+      "sourceRow": 1
+    },
+    {
+      "id": "car-02",
+      "position": "Lecturer",
+      "department": "Department of English",
+      "institution": "P.K. College, Contai",
+      "period": "17.11.2000 – 16.11.2004",
+      "order": 2,
+      "sourcePage": 2,
+      "sourceRow": 2
+    },
+    {
+      "id": "car-03",
+      "position": "Senior Lecturer",
+      "department": "Department of English",
+      "institution": "P.K. College, Contai",
+      "period": "17.11.2004 – 08.03.2006",
+      "order": 3,
+      "sourcePage": 2,
+      "sourceRow": 2
+    },
+    {
+      "id": "car-04",
+      "position": "Senior Lecturer",
+      "department": "Department of English",
+      "institution": "Krishnagar Govt. College, Nadia & Jhargram Raj College, Jhargram",
+      "period": "09.03.2006 – 03.03.2008",
+      "order": 4,
+      "sourcePage": 2,
+      "sourceRow": 3
+    },
+    {
+      "id": "car-05",
+      "position": "Senior Lecturer",
+      "department": "Department of English",
+      "institution": "Vidyasagar University",
+      "period": "04.03.2008 – 16.11.2009",
+      "order": 5,
+      "sourcePage": 2,
+      "sourceRow": 4
+    },
+    {
+      "id": "car-06",
+      "position": "Reader",
+      "department": "Department of English",
+      "institution": "Vidyasagar University",
+      "period": "17.11.2009 – 16.11.2012",
+      "order": 6,
+      "sourcePage": 2,
+      "sourceRow": 4
+    },
+    {
+      "id": "car-07",
+      "position": "Associate Professor",
+      "department": "Department of English",
+      "institution": "Vidyasagar University",
+      "period": "17.11.2012 – 16.11.2015",
+      "order": 7,
+      "sourcePage": 2,
+      "sourceRow": 4
+    },
+    {
+      "id": "car-08",
+      "position": "Professor",
+      "department": "Department of English",
+      "institution": "Vidyasagar University",
+      "period": "Since 17 November 2015",
+      "order": 8,
+      "highlight": true,
+      "sourcePage": 2,
+      "sourceRow": 4
+    }
+  ],
+  "specializations": [
+    {
+      "id": "spec-01",
+      "category": "Research Area/ Areas of Interest",
+      "description": "Documentation Translation & Analysis of Endangered Folk Drama of West Bengal",
+      "sourcePage": 2
+    },
+    {
+      "id": "spec-02",
+      "category": "Field of Specialization",
+      "description": "LITERATURE OF THE MARGINALIZED (DALIT&TRIBAL) IN TRANSLATION",
+      "sourcePage": 2
+    },
+    {
+      "id": "spec-03",
+      "category": "Research Area/ Areas of Interest",
+      "description": "Unwritten Languages Oral Literature Tribal Culture",
+      "sourcePage": 2
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-01",
+      "name": "Folklore Studies",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-02",
+      "name": "English Grammar (for CBCS)",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-03",
+      "name": "Dalit Literature",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-04",
+      "name": "Indian Writing in English Translation",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-05",
+      "name": "Australian Literature",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-06",
+      "name": "Literary Criticism",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-07",
+      "name": "Modern Poetry",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-08",
+      "name": "Victorian Poetry",
+      "sourcePage": 2
+    },
+    {
+      "id": "crs-09",
+      "name": "Eighteenth Century Literature",
+      "sourcePage": 2
+    }
+  ],
+  "journals": [
+    {
+      "id": "pub-001",
+      "authors": "Riya Dutta, Seema Singh & Indranil Acharya",
+      "title": "The oral tradition lives: An interview with Easterine Kire",
+      "publicationType": "International",
+      "publishedIn": "Journal of Postcolonial Writing",
+      "publishedOn": "2026-03- 02",
+      "publisher": "Routledge",
+      "sourcePage": 2,
+      "sourceOrder": 1,
+      "role": "Corresponding Author",
+      "indexing": "SCOPUS",
+      "impactFactor": "0.4",
+      "url": "https://doi.org/10.1080/17449855.2025.2610686"
+    },
+    {
+      "id": "pub-002",
+      "authors": "Indranil Acharya",
+      "title": "Susil Mondal",
+      "publicationType": "International",
+      "publishedIn": "Indian Literature, LXX",
+      "publishedOn": "2026-01- 29",
+      "publisher": "Sahitya Akademi",
+      "sourcePage": 2,
+      "sourceOrder": 2,
+      "role": "First Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-003",
+      "authors": "Indranil Acharya",
+      "title": "Politics of Language: A Study of Kudmali in the Context of Jhumur and Charyapada",
+      "publicationType": "National",
+      "publishedIn": "Journal of Contemporary Literature Association in India",
+      "publishedOn": "2025-12- 18",
+      "publisher": "",
+      "sourcePage": 2,
+      "sourceOrder": 3,
+      "role": "First Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-004",
+      "authors": "Indranil Acharya",
+      "title": "Sexual Politics in Select DNT Autobiographies: A Study",
+      "publicationType": "International",
+      "publishedIn": "Contemporary Voice of Dalit, vol. 16, issue 2, e-ISSN: 24560502, ISSN: 2455328X",
+      "publishedOn": "May,2024",
+      "publisher": "Sage Journals",
+      "sourcePage": 2,
+      "sourceOrder": 4,
+      "role": "First Author",
+      "indexing": "Others",
+      "impactFactor": "0.70000"
+    },
+    {
+      "id": "pub-005",
+      "authors": "Indranil Acharya",
+      "title": "‘Cultural Aphasia’ and the Imposed Silencing of the Indian Oral Traditions",
+      "publicationType": "National",
+      "publishedIn": "Littcrit: An Indian Response to Literature, ISSN: 0970-8049, vol. 49, no.1, issue 95, June 2023, pp. 11-20",
+      "publishedOn": "Jun,2023",
+      "publisher": "Editor, Littcrit",
+      "sourcePage": 3,
+      "sourceOrder": 5,
+      "role": "First Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-006",
+      "authors": "Indranil Acharya",
+      "title": "Representation of Humiliation in Bengali Dalit Literature: A Comparative Study",
+      "publicationType": "International",
+      "publishedIn": "Contemporary Voice of Dalit Journal",
+      "publishedOn": "Apr,2023",
+      "publisher": "SAGE Journals",
+      "sourcePage": 3,
+      "sourceOrder": 6,
+      "role": "First Author",
+      "indexing": "SCOPUS",
+      "impactFactor": "0.70000"
+    },
+    {
+      "id": "pub-007",
+      "authors": "Indranil Acharya",
+      "title": "The Other Tales: Recovering the Role of Tribal Muktijodhhas from the Depths of Amnesia",
+      "publicationType": "International",
+      "publishedIn": "Journal of Cultural Research Studies, ISSN:2583-6137, Volume II, Issue 1, pp. 21-27",
+      "publishedOn": "Mar,2023",
+      "publisher": "Development and Research Academy for Folks and Tribes (DRAFT)",
+      "sourcePage": 3,
+      "sourceOrder": 7,
+      "role": "First Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-008",
+      "authors": "Indranil Acharya",
+      "title": "Cultural Migration and its Ramifications on the Folk Traditions of the Tea-Estate Workers of Assam",
+      "publicationType": "National",
+      "publishedIn": "Journal of Folklore and Literature, Vol. 1, pp. 34-48",
+      "publishedOn": "Nov,2022",
+      "publisher": "Society for Folklore and Literary Research, Manipur",
+      "sourcePage": 3,
+      "sourceOrder": 8,
+      "role": "First Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-009",
+      "authors": "Indranil Acharya",
+      "title": "Ecosophy in the Orature of Seed Stories: A Study of Easterine Kire’s Son of the Thundercloud",
+      "publicationType": "International",
+      "publishedIn": "Middle Flight vol.9 no.1, pp.34- 43",
+      "publishedOn": "Nov,2020",
+      "publisher": "SSM Journal of English Literature and Culture",
+      "sourcePage": 3,
+      "sourceOrder": 9,
+      "role": "Sole Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-010",
+      "authors": "Indranil Acharya",
+      "title": "Re-Interpreting Mahabharata in Bangla Dalit Drama: A Study",
+      "publicationType": "Other",
+      "publishedIn": "Bulletin of the Ramakrishna Mission Institute of Culture, vol.LXXI No.1,pp.21-25",
+      "publishedOn": "Jan,2020",
+      "publisher": "Ramakrishna Mission Institute of Culture Golpark, ISSN 0971-2755",
+      "sourcePage": 3,
+      "sourceOrder": 10
+    },
+    {
+      "id": "pub-011",
+      "authors": "Indranil Acharya",
+      "title": "\"Sunderban\" series of poems translated into English",
+      "publicationType": "National",
+      "publishedIn": "Indian Literature, vol. LXIV, No.6, 109-111",
+      "publishedOn": "Jan,2020",
+      "publisher": "Sahitya Akademi, New Delhi",
+      "sourcePage": 3,
+      "sourceOrder": 11
+    },
+    {
+      "id": "pub-012",
+      "authors": "Indranil Acharya",
+      "title": "Patriarchal Reinscription in Feminist Discourse: A Study of Margaret Atwood’s Maddadam Trilogy",
+      "publicationType": "International",
+      "publishedIn": "Middle Flight vol.8 no.1, pp.184-192",
+      "publishedOn": "Nov,2019",
+      "publisher": "SSM Journal of Literature and Culture",
+      "sourcePage": 3,
+      "sourceOrder": 12,
+      "role": "Sole Author",
+      "indexing": "Others"
+    },
+    {
+      "id": "pub-013",
+      "authors": "Indranil Acharya",
+      "title": "Interpreting the Androgyny: A Statement against Patriarchal Domination in Margaret Atwoods The Year of the Flood",
+      "publicationType": "International",
+      "publishedIn": "International Journal of English Language, Literature in Humanities; vol.7, issue 6; pp.177-189",
+      "publishedOn": "Jan,2019",
+      "publisher": "SMART MOVES Publication",
+      "sourcePage": 3,
+      "sourceOrder": 13
+    },
+    {
+      "id": "pub-014",
+      "authors": "Indranil Acharya",
+      "title": "Negotiating Cultural Translation of Bangla Dalit Literature: Issues and Innovations",
+      "publicationType": "National",
+      "publishedIn": "Litscape, vol.10, no.1, 2017, pp.17-23",
+      "publishedOn": "Jan,2017",
+      "publisher": "VUETC",
+      "sourcePage": 3,
+      "sourceOrder": 14
+    },
+    {
+      "id": "pub-015",
+      "authors": "Indranil Acharya",
+      "title": "Discourse of Marginality and the Indigenous Literature of Australia and India: A Study",
+      "publicationType": "National",
+      "publishedIn": "Middle Flight, vol.6, no.1, pp.131-141",
+      "publishedOn": "Jan,2017",
+      "publisher": "SSM College",
+      "sourcePage": 3,
+      "sourceOrder": 15
+    },
+    {
+      "id": "pub-016",
+      "authors": "Indranil Acharya",
+      "title": "Social Satire and the Cult of Lord Shiva in Two Folk Performances of Bengal and Odisha: A Study (book chapter)",
+      "publicationType": "National",
+      "publishedIn": "Repositioning Folklore and Indigenous Knowledge Systems (edited book), 2016, 289-297",
+      "publishedOn": "Jan,2016",
+      "publisher": "Centurion University, Odisha",
+      "sourcePage": 3,
+      "sourceOrder": 16
+    },
+    {
+      "id": "pub-017",
+      "authors": "Indranil Acharya",
+      "title": "Representing Indigenous Identity: A Select Study of Australian Aboriginal and Indian Dalit Poetry (book chapter)",
+      "publicationType": "National",
+      "publishedIn": "Indo-Australian Connections: Retrospect and Prospects (edited book), 2016, 150-162",
+      "publishedOn": "Jan,2016",
+      "publisher": "Pinnacle Books, New Delhi",
+      "sourcePage": 3,
+      "sourceOrder": 17
+    },
+    {
+      "id": "pub-018",
+      "authors": "Indranil Acharya",
+      "title": "Languages in Danger: A Critical Study of the Threatened Tribal Languages of Bengal",
+      "publicationType": "International",
+      "publishedIn": "JALS Vol.5 Nos.1&2 Jan-Dec 2016;33-49",
+      "publishedOn": "Jan,2016",
+      "publisher": "Bahri Publications",
+      "sourcePage": 3,
+      "sourceOrder": 18
+    },
+    {
+      "id": "pub-019",
+      "authors": "Indranil Acharya",
+      "title": "Politics of Cultural Amnesia: A Case Study of Machhani Folk Drama Form of Purulia",
+      "publicationType": "International",
+      "publishedIn": "Lokaratna, vol.IX, 2016, 83-95",
+      "publishedOn": "Jan,2016",
+      "publisher": "Folklore Foundation",
+      "sourcePage": 3,
+      "sourceOrder": 19
+    },
+    {
+      "id": "pub-020",
+      "authors": "Indranil Acharya",
+      "title": "Quest for an Alternative Aesthetic in Bangla Dalit Folk Poetry (book chapter)",
+      "publicationType": "International",
+      "publishedIn": "Proceedings of International Folklore Congress; Bangla Academy, Dhaka, 2015; pp. 129- 142",
+      "publishedOn": "Jan,2015",
+      "publisher": "Bangla Academy Dhaka",
+      "sourcePage": 3,
+      "sourceOrder": 20
+    },
+    {
+      "id": "pub-021",
+      "authors": "Indranil Acharya",
+      "title": "Dalit Sahitya: Kichhu Prasongik Bhavna (book chapter)",
+      "publicationType": "Other",
+      "publishedIn": "Manab Adhikar: Nana Dik, ed.Yasin Khan, Progressive Publishers, Kolkata, 2015, state level publisher; pp.749-756",
+      "publishedOn": "Jan,2015",
+      "publisher": "Progressive Publishers, Kolkata",
+      "sourcePage": 3,
+      "sourceOrder": 21
+    },
+    {
+      "id": "pub-022",
+      "authors": "Indranil Acharya",
+      "title": "The Dynamics of Dalit Fiction and Autobiography: A Reading of Manju Bala’s ‘Dwando’ (Conflict)",
+      "publicationType": "National",
+      "publishedIn": "Middle Flight; vol.4, no.1, 2015; pp.13-23",
+      "publishedOn": "Jan,2015",
+      "publisher": "SSM College",
+      "sourcePage": 3,
+      "sourceOrder": 22
+    },
+    {
+      "id": "pub-023",
+      "authors": "Indranil Acharya",
+      "title": "Endangered Folk Drama Forms of Subarnarekha Basin: Some Disturbing Revelations",
+      "publicationType": "National",
+      "publishedIn": "Litscape, Vol.9, no.1; 2015; pp.55-61",
+      "publishedOn": "Jan,2015",
+      "publisher": "VUETC",
+      "sourcePage": 4,
+      "sourceOrder": 23
+    },
+    {
+      "id": "pub-024",
+      "authors": "Indranil Acharya",
+      "title": "Folk Performance and the Politicized Public Sphere: Future of Gambhira in Malda District of West Bengal",
+      "publicationType": "National",
+      "publishedIn": "The Visva-Bharati Quarterly, vol.23, nos. 2&3, July-December 2014, p.no.99",
+      "publishedOn": "Jan,2014",
+      "publisher": "Visva-Bharati University",
+      "sourcePage": 4,
+      "sourceOrder": 24
+    },
+    {
+      "id": "pub-025",
+      "authors": "Indranil Acharya",
+      "title": "Translated Poems of Bangla Dalit Poet Susil Mandal",
+      "publicationType": "National",
+      "publishedIn": "Indian Literature, vol. LVII No.6, Nov/Dec 2014, pp.51-53",
+      "publishedOn": "Jan,2014",
+      "publisher": "Sahitya Akademi",
+      "sourcePage": 4,
+      "sourceOrder": 25
+    },
+    {
+      "id": "pub-026",
+      "authors": "Indranil Acharya",
+      "title": "Hierarchies of Exploitation amongst Adivasi Communities: A Study of Anil Gharai’s The Almond Flowers",
+      "publicationType": "National",
+      "publishedIn": "Towards Social Change: Essays on Dalit Literature; eds. SP Singha and Indranil Acharya, Orient Blackswan, 2014, pp. 76- 84",
+      "publishedOn": "Jan,2014",
+      "publisher": "Orient Blackswan, 2014",
+      "sourcePage": 4,
+      "sourceOrder": 26
+    },
+    {
+      "id": "pub-027",
+      "authors": "Indranil Acharya",
+      "title": "Situating Folk Performances in the Public Domain: An Evaluation of Gambhira and Mughal Tamasha",
+      "publicationType": "Other",
+      "publishedIn": "Journal of the Department of English, V.U., Vol.11, pp.59-67, 2013-14",
+      "publishedOn": "Jan,2014",
+      "publisher": "The Registrar, Vidyasgar University",
+      "sourcePage": 4,
+      "sourceOrder": 27
+    },
+    {
+      "id": "pub-028",
+      "authors": "Indranil Acharya",
+      "title": "The Aesthetics of Bangla Dalit Poetry",
+      "publicationType": "International",
+      "publishedIn": "Rupkatha: An Online Open Access Journal, Volume VI, Number 2, 2014.",
+      "publishedOn": "Jan,2014",
+      "publisher": "The Department of English, University of Calcutta",
+      "sourcePage": 4,
+      "sourceOrder": 28
+    },
+    {
+      "id": "pub-029",
+      "authors": "Indranil Acharya",
+      "title": "Marxism, Dalitism and the Politics of Exclusion in Bengal: An Inquest",
+      "publicationType": "International",
+      "publishedIn": "Creative Forum, vol.26, no.1; Jan-June 2013, pp. 84-105",
+      "publishedOn": "Jan,2013",
+      "publisher": "Bahri Publications",
+      "sourcePage": 4,
+      "sourceOrder": 29
+    },
+    {
+      "id": "pub-030",
+      "authors": "Indranil Acharya",
+      "title": "The Problematics of Gender Identity in the Early Poetry of T.S.Eliot",
+      "publicationType": "Other",
+      "publishedIn": "Middle Flight: SSM Journal of English Literature (ISSN 2319- 7684), Vol.1, No.1",
+      "publishedOn": "Jan,2013",
+      "publisher": "SSM College",
+      "sourcePage": 4,
+      "sourceOrder": 30
+    },
+    {
+      "id": "pub-031",
+      "authors": "Indranil Acharya",
+      "title": "Politics of Representation in Translation and Publication of Bangla Dalit Writing: A Critique",
+      "publicationType": "Other",
+      "publishedIn": "Litscape: Journal of VUETC (ISSN 0976- 9064), Vol.8, No.1, March 2013.",
+      "publishedOn": "Jan,2013",
+      "publisher": "VUETC",
+      "sourcePage": 4,
+      "sourceOrder": 31
+    },
+    {
+      "id": "pub-032",
+      "authors": "Indranil Acharya",
+      "title": "Translated into English two Dalit poems of Anil Gharai",
+      "publicationType": "Other",
+      "publishedIn": "Journal of the Department of English, vol.10, 2012-13; pp.164-165",
+      "publishedOn": "Jan,2013",
+      "publisher": "Registrar, Vidyasagar University",
+      "sourcePage": 4,
+      "sourceOrder": 32
+    },
+    {
+      "id": "pub-033",
+      "authors": "Indranil Acharya",
+      "title": "Aestheticizing without Agenda: A Counter- Reading of the Western Approach to Chhau Dance”. Published in Rupkatha: An Online Open Access Journal, ISSN 0975-2935 Volume V, Number 2, 2013",
+      "publicationType": "National",
+      "publishedIn": "Rupkatha: An Online Open Access Journal volume-v",
+      "publishedOn": "Jan,2013",
+      "publisher": "Dept. of English, Calcutta University",
+      "sourcePage": 4,
+      "sourceOrder": 33
+    },
+    {
+      "id": "pub-034",
+      "authors": "Indranil Acharya",
+      "title": "Poems of Herbert, Keats, Tennyson and Ramanujan (book chapter)",
+      "publicationType": "National",
+      "publishedIn": "Many Coloured Glass: A Compulsory English Textbook for V.U. (edited by faculty members), Macmillan, 2013, pp. 103-114",
+      "publishedOn": "Jan,2013",
+      "publisher": "Macmillan, New Delhi, 2013",
+      "sourcePage": 4,
+      "sourceOrder": 34
+    },
+    {
+      "id": "pub-035",
+      "authors": "Indranil Acharya",
+      "title": "Marxism, Ambedkarism and the Structures of Exclusion in Bangla Dalit Literature",
+      "publicationType": "National",
+      "publishedIn": "Littcrit, Vol.39, No.1, June 2012. ISSN: 0970-8049",
+      "publishedOn": "Jan,2012",
+      "publisher": "P. Ajayakumar",
+      "sourcePage": 4,
+      "sourceOrder": 35
+    },
+    {
+      "id": "pub-036",
+      "authors": "Indranil Acharya",
+      "title": "Reformulating Public Diplomacy :A Study of the Indigenous Languages of Bengal(book chapter)",
+      "publicationType": "National",
+      "publishedIn": "New Dimensions in Public Diplomacy",
+      "publishedOn": "Jan,2012",
+      "publisher": "SSS Publications, NewDelhi",
+      "sourcePage": 4,
+      "sourceOrder": 36
+    },
+    {
+      "id": "pub-037",
+      "authors": "Indranil Acharya",
+      "title": "Translated into English Dhani Bauri Gets ‘Salvation’ by Sunil Kumar Das (book chapter)",
+      "publicationType": "National",
+      "publishedIn": "Survival and Other Stories; eds. S.P. Singha & Indranil Acharya; Orient Blackswan; New Delhi, 2012, pp.147-153",
+      "publishedOn": "Jan,2012",
+      "publisher": "Orient Blackswan; New Delhi, 2012",
+      "sourcePage": 4,
+      "sourceOrder": 37
+    },
+    {
+      "id": "pub-038",
+      "authors": "Indranil Acharya",
+      "title": "Resistant Subalternity: Re-reading Indigenous Writings of Australia and India",
+      "publicationType": "Other",
+      "publishedIn": "Journal of the Dept. of English, V.U., Vol.9 (ISSN 0973-3671)",
+      "publishedOn": "Jan,2012",
+      "publisher": "VU",
+      "sourcePage": 4,
+      "sourceOrder": 38
+    },
+    {
+      "id": "pub-039",
+      "authors": "Indranil Acharya",
+      "title": "Nation and the Politics of Language of its Tribal Populace: A Case Study of the Indigenous Languages of West Bengal(book chapter)",
+      "publicationType": "Other",
+      "publishedIn": "Nation and its Tribal People; eds.R. Chakrabarti & K. Chatterjee;",
+      "publishedOn": "Jan,2012",
+      "publisher": "Books Way, Kolkata, 2012 state level publisher",
+      "sourcePage": 4,
+      "sourceOrder": 39
+    },
+    {
+      "id": "pub-040",
+      "authors": "Indranil Acharya",
+      "title": "Translation of three poems of Anil Gharai",
+      "publicationType": "Other",
+      "publishedIn": "Journal of the Dept. of English, V.U., Vol.8 (ISSN 0973-3671)",
+      "publishedOn": "Jan,2010",
+      "publisher": "VU",
+      "sourcePage": 4,
+      "sourceOrder": 40
+    },
+    {
+      "id": "pub-041",
+      "authors": "Indranil Acharya",
+      "title": "The Diasporic Consciousness in the Fictional Works of Jhumpa Lahiri",
+      "publicationType": "National",
+      "publishedIn": "Litscape: Journal of VUETC (ISSN 0976-9064)",
+      "publishedOn": "Jan,2009",
+      "publisher": "VUETC",
+      "sourcePage": 5,
+      "sourceOrder": 41
+    }
+  ],
+  "books": [
+    {
+      "id": "book-01",
+      "slug": "book-01-a-review-of-geographical-imaginations-literature-and-the",
+      "title": "A Review of Geographical Imaginations: Literature and the \"Spatial Turn\"",
+      "rawTitle": "A Review of Geographical Imaginations: Literature and the \"Spatial Turn\"",
+      "category": "review",
+      "contributors": "Indranil Acharya & Ujjwal Kumar Panda",
+      "role": "First Author",
+      "publisher": "Oxford University Press",
+      "publishedOn": "2026-02- 24",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 1,
+      "cover": null,
+      "coverAlt": "Designed title card for A Review of Geographical Imaginations: Literature and the \"Spatial Turn\"",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [
+        "https://doi.org/10.5325/intelitestud.28.1.0116"
+      ],
+      "isbn": "978-0-19- 286904-3",
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=64&userid=53&formdocno=130260"
+    },
+    {
+      "id": "book-02",
+      "slug": "book-02-bharatiya-bhasha-lok-sarvekshan-paschim-bangal-ki-bhasha",
+      "title": "BHARATIYA BHASHA LOK SARVEKSHAN, PASCHIM BANGAL KI BHASHAEN",
+      "rawTitle": "BHARATIYA BHASHA LOK SARVEKSHAN, PASCHIM BANGAL KI BHASHAEN",
+      "category": "book",
+      "contributors": "SHANKAR PRASAD SINHA & INDRANIL ACHARYA",
+      "role": "Co-Author",
+      "publisher": "ORIENT BLACKSWAN",
+      "publishedOn": "2025-11- 23",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 2,
+      "cover": null,
+      "coverAlt": "Designed title card for BHARATIYA BHASHA LOK SARVEKSHAN, PASCHIM BANGAL KI BHASHAEN",
+      "buyLinks": [
+        {
+          "seller": "Amazon India",
+          "url": "https://www.amazon.in/BHARATIYA-BHASHA-LOK-SARVEKSHAN-BHASHAYEN/dp/936973452X",
+          "note": "Link supplied in CV"
+        }
+      ],
+      "description": null,
+      "sourceUrls": [
+        "https://www.amazon.in/BHARATIYA-BHASHA-LOK-SARVEKSHAN-BHASHAYEN/DP/936973452X"
+      ],
+      "isbn": "9789369734528",
+      "indexing": "Others"
+    },
+    {
+      "id": "book-03",
+      "slug": "book-03-janajati-darpan-volume-11",
+      "title": "Janajati Darpan volume 11",
+      "rawTitle": "Janajati Darpan volume 11",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Suchetana Printing & Publishing",
+      "publishedOn": "Dec,2024",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 3,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 11",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-04",
+      "slug": "book-04-society-culture-and-indigenous-worldview-of-lodha-sabar",
+      "title": "Society, Culture and Indigenous Worldview of Lodha Sabar People",
+      "rawTitle": "Society, Culture and Indigenous Worldview of Lodha Sabar People",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "First Editor",
+      "publisher": "Vidyasagar University Publication Division",
+      "publishedOn": "Jan,2024",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 4,
+      "cover": null,
+      "coverAlt": "Designed title card for Society, Culture and Indigenous Worldview of Lodha Sabar People",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-05",
+      "slug": "book-05-selected-writings-of-anil-gharai-dalit-literature-from-b",
+      "title": "Selected Writings of Anil Gharai: Dalit Literature from Bangla",
+      "rawTitle": "Selected Writings of Anil Gharai: Dalit Literature from Bangla",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Routledge, UK",
+      "publishedOn": "Dec,2023",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 5,
+      "cover": null,
+      "coverAlt": "Designed title card for Selected Writings of Anil Gharai: Dalit Literature from Bangla",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others",
+      "sourceNote": "Page 1 narrative cites Routledge (2024); Book Published table records Dec, 2023."
+    },
+    {
+      "id": "book-06",
+      "slug": "book-06-roots-and-routes-vol-2-writings-from-the-sunderbans",
+      "title": "Roots and Routes, vol.2: Writings from the Sunderbans",
+      "rawTitle": "Roots and Routes, vol.2: Writings from the Sunderbans",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Apr,2023",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 6,
+      "cover": null,
+      "coverAlt": "Designed title card for Roots and Routes, vol.2: Writings from the Sunderbans",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-07",
+      "slug": "book-07-the-almond-flowers-and-other-stories-bangla-dalit-storie",
+      "title": "The Almond Flowers and Other Stories: Bangla Dalit Stories of Anil Gharai",
+      "rawTitle": "The Almond Flowers and Other Stories: Bangla Dalit Stories of Anil Gharai",
+      "category": "translation",
+      "contributors": "Indranil Acharya",
+      "role": "Editor and Translator",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Dec,2022",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 7,
+      "cover": null,
+      "coverAlt": "Designed title card for The Almond Flowers and Other Stories: Bangla Dalit Stories of Anil Gharai",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-08",
+      "slug": "book-08-janajati-darpan-volume-9",
+      "title": "Janajati Darpan volume 9",
+      "rawTitle": "Janajati Darpan volume 9",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Suchetana Printing & Publishing",
+      "publishedOn": "Dec,2022",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 8,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 9",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-09",
+      "slug": "book-09-geographical-imaginations-literature-and-the-spatial-tur",
+      "title": "Geographical Imaginations: Literature and the “Spatial Turn”",
+      "rawTitle": "Geographical Imaginations: Literature and the “Spatial Turn”",
+      "category": "book",
+      "contributors": "Indranil Acharya",
+      "role": "Co-Author",
+      "publisher": "Oxford University Press",
+      "publishedOn": "Jul,2022",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 9,
+      "cover": null,
+      "coverAlt": "Designed title card for Geographical Imaginations: Literature and the “Spatial Turn”",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-10",
+      "slug": "book-10-mahatma-gandhi-in-bangla",
+      "title": "Mahatma Gandhi in Bangla",
+      "rawTitle": "Mahatma Gandhi in Bangla",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Bharatiya Vidya Bhavan",
+      "publishedOn": "Jul,2022",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 10,
+      "cover": null,
+      "coverAlt": "Designed title card for Mahatma Gandhi in Bangla",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-11",
+      "slug": "book-11-janajati-darpan-volume-8",
+      "title": "Janajati Darpan volume 8",
+      "rawTitle": "Janajati Darpan volume 8",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Knowledge Bank Publishers and Distributors",
+      "publishedOn": "Dec,2021",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 11,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 8",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "indexing": "Others"
+    },
+    {
+      "id": "book-12",
+      "slug": "book-12-janajati-darpan-volume-7-isbn-978-93-82158-74-5",
+      "title": "Janajati Darpan volume 7, ISBN 978-93-82158- 74-5",
+      "rawTitle": "Janajati Darpan volume 7, ISBN 978-93-82158- 74-5",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Multi Books",
+      "publishedOn": "Jan,2020",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 12,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 7, ISBN 978-93-82158- 74-5",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-93-82158- 74-5"
+    },
+    {
+      "id": "book-13",
+      "slug": "book-13-disaster-holocaust-and-dystopian-literature-isbn-978-81",
+      "title": "Disaster, Holocaust and Dystopian Literature, ISBN 978-81-946799-3- 6",
+      "rawTitle": "Disaster, Holocaust and Dystopian Literature, ISBN 978-81-946799-3- 6",
+      "category": "contribution",
+      "contributors": "Indranil Acharya",
+      "role": "Contributed the Foreword",
+      "publisher": "Upanayan Publications, New Delhi",
+      "publishedOn": "Jan,2020",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 13,
+      "cover": null,
+      "coverAlt": "Designed title card for Disaster, Holocaust and Dystopian Literature, ISBN 978-81-946799-3- 6",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-81-946799-3- 6"
+    },
+    {
+      "id": "book-14",
+      "slug": "book-14-janajati-darpan-volume-3-isbn-978-81-932737-8-4",
+      "title": "Janajati Darpan volume 3 ISBN:978-81-932737- 8-4",
+      "rawTitle": "Janajati Darpan volume 3 ISBN:978-81-932737- 8-4",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Knowledge Bank Publishers and Distributors",
+      "publishedOn": "Jan,2019",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 14,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 3 ISBN:978-81-932737- 8-4",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-81-932737- 8-4"
+    },
+    {
+      "id": "book-15",
+      "slug": "book-15-the-languages-of-west-bengal-plsi-vol-31-part-2-isbn-978",
+      "title": "The Languages of West Bengal; PLSI Vol.31, part-2,ISBN: 978-93- 5287-841-3",
+      "rawTitle": "The Languages of West Bengal; PLSI Vol.31, part-2,ISBN: 978-93- 5287-841-3",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Jan,2019",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 15,
+      "cover": null,
+      "coverAlt": "Designed title card for The Languages of West Bengal; PLSI Vol.31, part-2,ISBN: 978-93- 5287-841-3",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-93- 5287-841-3"
+    },
+    {
+      "id": "book-16",
+      "slug": "book-16-revisiting-indigenous-identity-in-santal-folktales-a-cri",
+      "title": "Revisiting Indigenous Identity in Santal Folktales: A Critical Study (by Arpita Raj)",
+      "rawTitle": "Revisiting Indigenous Identity in Santal Folktales: A Critical Study; by Arpita Raj",
+      "category": "contribution",
+      "contributors": "Indranil Acharya",
+      "role": "Contributed the General Introduction",
+      "publisher": "Authorspress, New Delhi",
+      "publishedOn": "Jan,2019",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 16,
+      "cover": null,
+      "coverAlt": "Designed title card for Revisiting Indigenous Identity in Santal Folktales: A Critical Study (by Arpita Raj)",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": []
+    },
+    {
+      "id": "book-17",
+      "slug": "book-17-janajati-darpan-volume-2-isbn-9788193273746",
+      "title": "Janajati Darpan volume 2(ISBN:9788193273746)",
+      "rawTitle": "Janajati Darpan volume 2(ISBN:9788193273746)",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "Editor",
+      "publisher": "Knowledge Bank Publishers & Distributors",
+      "publishedOn": "Jan,2018",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 17,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 2(ISBN:9788193273746)",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "9788193273746"
+    },
+    {
+      "id": "book-18",
+      "slug": "book-18-janajati-darpan-volume-1-isbn-978-81-932737-4-6",
+      "title": "Janajati Darpan volume 1(ISBN:978-81- 932737-4-6)",
+      "rawTitle": "6.Janajati Darpan volume 1(ISBN:978-81- 932737-4-6)",
+      "category": "journal-volume",
+      "contributors": "Indranil Acharya",
+      "role": "editor",
+      "publisher": "Knowledge Bank Publishers and Distributors",
+      "publishedOn": "Jan,2017",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 18,
+      "cover": null,
+      "coverAlt": "Designed title card for Janajati Darpan volume 1(ISBN:978-81- 932737-4-6)",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-81- 932737-4-6"
+    },
+    {
+      "id": "book-19",
+      "slug": "book-19-smritibiloper-pore-after-amnesia-by-g-n-devy",
+      "title": "Smritibiloper Pore (After Amnesia by G.N. Devy)",
+      "rawTitle": "7.Smritibiloper Pore (After Amnesia by G.N.Devy) ISBN:978- 93-86689-59-7",
+      "category": "translation",
+      "contributors": "Indranil Acharya",
+      "role": "translator (Bengali)",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Jan,2017",
+      "status": "Published",
+      "sourcePage": 5,
+      "sourceOrder": 19,
+      "cover": null,
+      "coverAlt": "Designed title card for Smritibiloper Pore (After Amnesia by G.N. Devy)",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978- 93-86689-59-7"
+    },
+    {
+      "id": "book-20",
+      "slug": "book-20-paschimbanger-bhasha-people-s-linguistic-survey-of-india",
+      "title": "Paschimbanger Bhasha (People's Linguistic Survey of India, Vol. 31, Part-3)",
+      "rawTitle": "8. PASCHIMBANGER BHASHA Peoples Linguistic Survey of India (ISBN: 978-81-250-6251-6); vol. 31, part-3",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Jan, 2017",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 20,
+      "cover": null,
+      "coverAlt": "Designed title card for Paschimbanger Bhasha (People's Linguistic Survey of India, Vol. 31, Part-3)",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-81-250-6251-6"
+    },
+    {
+      "id": "book-21",
+      "slug": "book-21-listen-to-the-flames-texts-and-readings-from-the-margins",
+      "title": "Listen to the Flames: Texts and Readings from the Margins",
+      "rawTitle": "5. Listen to the Flames: Texts and Readings from the Margins",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "co-editor",
+      "publisher": "Oxford University Press",
+      "publishedOn": "Jan, 2016",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 21,
+      "cover": null,
+      "coverAlt": "Designed title card for Listen to the Flames: Texts and Readings from the Margins",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": []
+    },
+    {
+      "id": "book-22",
+      "slug": "book-22-towards-social-change-essays-on-dalit-literature",
+      "title": "Towards Social Change: Essays on Dalit Literature",
+      "rawTitle": "4. Towards Social Change: Essays on Dalit Literature (ISBN 978-81-250-5344-6).",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Jan, 2014",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 22,
+      "cover": null,
+      "coverAlt": "Designed title card for Towards Social Change: Essays on Dalit Literature",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978-81-250-5344-6"
+    },
+    {
+      "id": "book-23",
+      "slug": "book-23-many-coloured-glass-a-compulsory-english-textbook-for-v",
+      "title": "Many Coloured Glass: A Compulsory English Textbook for V.U.",
+      "rawTitle": "3. Many Coloured Glass: A Compulsory English Textbook for V.U. (co-edited). New Delhi: Macmillan, 2013 (ISBN 935-0596-15-6).",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "co-editor",
+      "publisher": "Macmillan",
+      "publishedOn": "Jan, 2013",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 23,
+      "cover": null,
+      "coverAlt": "Designed title card for Many Coloured Glass: A Compulsory English Textbook for V.U.",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "935-0596-15-6"
+    },
+    {
+      "id": "book-24",
+      "slug": "book-24-survival-and-other-stories-dalit-bangla-fiction-in-trans",
+      "title": "Survival and Other Stories: Dalit Bangla Fiction in Translation",
+      "rawTitle": "2. Survival and Other Stories: Dalit Bangla Fiction in Translation (co-edited). New Delhi: Orient Blackswan, 2012 (ISBN 978 81 250 4510 6).",
+      "category": "edited-volume",
+      "contributors": "Indranil Acharya",
+      "role": "co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "Jan, 2012",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 24,
+      "cover": null,
+      "coverAlt": "Designed title card for Survival and Other Stories: Dalit Bangla Fiction in Translation",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "978 81 250 4510 6"
+    },
+    {
+      "id": "book-25",
+      "slug": "book-25-beyond-a-sense-of-belonging-race-class-and-gender-in-the",
+      "title": "Beyond a Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot",
+      "rawTitle": "1. “Beyond a Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot”. New Delhi: SSS Publications, 2011 (ISBN 819022827-7).",
+      "category": "book",
+      "contributors": "Indranil Acharya",
+      "role": "sole author",
+      "publisher": "SSS Publications",
+      "publishedOn": "Jan, 2011",
+      "status": "Published",
+      "sourcePage": 6,
+      "sourceOrder": 25,
+      "cover": null,
+      "coverAlt": "Designed title card for Beyond a Sense of Belonging: Race, Class and Gender in the Poetry of Yeats and Eliot",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "isbn": "819022827-7"
+    },
+    {
+      "id": "book-f01",
+      "slug": "book-f01-tribal-languages-of-eastern-india",
+      "title": "Tribal Languages of Eastern India",
+      "category": "forthcoming",
+      "contributors": "Indranil Acharya",
+      "role": "Author / Co-editor",
+      "publisher": "Orient Blackswan",
+      "publishedOn": "2026 (Forthcoming)",
+      "status": "Forthcoming",
+      "sourcePage": 1,
+      "sourceOrder": 26,
+      "cover": null,
+      "coverAlt": "Designed title card for Tribal Languages of Eastern India",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "sourceNote": "Recorded as forthcoming in Page 1 Academic Interest narrative as of 28 May 2026."
+    },
+    {
+      "id": "book-f02",
+      "slug": "book-f02-ananta-draghima-anil-gharai",
+      "title": "Ananta Draghima: Anil Gharai",
+      "category": "forthcoming",
+      "contributors": "Indranil Acharya",
+      "role": "Author / Editor",
+      "publisher": "Niyogi Books",
+      "publishedOn": "2026 (Forthcoming)",
+      "status": "Forthcoming",
+      "sourcePage": 1,
+      "sourceOrder": 27,
+      "cover": null,
+      "coverAlt": "Designed title card for Ananta Draghima: Anil Gharai",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "sourceNote": "Recorded as forthcoming in Page 1 Academic Interest narrative as of 28 May 2026."
+    },
+    {
+      "id": "book-f03",
+      "slug": "book-f03-selected-writings-of-shyamali-haldar-naskar",
+      "title": "Selected Writings of Shyamali Haldar Naskar",
+      "category": "forthcoming",
+      "contributors": "Indranil Acharya",
+      "role": "Editor / Translator",
+      "publisher": "Routledge",
+      "publishedOn": "2027 (Forthcoming)",
+      "status": "Forthcoming",
+      "sourcePage": 1,
+      "sourceOrder": 28,
+      "cover": null,
+      "coverAlt": "Designed title card for Selected Writings of Shyamali Haldar Naskar",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "sourceNote": "Recorded as forthcoming in Page 1 Academic Interest narrative as of 28 May 2026."
+    },
+    {
+      "id": "book-f04",
+      "slug": "book-f04-selected-plays-of-raju-das",
+      "title": "Selected Plays of Raju Das",
+      "category": "forthcoming",
+      "contributors": "Indranil Acharya",
+      "role": "Editor / Translator",
+      "publisher": "Routledge",
+      "publishedOn": "2027 (Forthcoming)",
+      "status": "Forthcoming",
+      "sourcePage": 1,
+      "sourceOrder": 29,
+      "cover": null,
+      "coverAlt": "Designed title card for Selected Plays of Raju Das",
+      "buyLinks": [],
+      "description": null,
+      "sourceUrls": [],
+      "sourceNote": "Recorded as forthcoming in Page 1 Academic Interest narrative as of 28 May 2026."
+    }
+  ],
+  "bookChapters": [
+    {
+      "id": "chap-01",
+      "authors": "Indranil Acharya",
+      "chapterTitle": "Discourses of Identity",
+      "bookTitle": "Postcolonial Literature in the New Millennium",
+      "publisher": "ibidem Press",
+      "publishedOn": "Aug,2025",
+      "role": "Sole Author",
+      "indexing": "Others",
+      "sourcePage": 6,
+      "sourceOrder": 1
+    },
+    {
+      "id": "chap-02",
+      "authors": "Indranil Acharya",
+      "chapterTitle": "Eco-Consciousness in the Poetry of Select Indian Indigenous Languages: A Study",
+      "bookTitle": "Decolonizing Nature: Literary Contexts",
+      "publisher": "Bangabandhu Publishing House, Kolkata",
+      "publishedOn": "Feb,2024",
+      "role": "First Author",
+      "indexing": "Others",
+      "sourcePage": 6,
+      "sourceOrder": 2
+    },
+    {
+      "id": "chap-03",
+      "authors": "Indranil Acharya",
+      "chapterTitle": "Gender Identity and Yeats' Self-Contradictory Stance",
+      "bookTitle": "The Incandescent Classroom: Essays in Honour of Professor Satyaki Pal",
+      "publisher": "Department of English, Ramakrishna Mission Residential College (Autonomous)",
+      "publishedOn": "Dec,2023",
+      "role": "Sole Author",
+      "indexing": "Others",
+      "sourcePage": 6,
+      "sourceOrder": 3
+    },
+    {
+      "id": "chap-04",
+      "authors": "Indranil Acharya",
+      "chapterTitle": "The Heart Rending ‘Border’ by Sarif Atik-Uj- Jaman",
+      "bookTitle": "Divided: Partition Memoirs from Two Bengals (Edited by Angshuman Kar, ISBN 978-93-93569-75-2)",
+      "publisher": "Gangchil",
+      "publishedOn": "Dec,2022",
+      "role": "Translator",
+      "indexing": "Others",
+      "sourcePage": 6,
+      "sourceOrder": 4
+    },
+    {
+      "id": "chap-05",
+      "authors": "Indranil Acharya",
+      "chapterTitle": "Two Little Avatars of the Border by Kapil Krishna Thakur",
+      "bookTitle": "Divided: Partition Memoirs from Two Bengals (Edited by Angshuman Kar, ISBN 978-93-93569-75-2)",
+      "publisher": "Gangchil",
+      "publishedOn": "Dec,2022",
+      "role": "Translator",
+      "indexing": "Others",
+      "sourcePage": 6,
+      "sourceOrder": 5
+    }
+  ],
+  "phdSupervision": [
+    {
+      "id": "phd-01",
+      "scholar": "Soumistha Roy",
+      "thesisTitle": "Representation of Self in the Plays of Asif Currimbhoy and Mahesh Dattani",
+      "status": "Ongoing",
+      "enrollmentDate": "Sep 16 2029",
+      "sourcePage": 6,
+      "sourceOrder": 1,
+      "coSupervisor": "Prof. Indranil Acharya",
+      "anomalyNote": "Apparent future enrollment date 'Sep 16 2029' in source PDF; retained as printed for owner review."
+    },
+    {
+      "id": "phd-02",
+      "scholar": "Supromit Maity",
+      "thesisTitle": "Representation of Dreams in Haruki Murakami's Fiction: A Study",
+      "status": "Ongoing",
+      "enrollmentDate": "Jul 18 2028",
+      "sourcePage": 6,
+      "sourceOrder": 2,
+      "coSupervisor": "Prof. Indranil Acharya",
+      "anomalyNote": "Apparent future enrollment date 'Jul 18 2028' in source PDF; retained as printed for owner review."
+    },
+    {
+      "id": "phd-03",
+      "scholar": "Riya Dutta",
+      "thesisTitle": "Representation of Women in Contemporary Tribal Literature: A Select Study",
+      "status": "Ongoing",
+      "enrollmentDate": "Jan 1 2025",
+      "sourcePage": 6,
+      "sourceOrder": 3,
+      "coSupervisor": "Dr Seema Singh"
+    },
+    {
+      "id": "phd-04",
+      "scholar": "",
+      "thesisTitle": "Shubhendu Shekhar Naskar",
+      "status": "None",
+      "enrollmentDate": "Awarded Mar 27 2024",
+      "sourcePage": 7,
+      "sourceOrder": 4,
+      "supervisor": "Representation of Class, Caste and Gender in the Select Plays of Non-Dalit and Dalit Playwrights"
+    },
+    {
+      "id": "phd-05",
+      "scholar": "",
+      "thesisTitle": "Koutuk Dutta",
+      "status": "",
+      "enrollmentDate": "Awarded Aug 2 2023",
+      "sourcePage": 7,
+      "sourceOrder": 5,
+      "supervisor": "Towards An Alternative Canon: A Study of Select Works of Verrier Elwin and G.N.Devy"
+    },
+    {
+      "id": "phd-06",
+      "scholar": "",
+      "thesisTitle": "Surajit Senapati",
+      "status": "Sudip Kumar Das",
+      "enrollmentDate": "Awarded Apr 12 2023",
+      "sourcePage": 7,
+      "sourceOrder": 6,
+      "supervisor": "The Making of a Dalit Identity: A Critical Study of Select Dalit Autobiographies"
+    },
+    {
+      "id": "phd-07",
+      "scholar": "",
+      "thesisTitle": "Sandeep Chattaraj",
+      "status": "Dr Joyjit Ghosh",
+      "enrollmentDate": "Awarded Apr 11 2023",
+      "sourcePage": 7,
+      "sourceOrder": 7,
+      "supervisor": "Representation of Pain and Suffering in Select Indigenous Folktales of India: A Study"
+    },
+    {
+      "id": "phd-08",
+      "scholar": "",
+      "thesisTitle": "Bangshi Raj Mahata (M.Phil)",
+      "status": "",
+      "enrollmentDate": "Awarded Apr 1 2023",
+      "sourcePage": 7,
+      "sourceOrder": 8,
+      "supervisor": "Socio-cultural Study of the Kurmi Community in Jhargram"
+    },
+    {
+      "id": "phd-09",
+      "scholar": "",
+      "thesisTitle": "Pratima Das",
+      "status": "Dr Sanjay Kumar Jayswal",
+      "enrollmentDate": "Ongoing Jan 1 2023",
+      "sourcePage": 7,
+      "sourceOrder": 9,
+      "supervisor": "Shakespeare in Hindi Translations: A Study of Select Plays"
+    },
+    {
+      "id": "phd-10",
+      "scholar": "",
+      "thesisTitle": "Amitava Pal",
+      "status": "",
+      "enrollmentDate": "Awarded Jul 6 2022",
+      "sourcePage": 7,
+      "sourceOrder": 10,
+      "supervisor": "Art and Power- play in Tom Stoppard Plays: A Re-appraisal"
+    },
+    {
+      "id": "phd-11",
+      "scholar": "",
+      "thesisTitle": "Koushik Roy",
+      "status": "Prof. Sankar Prasad Singha",
+      "enrollmentDate": "Awarded Jan 1 2022",
+      "sourcePage": 7,
+      "sourceOrder": 11,
+      "supervisor": "Margaret Atwood Maddaddam Trilogy and Old English Elegies: A Cross- Chronological Study"
+    },
+    {
+      "id": "phd-12",
+      "scholar": "",
+      "thesisTitle": "Arpita Bhowmik",
+      "status": "Dr Amal Chakraborty",
+      "enrollmentDate": "Awarded Aug 19 2021",
+      "sourcePage": 7,
+      "sourceOrder": 12,
+      "supervisor": "Representation of Indigeneity in the Works of Verrier Elwin"
+    },
+    {
+      "id": "phd-13",
+      "scholar": "",
+      "thesisTitle": "Supromit Maiti (M.Phil.)",
+      "status": "None",
+      "enrollmentDate": "Awarded Jan 1 2020",
+      "sourcePage": 7,
+      "sourceOrder": 13,
+      "supervisor": "Manifestation of the Unconscious in Select Novels of Haruki Murakami"
+    },
+    {
+      "id": "phd-14",
+      "scholar": "",
+      "thesisTitle": "Dipasree Roy",
+      "status": "Prof. Debashis Bandyopadhyay",
+      "enrollmentDate": "Ongoing Jan 1 2020",
+      "sourcePage": 7,
+      "sourceOrder": 14,
+      "supervisor": "The Unconscious in the Colonial Experience of Rudyard Kipling: A Study of Select Texts"
+    },
+    {
+      "id": "phd-15",
+      "scholar": "",
+      "thesisTitle": "Anindita Sen",
+      "status": "",
+      "enrollmentDate": "Awarded Jan 1 2019",
+      "sourcePage": 7,
+      "sourceOrder": 15,
+      "supervisor": "Discourse of Human Rights in Testimonio Writings: A Select Study"
+    },
+    {
+      "id": "phd-16",
+      "scholar": "",
+      "thesisTitle": "Riya Dutta (M.Phil)",
+      "status": "",
+      "enrollmentDate": "Awarded Jan 1 2019",
+      "sourcePage": 7,
+      "sourceOrder": 16,
+      "supervisor": "Representation of Women in Contemporary Tribal Literature: A Select Study"
+    },
+    {
+      "id": "phd-17",
+      "scholar": "",
+      "thesisTitle": "Arpita Raj",
+      "status": "Dr Ratan Hembram",
+      "enrollmentDate": "Awarded Jan 1 2018",
+      "sourcePage": 7,
+      "sourceOrder": 17,
+      "supervisor": "Representation of Indigenous Identity in Santal Folk Narratives: A Study"
+    },
+    {
+      "id": "phd-18",
+      "scholar": "Tanmoy Singha (M.Phil.)",
+      "thesisTitle": "Poetics of Resistance: Representation of Marginal Women's Voices in the Select Works of Bama and P. Sivakami",
+      "status": "Awarded",
+      "enrollmentDate": "Jan 1 2018",
+      "sourcePage": 8,
+      "sourceOrder": 18
+    },
+    {
+      "id": "phd-19",
+      "scholar": "Souparna Roy (M.Phil.)",
+      "thesisTitle": "Formation of Dalit Identity through Suffering and Resistance: A Study of Select Dalit Autobiographical Narratives",
+      "status": "Awarded",
+      "enrollmentDate": "Jan 1 2018",
+      "sourcePage": 8,
+      "sourceOrder": 19
+    },
+    {
+      "id": "phd-20",
+      "scholar": "Aditi Mahapatra (M.Phil.)",
+      "thesisTitle": "A Comparative study of Indian Dalit Feminism and African- American Feminism with special reference to Bama and Toni Morrison",
+      "status": "Awarded",
+      "enrollmentDate": "Jan 1 2018",
+      "sourcePage": 8,
+      "sourceOrder": 20
+    },
+    {
+      "id": "phd-21",
+      "scholar": "Ujjwal Panda",
+      "thesisTitle": "Sense of Place in the Poetry of Larkin and Heaney",
+      "status": "Awarded",
+      "enrollmentDate": "Jan 1 2017",
+      "sourcePage": 8,
+      "sourceOrder": 21
+    },
+    {
+      "id": "phd-22",
+      "scholar": "Tajuddin Ahmed",
+      "thesisTitle": "Rediscovering Early Indian Muslim Novelists Writing in English: A Study of Iqbalunnisa Hussain and Zeenuth Futehally",
+      "status": "Awarded",
+      "enrollmentDate": "Jan 1 2015",
+      "sourcePage": 8,
+      "sourceOrder": 22,
+      "coSupervisor": "Prof. Sankar Prasad Singha"
+    }
+  ],
+  "researchProjects": [
+    {
+      "id": "proj-01",
+      "investigators": "Sumahan Bandyopadhyay, Indranil Acharya & Soumyadeep Chakraborty",
+      "title": "Documentation, Translation and Socio-Cultural Analysis of the Performance Traditions of Particularly Vulnerable Tribal Groups (PVTGs) in West Bengal, with Special Reference to the Ramayana and Other Puranik Narratives",
+      "role": "Co-Project Director",
+      "agency": "ICSSR",
+      "amountInr": "2200000",
+      "durationYears": "2",
+      "durationMonths": "12",
+      "fromYear": "2026",
+      "toYear": "2028",
+      "status": "Ongoing",
+      "sourcePage": 8,
+      "sourceOrder": 1,
+      "sanctionLetterUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=60&userid=53&formdocno=131049"
+    },
+    {
+      "id": "proj-02",
+      "investigators": "Indranil Acharya",
+      "title": "Indian Knowledge System (IKS) through Digital Humanities: Translating Pandit Ishwar Chandra Vidyasagar’s Barnaparichay and Bankim Chandra Chatterjee’s Vande Mataram into Kudmali Language through Chisoi Script",
+      "role": "PI",
+      "agency": "Vidyasagar University Incubation Project",
+      "amountInr": "25000",
+      "durationYears": "1",
+      "durationMonths": "12",
+      "fromYear": "2026",
+      "toYear": "2027",
+      "status": "Ongoing",
+      "sourcePage": 8,
+      "sourceOrder": 2,
+      "sanctionLetterUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=60&userid=53&formdocno=131250"
+    },
+    {
+      "id": "proj-03",
+      "investigators": "Indranil Acharya",
+      "title": "Translation and Digitization of the Oral Performance Traditions of West Bengal",
+      "role": "Project Investigator",
+      "agency": "UGC",
+      "amountInr": "9500000",
+      "durationYears": "5",
+      "durationMonths": "0",
+      "fromYear": "2015",
+      "toYear": "2020",
+      "status": "Complete",
+      "sourcePage": 8,
+      "sourceOrder": 3
+    },
+    {
+      "id": "proj-04",
+      "investigators": "Indranil Acharya",
+      "title": "UGC Innovative Research Project Colonial to Post-Colonial: Re- Visiting the Cultural Cartographies of Adivasi Communities in West Bengal",
+      "role": "Principal Investigator",
+      "agency": "UGC",
+      "amountInr": "260000",
+      "durationYears": "2",
+      "durationMonths": "6",
+      "fromYear": "2015",
+      "toYear": "2017",
+      "status": "Complete",
+      "sourcePage": 8,
+      "sourceOrder": 4
+    },
+    {
+      "id": "proj-05",
+      "investigators": "Indranil Acharya",
+      "title": "Principal Investigator of UGC Major Research Project [F.No. 5- 97/2013 (HRP); dated 11.03.2013] entitled “Documentation, Translation and Analysis of Bengali Folk Drama in the Context of Endangerment”. Total grants: 9.35 lakhs",
+      "role": "Principal Investigator",
+      "agency": "UGC",
+      "amountInr": "935000",
+      "durationYears": "2",
+      "durationMonths": "0",
+      "fromYear": "2013",
+      "toYear": "2015",
+      "status": "Complete",
+      "sourcePage": 8,
+      "sourceOrder": 5
+    },
+    {
+      "id": "proj-06",
+      "investigators": "Indranil Acharya",
+      "title": "Deputy Coordinator in the UGC SAP-III DRS-I Project (2009-14) till 06.03.2013; thrust area: documentation and translation of Dalit and tribal literature in West Bengal. Total grants: 35.5 lakhs",
+      "role": "Deputy Coordinator",
+      "agency": "UGC",
+      "amountInr": "3550000",
+      "durationYears": "5",
+      "durationMonths": "0",
+      "fromYear": "2009",
+      "toYear": "2014",
+      "status": "Complete",
+      "sourcePage": 8,
+      "sourceOrder": 6
+    },
+    {
+      "id": "proj-07",
+      "investigators": "Indranil Acharya",
+      "title": "Completed one UGC MRP entitled “Black Words, White Page: A Historical and Critical Survey of Contemporary Aboriginal Fiction of Australia”; completed by December, 2008; grants received: Rs.75,000/-",
+      "role": "Principal Investigator",
+      "agency": "UGC",
+      "amountInr": "75000",
+      "durationYears": "2",
+      "durationMonths": "0",
+      "fromYear": "2007",
+      "toYear": "2009",
+      "status": "Complete",
+      "sourcePage": 9,
+      "sourceOrder": 7
+    }
+  ],
+  "invitedLectures": [
+    {
+      "id": "lec-001",
+      "slug": "lec-001-the-depiction-of-dalit-in-indian-literature",
+      "title": "The depiction of Dalit in Indian Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Deutsch-Indische Gesellschaft Köln / Indo-German Society Cologne",
+      "venue": "Cologne, Germany",
+      "date": "2026-06-10",
+      "sourcePage": 9,
+      "sourceOrder": 1,
+      "photos": [],
+      "description": null,
+      "level": "INTERNATIONAL",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128890"
+    },
+    {
+      "id": "lec-002",
+      "slug": "lec-002-joseph-c-miller-memorial-lecture",
+      "title": "Joseph C. Miller Memorial Lecture",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "University of Bonn, Germany",
+      "venue": "University of Bonn, Germany",
+      "date": "2026-06-08",
+      "sourcePage": 9,
+      "sourceOrder": 2,
+      "photos": [],
+      "description": null,
+      "level": "INTERNATIONAL",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128894"
+    },
+    {
+      "id": "lec-003",
+      "slug": "lec-003-dialogues-in-dis-continuities",
+      "title": "Dialogues in (Dis)Continuities",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Aliah University",
+      "venue": "Online",
+      "date": "2026-04-13",
+      "sourcePage": 9,
+      "sourceOrder": 3,
+      "photos": [],
+      "description": null,
+      "level": "REGIONAL",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=130278"
+    },
+    {
+      "id": "lec-004",
+      "slug": "lec-004-indian-knowledge-system-iks-and-its-impact-on-innovation",
+      "title": "INDIAN KNOWLEDGE SYSTEM (IKS) AND ITS IMPACT ON INNOVATION, ENTREPRENEURSHIP AND TECHNOLOGY DEVELOPMENT (IKS-IIETD-2026",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "NALBARI COLLEGE, ASSAM",
+      "venue": "NALBARI COLLEGE",
+      "date": "2026-03-12",
+      "sourcePage": 9,
+      "sourceOrder": 4,
+      "photos": [],
+      "description": null,
+      "level": "NATIONAL"
+    },
+    {
+      "id": "lec-005",
+      "slug": "lec-005-viksit-bharat-2047-accelerating-nation-building-through",
+      "title": "Viksit Bharat@2047: Accelerating Nation- Building through Inclusive Education and Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Tamralipta Mahavidyalaya",
+      "venue": "Department of English and Education of Tamralipta Mahavidyalaya",
+      "date": "2026-02-06",
+      "sourcePage": 9,
+      "sourceOrder": 5,
+      "photos": [],
+      "description": null,
+      "level": "STATE",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128413"
+    },
+    {
+      "id": "lec-006",
+      "slug": "lec-006-tusu-machhani-and-other-kudmali-folk-songs",
+      "title": "Tusu, Machhani, and other Kudmali Folk Songs",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Sidho, Kanho Birsa University, Purulia",
+      "venue": "Department of Kudmali, Sidho, Kanho Birsa University, Purulia",
+      "date": "2026-01-30",
+      "sourcePage": 9,
+      "sourceOrder": 6,
+      "photos": [],
+      "description": null,
+      "level": "REGIONAL",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128524"
+    },
+    {
+      "id": "lec-007",
+      "slug": "lec-007-challenges-and-politics-of-multilingual-translation-in-t",
+      "title": "CHALLENGES AND POLITICS OF MULTILINGUAL TRANSLATION IN THE CONTEXT OF EASTERN INDIA: INDIGENOUS PERSPECTIVES",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "SOUTH ASIAN EXCHANGES INTERNATIONAL CONFERENCE",
+      "venue": "ZOOM ONLINE MEETING",
+      "date": "2026-01-24",
+      "sourcePage": 9,
+      "sourceOrder": 7,
+      "photos": [],
+      "description": null,
+      "level": "INTERNATIONAL",
+      "certificateUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=5&userid=53&formdocno=128655"
+    },
+    {
+      "id": "lec-008",
+      "slug": "lec-008-aestheticism-in-art-and-literature",
+      "title": "Aestheticism in Art and Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Midnapore College",
+      "venue": "Midnapore College",
+      "date": "2026-01-13",
+      "sourcePage": 9,
+      "sourceOrder": 8,
+      "photos": [],
+      "description": null,
+      "level": "REGIONAL"
+    },
+    {
+      "id": "lec-009",
+      "slug": "lec-009-endangered-languages-and-cultures-of-eastern-india-an-in",
+      "title": "Endangered Languages and Cultures of Eastern India: An Inquest",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Vidyasagar University",
+      "venue": "B.N.Sasmal Hall",
+      "date": "Dec 3 2025",
+      "sourcePage": 9,
+      "sourceOrder": 9,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-010",
+      "slug": "lec-010-online-refresher-course-on-literary-studies-at-the-cross",
+      "title": "Online Refresher Course on Literary Studies at the Crossroads",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "University of Calcutta",
+      "venue": "Google Meet",
+      "date": "Nov 28 2025",
+      "sourcePage": 9,
+      "sourceOrder": 10,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-011",
+      "slug": "lec-011-ramananda-college",
+      "title": "Ramananda College",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ramananda College",
+      "venue": "Department of English, Ramananda College",
+      "date": "Nov 21 2025",
+      "sourcePage": 9,
+      "sourceOrder": 11,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-012",
+      "slug": "lec-012-the-field-as-text-ethnographic-and-empirical-methods-in",
+      "title": "The Field as Text: Ethnographic and Empirical Methods in English Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Rama Devi Women's University, Bhubaneswar",
+      "venue": "Department of English, Rama Devi Women's University, Bhubaneswar",
+      "date": "Sep 4 2025",
+      "sourcePage": 9,
+      "sourceOrder": 12,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-013",
+      "slug": "lec-013-biographies-histories-narratives-subjects",
+      "title": "Biographies: Histories, Narratives, Subjects",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Dharanidhar University",
+      "venue": "South Campus of Dharanidhar University",
+      "date": "Jul 25 2025",
+      "sourcePage": 9,
+      "sourceOrder": 13,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-014",
+      "slug": "lec-014-different-endangered-folk-cultures-and-traditions-of-nor",
+      "title": "Different Endangered Folk-cultures and Traditions of (northern) West Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Raiganj University",
+      "venue": "Department of English",
+      "date": "Apr 29 2025",
+      "sourcePage": 9,
+      "sourceOrder": 14,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-015",
+      "slug": "lec-015-exploring-sustainability-literary-environmentalism-and-e",
+      "title": "Exploring Sustainability, Literary Environmentalism And Ecological Ethics In Indian Sub-Continental Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Deshbandhu College",
+      "venue": "Conference Hall, Science Block",
+      "date": "Apr 9 2025",
+      "sourcePage": 9,
+      "sourceOrder": 15,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-016",
+      "slug": "lec-016-indian-drama-society-culture-tradition-and-heritage",
+      "title": "Indian Drama: Society-Culture, Tradition and Heritage",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ateswartala Sansktitika Manch, Department of Bengali, Vidyasagar University, Jana Sanskriti, Centre for the Theatre of the Oppressed",
+      "venue": "Ateswartala Sansktitika Manch",
+      "date": "Mar 29 2025",
+      "sourcePage": 9,
+      "sourceOrder": 16,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-017",
+      "slug": "lec-017-envisioning-janjatiya-gaurav-the-legacy-of-birsa-munda-a",
+      "title": "Envisioning Janjatiya Gaurav: The Legacy of Birsa Munda and the Decolonisation of 'Global' Indigenous Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Durgapur Women's College",
+      "venue": "College Auditorium",
+      "date": "Mar 26 2025",
+      "sourcePage": 9,
+      "sourceOrder": 17,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-018",
+      "slug": "lec-018-linguistic-diversity-identity-and-inclusivity-cultural-s",
+      "title": "Linguistic Diversity, Identity, and Inclusivity: Cultural Significance of Mother Tongues",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Bhatter College, Datan",
+      "venue": "Bhatter College",
+      "date": "Feb 21 2025",
+      "sourcePage": 9,
+      "sourceOrder": 18,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-019",
+      "slug": "lec-019-national-youth-day",
+      "title": "National Youth Day",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, S.R. Fatepuria College",
+      "venue": "Conference Hall",
+      "date": "Feb 7 2025",
+      "sourcePage": 9,
+      "sourceOrder": 19,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-020",
+      "slug": "lec-020-reviving-and-reimagining-indigenous-knowledge-traditions",
+      "title": "Reviving and Reimagining Indigenous Knowledge Traditions in Contemporary Discourses",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Rajiv Gandhi University, Arunachal Pradesh",
+      "venue": "Rajiv Gandhi University",
+      "date": "Jan 28 2025",
+      "sourcePage": 9,
+      "sourceOrder": 20,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-021",
+      "slug": "lec-021-world-of-folk-narratives-universality-varieties-and-meth",
+      "title": "World of Folk Narratives: Universality, Varieties and Methodology",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "The Asiatic Society, Kolkata",
+      "venue": "Vidyasagar Hall, The Asiatic Society",
+      "date": "Jan 23 2025",
+      "sourcePage": 9,
+      "sourceOrder": 21,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-022",
+      "slug": "lec-022-national-youth-day",
+      "title": "National Youth Day",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "NSS unit of K.D. College of Commerce & General Studies",
+      "venue": "K.D. College of Commerce and General Studies",
+      "date": "Jan 15 2025",
+      "sourcePage": 9,
+      "sourceOrder": 22,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-023",
+      "slug": "lec-023-importance-of-field-based-research-in-english-studies",
+      "title": "Importance of Field based Research in English Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, SBSS Mahavidyalaya",
+      "venue": "Goaltore",
+      "date": "Aug 8 2024",
+      "sourcePage": 9,
+      "sourceOrder": 23,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-024",
+      "slug": "lec-024-translation-of-dalit-and-tribal-literature-problems-and",
+      "title": "Translation of Dalit and Tribal Literature: Problems and Prospects",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ramakrishna Mission Residential College Narendrapur",
+      "venue": "Google Meet online platform",
+      "date": "Aug 3 2024",
+      "sourcePage": 9,
+      "sourceOrder": 24,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-025",
+      "slug": "lec-025-translating-dalit-and-tribal-literature-of-eastern-india",
+      "title": "Translating Dalit and Tribal Literature of Eastern India: Problems and Prospects",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Shri Shikshayatan College, Kolkata",
+      "venue": "Google Meet platform",
+      "date": "Jul 17 2024",
+      "sourcePage": 9,
+      "sourceOrder": 25,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-026",
+      "slug": "lec-026-translation-as-a-skill-and-art",
+      "title": "Translation as a Skill and Art",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "CENTIL, Department of Comparative Literature, Jadavpur University",
+      "venue": "Department of Comparative Literature, Jadavpur University",
+      "date": "Jul 5 2024",
+      "sourcePage": 9,
+      "sourceOrder": 26,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-027",
+      "slug": "lec-027-documentation-and-preservation-of-cultural-performance-t",
+      "title": "Documentation and Preservation of Cultural Performance Texts",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Narajole Raj College, One Day Workshop on Documentation of Cultural Texts",
+      "venue": "Smart Auditorium, Narajole Raj College",
+      "date": "Jun 28 2024",
+      "sourcePage": 10,
+      "sourceOrder": 27,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-028",
+      "slug": "lec-028-spoken-english-and-personality-development",
+      "title": "Spoken English and Personality Development",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Sociology",
+      "venue": "Aninda Basu Roy Memorial Hall, V.U.",
+      "date": "May 30 2024",
+      "sourcePage": 10,
+      "sourceOrder": 28,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-029",
+      "slug": "lec-029-crisis-of-folk-performance-traditions-in-bengal",
+      "title": "Crisis of Folk Performance Traditions in Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Bangiya Sahitya Samskriti Parishad, Dhaka, Bangladesh",
+      "venue": "Bangladesh Shilpakala Academy, Dhaka",
+      "date": "May 5 2024",
+      "sourcePage": 10,
+      "sourceOrder": 29,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-030",
+      "slug": "lec-030-dr-b-r-ambedkar-and-the-dalit-literary-movement",
+      "title": "Dr B. R. Ambedkar and the Dalit Literary Movement",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Anthropology, University of Calcutta",
+      "venue": "Iyer Hall, Ballygunge Science College, University of Calcutta",
+      "date": "Apr 19 2024",
+      "sourcePage": 10,
+      "sourceOrder": 30,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-031",
+      "slug": "lec-031-endangered-languages-and-cultures-of-eastern-india",
+      "title": "ENDANGERED LANGUAGES AND CULTURES OF EASTERN INDIA",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ramakrishna Mission Institute of Culture, Golpark",
+      "venue": "Ramakrishna Mission Institute of Culture, Golpark",
+      "date": "Apr 5 2024",
+      "sourcePage": 10,
+      "sourceOrder": 31,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-032",
+      "slug": "lec-032-representation-of-disaster-in-the-poetry-of-select-india",
+      "title": "Representation of Disaster in the Poetry of Select Indian Indigenous Languages",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Bodoland University",
+      "venue": "Department of English, Bodoland University, Kokrajhar, Assam",
+      "date": "Apr 2 2024",
+      "sourcePage": 10,
+      "sourceOrder": 32,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-033",
+      "slug": "lec-033-translating-tribal-literature-of-eastern-india-problems",
+      "title": "Translating Tribal Literature of Eastern India: Problems and Prospects",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Comparative Indian, Language and Literature, University of Calcutta",
+      "venue": "University of Calcutta",
+      "date": "Mar 22 2024",
+      "sourcePage": 10,
+      "sourceOrder": 33,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-034",
+      "slug": "lec-034-history-of-translation-of-tribal-literature-in-india-pro",
+      "title": "History of Translation of Tribal Literature in India: Problems and Prospects",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Comparative Indian Languages and Literature, University of Calcutta",
+      "venue": "Department of Comparative Indian Languages and Literature, University of Calcutta",
+      "date": "Mar 22 2024",
+      "sourcePage": 10,
+      "sourceOrder": 34,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-035",
+      "slug": "lec-035-eco-consciousness-and-indigeneity-a-study-of-select-trib",
+      "title": "Eco-consciousness and Indigeneity: A Study of Select Tribal Communities in Eastern India",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Humanities (English), Midnapore City College",
+      "venue": "Department of Humanities (English), Midnapore City College",
+      "date": "Mar 20 2024",
+      "sourcePage": 10,
+      "sourceOrder": 35,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-036",
+      "slug": "lec-036-decolonising-nature-literary-contexts",
+      "title": "Decolonising Nature: Literary Contexts",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Humanities (English), Midnapore City College",
+      "venue": "Midnapore City College",
+      "date": "Mar 20 2024",
+      "sourcePage": 10,
+      "sourceOrder": 36,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-037",
+      "slug": "lec-037-revisiting-indian-indigenous-literature-in-translation-a",
+      "title": "Revisiting Indian Indigenous Literature in Translation: A Study in the Context of Endangerment",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Journal of South Asian Exchanges",
+      "venue": "Online Platform",
+      "date": "Mar 10 2024",
+      "sourcePage": 10,
+      "sourceOrder": 37,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-038",
+      "slug": "lec-038-rc-in-modern-indian-languages",
+      "title": "RC in Modern Indian Languages",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "The University of Burdwan",
+      "venue": "Online Platform",
+      "date": "Feb 5 2024",
+      "sourcePage": 10,
+      "sourceOrder": 38,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-039",
+      "slug": "lec-039-anthropology-of-literature-negotiating-cultural-paradigm",
+      "title": "Anthropology of Literature: Negotiating Cultural Paradigms",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "United Indian Anthropology Forum (UIAF) for World Anthropology Congress, 2023",
+      "venue": "Kalinga Institute of Social Sciences (KISS)",
+      "date": "Aug 11 2023",
+      "sourcePage": 10,
+      "sourceOrder": 39,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-040",
+      "slug": "lec-040-translation-of-bhasha-literature-some-reflections",
+      "title": "Translation of Bhasha Literature: Some Reflections",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Centre for Translation for Indian Literatures, Department of Comparative Literature, Jadavpur University",
+      "venue": "Online Platform",
+      "date": "Aug 3 2023",
+      "sourcePage": 10,
+      "sourceOrder": 40,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-041",
+      "slug": "lec-041-new-trends-in-literary-studies-a-study-of-the-dnt-litera",
+      "title": "New Trends in Literary Studies: A Study of the DNT Literature of India",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC HRDC, Banaras Hindu University",
+      "venue": "Online Platform",
+      "date": "Jul 15 2023",
+      "sourcePage": 10,
+      "sourceOrder": 41,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-042",
+      "slug": "lec-042-endangered-indigenous-languages-of-south-asia-with-speci",
+      "title": "Endangered Indigenous Languages of South Asia with special reference to the Indian Situation",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, University of Gour Banga",
+      "venue": "Department of English, University of Gour Banga, Malda, West Bengal",
+      "date": "Apr 26 2023",
+      "sourcePage": 10,
+      "sourceOrder": 42,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-043",
+      "slug": "lec-043-identity-in-lodha-sabar-and-kharia-sabar-folk-narratives",
+      "title": "Identity in Lodha Sabar and Kharia Sabar Folk Narratives",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Central Sahitya Akademi and Odisha Sahitya Akademi",
+      "venue": "Odisha Sahitya Akademi, Bhubaneswar",
+      "date": "Apr 22 2023",
+      "sourcePage": 10,
+      "sourceOrder": 43,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-044",
+      "slug": "lec-044-english-studies-and-the-question-of-interdisciplinarity",
+      "title": "English Studies and the Question of Interdisciplinarity: A Study of Ethnographic Methods",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of Comparative Literature under the aegis of UGC HRDC, Jadavpur University, 08.01.2021, refresher course",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 44,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-045",
+      "slug": "lec-045-indigenous-literatures-of-australia-and-india-a-comparat",
+      "title": "Indigenous Literatures of Australia and India: A Comparatist Perspective in the Context of Endangerment, 22 January 2021",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Calcutta Comparatists 1919, the University of Calcutta",
+      "venue": "Streamyard online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 45,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-046",
+      "slug": "lec-046-comparative-literary-study-of-indigenous-languages-in-th",
+      "title": "Comparative Literary Study of Indigenous Languages in the context of Endangerment",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC Refresher Course organised by the Department of Comparative Literature, University of Calcutta, 13 March 2021",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 46,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-047",
+      "slug": "lec-047-promotion-of-tribal-languages-and-scripts-academic-persp",
+      "title": "Promotion of Tribal Languages and Scripts- Academic Perspective",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Tata Metaliks Limited, Regional Samvaad, 31st March, 2021",
+      "venue": "Streamyard online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 47,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-048",
+      "slug": "lec-048-aesthetics-of-dalit-literature",
+      "title": "Aesthetics of Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Jadavpur University, 7&8 April, 2021",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 48,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-049",
+      "slug": "lec-049-literature-from-the-margins-an-indian-indigenous-context",
+      "title": "Literature from the margins: An Indian Indigenous Context",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Folklore Foundation, Bhuvaneswar, 23rd May 2021",
+      "venue": "Zoom online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 49,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-050",
+      "slug": "lec-050-quality-research-and-citation-in-humanities",
+      "title": "Quality Research and Citation in Humanities",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Vidyasagar University Teachers Association 7 July 2021",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 50,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-051",
+      "slug": "lec-051-field-survey-and-documentation-of-dalit-and-tribal-cultu",
+      "title": "Field Survey and Documentation of Dalit and Tribal Cultural Texts",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Bhatter College Dantan 4 July 2021",
+      "venue": "Zoom online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 51,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-052",
+      "slug": "lec-052-redefining-language-in-the-modern-digital-era",
+      "title": "Redefining Language in the Modern Digital Era",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ambedkar College Tripura 1 July 2021",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2021",
+      "sourcePage": 10,
+      "sourceOrder": 52,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-053",
+      "slug": "lec-053-online-lecture-on-translation-of-dalit-and-adivasi-liter",
+      "title": "Online lecture on \"Translation of Dalit and Adivasi Literature: Issues, Challenges and Strategies \"",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Motilal Nehru College, University of Delhi, 2nd June 2020",
+      "venue": "Google Meet platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 10,
+      "sourceOrder": 53,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-054",
+      "slug": "lec-054-online-lecture-on-dr-ambedkar-and-the-idea-of-untouchabi",
+      "title": "Online lecture on \"Dr Ambedkar and the Idea of Untouchability in Indian Society\"",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Midnapore College Autonomous, 11th June 2020",
+      "venue": "Google Meet platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 10,
+      "sourceOrder": 54,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-055",
+      "slug": "lec-055-online-lecture-on-dalit-literature-an-overview",
+      "title": "Online lecture on \"Dalit Literature: An Overview\"",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Kharagpur College PG Section and Egra SSB College, 24th June 2020",
+      "venue": "Google Meet platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 10,
+      "sourceOrder": 55,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-056",
+      "slug": "lec-056-tribal-language-and-literature-an-introduction",
+      "title": "Tribal Language and Literature: An Introduction",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Amity University, Institute of English Studies, Kolkata, 02.07.2020",
+      "venue": "Microsoft Team platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 10,
+      "sourceOrder": 56,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-057",
+      "slug": "lec-057-indigenous-languages-oral-literature-and-tribal-culture",
+      "title": "Indigenous Languages, Oral Literature and Tribal Culture",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Pune Writers Group on 20th June 2020",
+      "venue": "Zoom Platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 57,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-058",
+      "slug": "lec-058-theory-of-cultural-marginality-and-the-study-of-dalit-li",
+      "title": "Theory of Cultural Marginality and the Study of Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "National Webinar on Cultural Theory organised by Scott Christian Autonomous College, M.S.University Tamil Nadu on 30.07.2020",
+      "venue": "Zoom Online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 58,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-059",
+      "slug": "lec-059-australian-aboriginal-writings-and-indian-indigenous-lit",
+      "title": "Australian Aboriginal Writings and Indian Indigenous Literature: A Study in the Context of Endangerment",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Faculty of Arts Communication and Indic Studies, Sri Sri University, Odisha, 13 August 2020",
+      "venue": "Zoom Online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 59,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-060",
+      "slug": "lec-060-literature-of-the-marginalised-a-study-in-the-indian-con",
+      "title": "Literature of the Marginalised: A Study in the Indian Context",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, University of Gour Banga, Malda, September 02, 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 60,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-061",
+      "slug": "lec-061-childhood-and-intersectionality-in-the-context-of-indian",
+      "title": "Childhood and Intersectionality in the context of Indian Dalit Literature in ICSSR sponsored national webinar",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "H.M.Memorial College Dakshineswar, Kolkata, 13 September 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 61,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-062",
+      "slug": "lec-062-dalit-literature-an-introduction",
+      "title": "Dalit Literature: An Introduction",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Midnapore City College, September 16, 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 62,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-063",
+      "slug": "lec-063-marginalised-literature-an-overview",
+      "title": "Marginalised Literature: An Overview",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, SBSSM College on 26th September 2020",
+      "venue": "StreamYard online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 63,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-064",
+      "slug": "lec-064-translation-of-bhasha-literature-some-reflections",
+      "title": "Translation of Bhasha Literature: Some Reflections",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Centre for the Translation of Indian Literature(CENTIL) Jadavpur University 27th September 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 64,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-065",
+      "slug": "lec-065-reflections-on-the-poetry-of-w-b-yeats",
+      "title": "Reflections on the Poetry of W.B. Yeats",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Nabagram Hiralal Pal College on 29.09.2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 65,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-066",
+      "slug": "lec-066-politics-of-indigeneity-in-the-indian-context-some-liter",
+      "title": "Politics of Indigeneity in the Indian Context: Some Literary Reflections",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "International Webinar organised by Jhargram Raj Govt. College, Girls Wing 14 October 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 66,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-067",
+      "slug": "lec-067-literature-from-the-margins-an-indian-indigenous-perspec",
+      "title": "Literature from the Margins: An Indian Indigenous Perspective",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Central University of Rajasthan, 21 October 2020",
+      "venue": "Zoom online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 67,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-068",
+      "slug": "lec-068-recent-trends-in-indigenous-languages-and-literature-a-s",
+      "title": "Recent Trends in Indigenous Languages and Literature: A Study of DNT Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC HRDC The University of Burdwan organized Refresher Course, 14th December 2020",
+      "venue": "Google Meet online platform",
+      "date": "Jan 1 2020",
+      "sourcePage": 11,
+      "sourceOrder": 68,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-069",
+      "slug": "lec-069-translation-of-indigenous-literature",
+      "title": "Translation of Indigenous Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "CENTIL,Department of Comparative Literature, 25 January 2019",
+      "venue": "Jadavpur University",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 69,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-070",
+      "slug": "lec-070-earnest-hemingway-the-old-man-and-the-sea",
+      "title": "Earnest Hemingway The Old Man and the Sea",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Netaji Subhas Open University ICT Enabled Lecture Series; 20 April 2019",
+      "venue": "NSOU Salt Lake Campus",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 70,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-071",
+      "slug": "lec-071-1-linguistic-ecology-of-india-2-endangered-languages-of",
+      "title": "1. Linguistic Ecology of India, 2. Endangered Languages of West Bengal, 3. Translation Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC HRDC Ranchi University; 01& 02 August 2019",
+      "venue": "Ranchi University Jharkhand",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 71,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-072",
+      "slug": "lec-072-seneca-thyestes-ancient-european-classics-series-audiovi",
+      "title": "Seneca Thyestes Ancient European Classics series, Audiovisual Lecture",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Netaji Subhas Open University, 31 October 2019",
+      "venue": "Media Centre, NSOU Salt Lake campus",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 72,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-073",
+      "slug": "lec-073-multilingualism-and-translation-issues-and-innovations",
+      "title": "Multilingualism and Translation: Issues and Innovations",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Centre for Applied Linguistics and Translation Studies",
+      "venue": "University of Hyderabad , 13 November 2019",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 73,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-074",
+      "slug": "lec-074-endangerment-of-minor-language-literature-in-the-post-co",
+      "title": "Endangerment of Minor Language Literature in the Post-Colonial Era",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Human Resource Development Centre, Burdwan University;UGC Refresher Course; 21st December 2019",
+      "venue": "The University of Burdwan",
+      "date": "Jan 1 2019",
+      "sourcePage": 11,
+      "sourceOrder": 74,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-075",
+      "slug": "lec-075-question-of-identity-and-the-endangered-tribal-languages",
+      "title": "Question of Identity and the Endangered Tribal Languages of Bengal: An Inquest",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "School of Language, Literature and Culture Studies, JNU, 15&16 March",
+      "venue": "Department of English, Jawaharlal Nehru University, New Delhi",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 75,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-076",
+      "slug": "lec-076-bangla-dalit-literature",
+      "title": "Bangla Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Debra College, Midnapore, 8th January",
+      "venue": "Department of English, Debra College",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 76,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-077",
+      "slug": "lec-077-translation-of-dalit-literature",
+      "title": "Translation of Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Hijli College, Midnapore, 7th March",
+      "venue": "Hijli College, Midnapore",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 77,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-078",
+      "slug": "lec-078-understanding-our-time",
+      "title": "Understanding Our Time",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "SAMAS 2018; Dakshinayan 29&30 January",
+      "venue": "Wardha and Nagpur, Maharastra",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 78,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-079",
+      "slug": "lec-079-future-of-printed-book-in-the-age-of-e-book",
+      "title": "Future of Printed Book in the Age of E-book",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "The Times of India Group",
+      "venue": "Press Corner, Kolkata International Book Fair",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 79,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-080",
+      "slug": "lec-080-endangered-languages-of-west-bengal-language-documentati",
+      "title": "Endangered Languages of West Bengal & Language Documentation",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC-Human Resource Development Centre, the University of Burdwan; 12th July, 2018",
+      "venue": "Burdwan University Summer School",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 80,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-081",
+      "slug": "lec-081-1-endangered-languages-and-cultures-2-language-documenta",
+      "title": "1. Endangered Languages and Cultures 2. Language Documentation",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "UGC- Human Resource Development Centre, Ranchi University, Jharkhand; 9th August, 2018; invited Resource Person",
+      "venue": "Ranchi University",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 81,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-082",
+      "slug": "lec-082-henry-fielding-and-the-early-18th-century-english-novel",
+      "title": "Henry Fielding and the early 18th Century English Novel T.S. Eliot and English Literary Criticism",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English (PG), Midnapore College (Autonomous); 21st August, 2018",
+      "venue": "Midnapore College",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 82,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-083",
+      "slug": "lec-083-critical-theory-recent-trends-in-english-studies",
+      "title": "Critical Theory: Recent Trends in English Studies",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English, Ravenshaw University, Cuttack, Odisha; 05 November, 2018.",
+      "venue": "Department of English, Ravenshaw University",
+      "date": "Jan 1 2018",
+      "sourcePage": 11,
+      "sourceOrder": 83,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-084",
+      "slug": "lec-084-dr-ambedkar-and-bangla-dalit-writing",
+      "title": "Dr Ambedkar and Bangla Dalit Writing",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Department of English and Cultural Studies, the University of Burdwan",
+      "venue": "The University of Burdwan 26&27 December",
+      "date": "Jan 1 2017",
+      "sourcePage": 11,
+      "sourceOrder": 84,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-085",
+      "slug": "lec-085-folklore-studies-a-threatened-discipline-in-the-indian-a",
+      "title": "Folklore Studies: A Threatened Discipline in the Indian Academia",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Indian Folklore Congress, 16-18 November",
+      "venue": "Manipur Central University, Imphal",
+      "date": "Jan 1 2017",
+      "sourcePage": 11,
+      "sourceOrder": 85,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-086",
+      "slug": "lec-086-writing-the-margins-negotiating-the-politics-of-translat",
+      "title": "Writing the Margins: Negotiating the Politics of Translating Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Routledge and West Bengal State University Barasat",
+      "venue": "Department of English, West Bengal State University, 22-24 November",
+      "date": "Jan 1 2017",
+      "sourcePage": 11,
+      "sourceOrder": 86,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-087",
+      "slug": "lec-087-dalit-literature-in-the-curriculum",
+      "title": "Dalit Literature in the Curriculum",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Government College, Dantan-II, Midnapore, 21st December",
+      "venue": "Government College, Dantan-II, Midnapore",
+      "date": "Jan 1 2017",
+      "sourcePage": 11,
+      "sourceOrder": 87,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-088",
+      "slug": "lec-088-mother-tongue-education-at-primary-level-a-case-study-of",
+      "title": "Mother Tongue Education at Primary Level- A Case Study of West Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Ghuman Bahubhasha Sahitya Sammelan, 4th April",
+      "venue": "Ghuman, Beas, Punjab",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 88,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-089",
+      "slug": "lec-089-unwritten-literature-oral-tradition",
+      "title": "Unwritten Literature/Oral Tradition",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Central Sahitya Akademi, 18&19 February",
+      "venue": "Sahitya Akademi, New Delhi",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 89,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-090",
+      "slug": "lec-090-language-documentation",
+      "title": "Language Documentation",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Linguistic Research Unit, Indian Statistical Institute, 17-21 October",
+      "venue": "Department of Linguistics, Manipur Central University",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 90,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-091",
+      "slug": "lec-091-tribal-language-endangerment-and-extinction-towards-a-ne",
+      "title": "Tribal Language Endangerment and Extinction: Towards a New Paradigm",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Sidho-Kanho-Birsa University,Purulia, 7-8 December",
+      "venue": "Sidho-Kanho-Birsa University, Purulia",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 91,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-092",
+      "slug": "lec-092-endangered-folk-drama-of-bengal",
+      "title": "Endangered Folk Drama of Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Academic Staff College, Banaras Hindu University, 06-26 December",
+      "venue": "physical presentation did not happen; sent ppt & documentary for screening",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 92,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-093",
+      "slug": "lec-093-bangla-dalit-literature",
+      "title": "Bangla Dalit Literature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Oxford University Press",
+      "venue": "India International Centre, New Delhi, 7th April",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 93,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-094",
+      "slug": "lec-094-endangered-languages-of-bengal",
+      "title": "Endangered Languages of Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Linguistic Research Unit, Indian Statistical Institute, Kolkata, 10-12 February",
+      "venue": "Indian Statistical Institute, Kolkata",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 94,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-095",
+      "slug": "lec-095-dalit-literature-and-endangered-tribal-languages",
+      "title": "Dalit Literature and Endangered Tribal Languages",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "British Council, Kolkata, 4th November",
+      "venue": "British Council Library, Kolkata",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 95,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-096",
+      "slug": "lec-096-literary-interpretation-of-nature",
+      "title": "Literary Interpretation of Nature",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "NSS Unit, Vidyasagar University, 11th August",
+      "venue": "Department of Sociology, Vidyasagar University",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 96,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-097",
+      "slug": "lec-097-quest-for-identity-in-the-poetry-of-yeats-and-eliot",
+      "title": "Quest for Identity in the Poetry of Yeats and Eliot",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "SBSS College, Goaltore, 23rd September",
+      "venue": "Goaltore, Midnapore",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 97,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-098",
+      "slug": "lec-098-politics-of-exclusion-in-indian-folk-theatre-a-study-of",
+      "title": "Politics of Exclusion in Indian Folk Theatre: A Study of some Endangered Forms of South Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Aliah University Kolkata, 14 January, 2016",
+      "venue": "Aliah University Kolkata",
+      "date": "Jan 1 2016",
+      "sourcePage": 12,
+      "sourceOrder": 98,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-099",
+      "slug": "lec-099-threatened-languages-of-west-bengal",
+      "title": "Threatened Languages of West Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Tata Steel Jamshedpur & Bhasha Baroda, 15-18 November",
+      "venue": "Jamshedpur, Tata Steel Tribal Conclave",
+      "date": "Jan 1 2015",
+      "sourcePage": 12,
+      "sourceOrder": 99,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-100",
+      "slug": "lec-100-peoples-linguistic-survey-of-india-and-the-role-of-g-n-d",
+      "title": "Peoples Linguistic Survey of India and the Role of G.N.Devy",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Bhasha Research and Publication Centre, Baroda, July 25",
+      "venue": "Baroda",
+      "date": "Jan 1 2015",
+      "sourcePage": 12,
+      "sourceOrder": 100,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-101",
+      "slug": "lec-101-language-in-education-policy-and-practice-in-india-the-c",
+      "title": "Language in Education Policy and Practice in India: The Case of West Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "State Council of Educational Research & Training, C.G., 21-23 February",
+      "venue": "Raipur, C.G.",
+      "date": "Jan 1 2014",
+      "sourcePage": 12,
+      "sourceOrder": 101,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-102",
+      "slug": "lec-102-orienting-trainers-introspecting-on-pcp-delivery",
+      "title": "Orienting Trainers: Introspecting on PCP Delivery",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Netaji Subhas Open University",
+      "venue": "NSOU, Kolkata",
+      "date": "Jan 1 2013",
+      "sourcePage": 12,
+      "sourceOrder": 102,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-103",
+      "slug": "lec-103-documentation-of-community-ethnography-and-eco-cultural",
+      "title": "Documentation of community ethnography and eco-cultural study in West Bengal",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Bhasha, Baroda, IGNOU &Lalit Kala Akademi New Delhi, 5-7 September",
+      "venue": "IGNOU& Sahitya Akademi, New Delhi",
+      "date": "Jan 1 2013",
+      "sourcePage": 12,
+      "sourceOrder": 103,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-104",
+      "slug": "lec-104-west-bengal-languages-in-global-languages-meet",
+      "title": "West Bengal languages in global languages meet",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "BHASHA, Baroda",
+      "venue": "Baroda",
+      "date": "Jan 1 2012",
+      "sourcePage": 12,
+      "sourceOrder": 104,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-105",
+      "slug": "lec-105-translation-ideology-and-politics-in-the-21st-century",
+      "title": "Translation, Ideology and Politics in the 21st Century",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "IGNOU",
+      "venue": "New Delhi",
+      "date": "Jan 1 2012",
+      "sourcePage": 12,
+      "sourceOrder": 105,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-106",
+      "slug": "lec-106-international-conference-on-public-diplomacy-in-theory-a",
+      "title": "international conference on Public Diplomacy in theory and practice",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Deakin University and Rajdhani College, university of Delhi",
+      "venue": "India International Centre, New Delhi",
+      "date": "Jan 1 2011",
+      "sourcePage": 12,
+      "sourceOrder": 106,
+      "photos": [],
+      "description": null
+    },
+    {
+      "id": "lec-107",
+      "slug": "lec-107-west-bengal-languages",
+      "title": "West Bengal languages",
+      "speaker": "Prof. Indranil Acharya",
+      "organizer": "Central University of Rajasthan",
+      "venue": "Ajmer",
+      "date": "Jan 1 2011",
+      "sourcePage": 12,
+      "sourceOrder": 107,
+      "photos": [],
+      "description": null
+    }
+  ],
+  "learnedSocieties": [
+    {
+      "id": "soc-01",
+      "society": "Reviewer, Contemporary Voice of Dalit",
+      "sourcePage": 12,
+      "sourceOrder": 1,
+      "membershipTitle": "Committee Member"
+    },
+    {
+      "id": "soc-02",
+      "society": "Reviewer, Egalitarian Roots of Dalit Aesthetics",
+      "sourcePage": 12,
+      "sourceOrder": 2
+    },
+    {
+      "id": "soc-03",
+      "society": "Reviewer, Contemporary Voice of Dalit, A Web of Science Indexed Journal",
+      "sourcePage": 12,
+      "sourceOrder": 3
+    },
+    {
+      "id": "soc-04",
+      "society": "American Comparative Literature Association (ACLA)",
+      "sourcePage": 12,
+      "sourceOrder": 4
+    },
+    {
+      "id": "soc-05",
+      "society": "Member, Steering Committee for Humanities in India partnership programme with University of East Anglia",
+      "sourcePage": 12,
+      "sourceOrder": 5
+    },
+    {
+      "id": "soc-06",
+      "society": "Member on the Committee constituted by the Ministry of Tribal Affairs, Govt of India for Tribal Freedom Fighters Museum",
+      "sourcePage": 12,
+      "sourceOrder": 6
+    },
+    {
+      "id": "soc-07",
+      "society": "External Member on the Advisory Committee of Adivasi Academy at Tejgadh, Baroda, first meeting on 04.02.19",
+      "sourcePage": 12,
+      "sourceOrder": 7
+    },
+    {
+      "id": "soc-08",
+      "society": "Adviser, Central Sahitya Akademi, New Delhi",
+      "sourcePage": 12,
+      "sourceOrder": 8
+    },
+    {
+      "id": "soc-09",
+      "society": "Member of the international Dalit research network",
+      "sourcePage": 12,
+      "sourceOrder": 9
+    },
+    {
+      "id": "soc-10",
+      "society": "Life Member, English Studies Association",
+      "sourcePage": 12,
+      "sourceOrder": 10
+    },
+    {
+      "id": "soc-11",
+      "society": "Member of Executive Committee on Australia-India Interdisciplinary Research Network",
+      "sourcePage": 12,
+      "sourceOrder": 11
+    },
+    {
+      "id": "soc-12",
+      "society": "Executive Member of Indian Folklore Congress",
+      "sourcePage": 12,
+      "sourceOrder": 12
+    },
+    {
+      "id": "soc-13",
+      "society": "Life Member of Comparative Literature Association of India",
+      "sourcePage": 12,
+      "sourceOrder": 13
+    },
+    {
+      "id": "soc-14",
+      "society": "Member of Indian Association for the Study of Australia",
+      "sourcePage": 12,
+      "sourceOrder": 14
+    },
+    {
+      "id": "soc-15",
+      "society": "Member of the National Editorial Collective of People’s Linguistic Survey of India conducted by Bhasha Research Centre, Baroda, which is a Centre of Excellence, Ministry of Tribal Affairs, Govt. of India.",
+      "sourcePage": 12,
+      "sourceOrder": 15
+    }
+  ],
+  "professionalBodies": [
+    {
+      "id": "body-001",
+      "activity": "Member, RAC, Jadavpur University",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 1,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131377"
+    },
+    {
+      "id": "body-002",
+      "activity": "External Examiner for Oral Defence, The Assam Royal Global University, Guwahati",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 2,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131252"
+    },
+    {
+      "id": "body-003",
+      "activity": "Member, Syllabus Committee, Sidho-Kanho-Birsha University",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 3,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131211"
+    },
+    {
+      "id": "body-004",
+      "activity": "Member, Academic Council",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 4,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131047"
+    },
+    {
+      "id": "body-005",
+      "activity": "Chairperson, PG Board of Studies, Sadhu Ramchand Murmu University of Jhargram",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 5,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131047"
+    },
+    {
+      "id": "body-006",
+      "activity": "Member, Board of Studies, Kharagpur College",
+      "period": "2026",
+      "sourcePage": 12,
+      "sourceOrder": 6,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=131047"
+    },
+    {
+      "id": "body-007",
+      "activity": "Member, Ph.D. Committee, Vidyasagar University",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 7
+    },
+    {
+      "id": "body-008",
+      "activity": "Member, Board of Studies, Panskura Banamali College",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 8,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=130262"
+    },
+    {
+      "id": "body-009",
+      "activity": "Subject expert for Interview, College of Engineering & Management, Kolaghat",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 9,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=129928"
+    },
+    {
+      "id": "body-010",
+      "activity": "Member, Ph.D. Committee, Prabhat Kumar College",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 10,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=129190"
+    },
+    {
+      "id": "body-011",
+      "activity": "External Expert, DRC, Amity University",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 11,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=128750"
+    },
+    {
+      "id": "body-012",
+      "activity": "Member of the Syllabus Committee for the PG Program in English, Sidho-Kanho-Birsa University",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 12,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=128653"
+    },
+    {
+      "id": "body-013",
+      "activity": "Member, RAC meeting, Midnapore College",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 13,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=128653"
+    },
+    {
+      "id": "body-014",
+      "activity": "Nominee, Governing Body, Sahid Matangini Hazra Government Degree College for Women",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 14,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=61&userid=53&formdocno=128653"
+    },
+    {
+      "id": "body-015",
+      "activity": "MEMBER, PRINTING AND PUBLICATION COMMITTEE",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 15
+    },
+    {
+      "id": "body-016",
+      "activity": "Member, Ph.D. Committee, Centre for Adivasi Studies and Museum, Vidyasagar University",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 16
+    },
+    {
+      "id": "body-017",
+      "activity": "Member, Screening Committee, Bajkul Milani Mahavidyalaya",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 17
+    },
+    {
+      "id": "body-018",
+      "activity": "Member, Translation Committee",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 18
+    },
+    {
+      "id": "body-019",
+      "activity": "Member, Press Media & Publicity Sub Committee",
+      "period": "2026",
+      "sourcePage": 13,
+      "sourceOrder": 19
+    },
+    {
+      "id": "body-020",
+      "activity": "committee member of first VUAA conference",
+      "period": "2008 to 2009",
+      "sourcePage": 13,
+      "sourceOrder": 20
+    },
+    {
+      "id": "body-021",
+      "activity": "Member VUTA since 2008",
+      "period": "2008 to 2018",
+      "sourcePage": 13,
+      "sourceOrder": 21
+    },
+    {
+      "id": "body-022",
+      "activity": "Member, Editorial Board, Journal of the Department of English( UGC-CARE GROUP 1), Vidyasagar University",
+      "period": "2008 to 2025",
+      "sourcePage": 13,
+      "sourceOrder": 22
+    },
+    {
+      "id": "body-023",
+      "activity": "committee member of VURSA international conferences",
+      "period": "2009 to 2011",
+      "sourcePage": 13,
+      "sourceOrder": 23
+    },
+    {
+      "id": "body-024",
+      "activity": "committee member of VUTA Silver Jubilee conference",
+      "period": "2010 to 2011",
+      "sourcePage": 13,
+      "sourceOrder": 24
+    },
+    {
+      "id": "body-025",
+      "activity": "Member, Editorial Board, Rupkatha Journal",
+      "period": "2013 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 25
+    },
+    {
+      "id": "body-026",
+      "activity": "Souvenir Committee Joint Convenor Vidyasagar Yuva Mahotsava 2016-17",
+      "period": "2016 to 2017",
+      "sourcePage": 13,
+      "sourceOrder": 26
+    },
+    {
+      "id": "body-027",
+      "activity": "Editor, Janajati Darpan",
+      "period": "2017 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 27
+    },
+    {
+      "id": "body-028",
+      "activity": "Chief Editor, Janajati Darpan, a Multilingual Publication Series on Dalit and Tribal Studies",
+      "period": "2017 to 2025",
+      "sourcePage": 13,
+      "sourceOrder": 28
+    },
+    {
+      "id": "body-029",
+      "activity": "Adjudicator of Ph.D. theses of University of Hyderabad, University of Delhi, JNU, JMI and others",
+      "period": "2018 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 29
+    },
+    {
+      "id": "body-030",
+      "activity": "Convener, Publication Committee, Vidyasagar University Alumni Association",
+      "period": "2019 to 2019",
+      "sourcePage": 13,
+      "sourceOrder": 30
+    },
+    {
+      "id": "body-031",
+      "activity": "External Member, PG Board of Studies, University of Gour Banga, Malda",
+      "period": "2019 to 2024",
+      "sourcePage": 13,
+      "sourceOrder": 31
+    },
+    {
+      "id": "body-032",
+      "activity": "External Member, PG Board of Studies, University of Kalyani",
+      "period": "2019 to 2024",
+      "sourcePage": 13,
+      "sourceOrder": 32
+    },
+    {
+      "id": "body-033",
+      "activity": "External Expert Member, Board of Research Studies, University of Burdwan",
+      "period": "2020 to 2020",
+      "sourcePage": 13,
+      "sourceOrder": 33
+    },
+    {
+      "id": "body-034",
+      "activity": "Member, Editorial Board, Middle Flight Journal",
+      "period": "2020 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 34
+    },
+    {
+      "id": "body-035",
+      "activity": "Member, PG BoS, Dantan College, Sabong College, Debra College, Belda College, Ghatal College",
+      "period": "2020 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 35
+    },
+    {
+      "id": "body-036",
+      "activity": "Subject Expert to screening/ selection committee under CAS in affiliated colleges of Vidyasagar University",
+      "period": "2020 to 2024",
+      "sourcePage": 13,
+      "sourceOrder": 36
+    },
+    {
+      "id": "body-037",
+      "activity": "NAAC Peer Team visit as Member Coordinator, Government College, Mysore, Karnataka",
+      "period": "2022 to 2022",
+      "sourcePage": 13,
+      "sourceOrder": 37
+    },
+    {
+      "id": "body-038",
+      "activity": "NAAC Peer Team visit as Member Coordinator, Government College, Bilaspur (CG)",
+      "period": "2022 to 2022",
+      "sourcePage": 13,
+      "sourceOrder": 38
+    },
+    {
+      "id": "body-039",
+      "activity": "Member of UG and PG Board of Studies in Midnapore College (Autonomous)",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 39
+    },
+    {
+      "id": "body-040",
+      "activity": "Member, Sponsorship Sub-committee, 75th year of Indian Independence",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 40
+    },
+    {
+      "id": "body-041",
+      "activity": "Resource Person in Refresher Course at University of Burdwan",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 41
+    },
+    {
+      "id": "body-042",
+      "activity": "Member of CIQA of CDOE",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 42
+    },
+    {
+      "id": "body-043",
+      "activity": "Reviewer, Contemporary Voice of Dalit Journal",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 43
+    },
+    {
+      "id": "body-044",
+      "activity": "Member, Curriculum Committee in Kurmali language",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 44
+    },
+    {
+      "id": "body-045",
+      "activity": "Editor, Newsletter, Vidyasagar University",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 45
+    },
+    {
+      "id": "body-046",
+      "activity": "Resource Person in Refresher Course at the University of Calcutta",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 46
+    },
+    {
+      "id": "body-047",
+      "activity": "Subject Expert of Mahishadal Raj College Research Centre",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 47
+    },
+    {
+      "id": "body-048",
+      "activity": "External Subject Expert for SRF upgradation at Jadavpur University",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 48
+    },
+    {
+      "id": "body-049",
+      "activity": "Chairperson of Vidyasagar Puraskar Committee",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 49
+    },
+    {
+      "id": "body-050",
+      "activity": "Member of Vidyasagar Memorial Lecture Committee",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 50
+    },
+    {
+      "id": "body-051",
+      "activity": "Member of Central Cultural Committee, Vidyasagar University",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 51
+    },
+    {
+      "id": "body-052",
+      "activity": "Member of collaboration and community committee of the RDC",
+      "period": "2022 to 2023",
+      "sourcePage": 13,
+      "sourceOrder": 52
+    },
+    {
+      "id": "body-053",
+      "activity": "Expert for the selection of resource persons at SRCM University of Jhargram",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 53
+    },
+    {
+      "id": "body-054",
+      "activity": "Member, Search Committee for Vidyasagar Puraskar",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 54
+    },
+    {
+      "id": "body-055",
+      "activity": "Member of Cine Club Committee, Vidyasagar University",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 55
+    },
+    {
+      "id": "body-056",
+      "activity": "Member, Ph.D. Committee, Department of Santali",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 56
+    },
+    {
+      "id": "body-057",
+      "activity": "Subject Expert of WBCSC",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 57
+    },
+    {
+      "id": "body-058",
+      "activity": "National Assessor of NAAC, Bengaluru (Member Coordinator in NAAC Peer Team Visits) , Bengaluru",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 58
+    },
+    {
+      "id": "body-059",
+      "activity": "Member, IQAC of CSSSC, Kolkata",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 59
+    },
+    {
+      "id": "body-060",
+      "activity": "Member, University Court",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 60
+    },
+    {
+      "id": "body-061",
+      "activity": "Member, Ph.D. Committee, Department of Hindi",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 61
+    },
+    {
+      "id": "body-062",
+      "activity": "Member of Content Creation and Monitoring Sub-committee for Betar Vidyasagar",
+      "period": "2022 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 62
+    },
+    {
+      "id": "body-063",
+      "activity": "Member, Screening Committee, IQAC, Centre for Studies in Social Sciences, Calcutta (CSSSC)",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 63
+    },
+    {
+      "id": "body-064",
+      "activity": "Chief Editor, Journal of the Department of English Vol. 16 & Vol. 17, Vidyasagar University",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 64
+    },
+    {
+      "id": "body-065",
+      "activity": "External Expert, Research Centre in Humanities and Social Sciences, PK College, Contai",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 65
+    },
+    {
+      "id": "body-066",
+      "activity": "Chairperson of PG BoS in English, Vidyasagar University",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 66
+    },
+    {
+      "id": "body-067",
+      "activity": "Member of Vidyasagar University Publication Committee",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 67
+    },
+    {
+      "id": "body-068",
+      "activity": "Head of the Department, English",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 68
+    },
+    {
+      "id": "body-069",
+      "activity": "Member, Standing Committee, Women's Studies Centre, Vidyasagar University",
+      "period": "2022 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 69
+    },
+    {
+      "id": "body-070",
+      "activity": "University Nominee, Governing Body, Raja N.L. Khan Women's College (Autonomous)",
+      "period": "2022 to 2026",
+      "sourcePage": 14,
+      "sourceOrder": 70
+    },
+    {
+      "id": "body-071",
+      "activity": "External Expert in Final PhD Viva voce, Raiganj University",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 71
+    },
+    {
+      "id": "body-072",
+      "activity": "External Expert in the Board of Studies of Narajole Raj College",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 72
+    },
+    {
+      "id": "body-073",
+      "activity": "Subject Expert to the Screening/ Selection Committee for Placement/Promotion of teachers under CAS, Government General Degree College, Narayangarh",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 73
+    },
+    {
+      "id": "body-074",
+      "activity": "University Expert for CAS at Ramnagar College",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 74
+    },
+    {
+      "id": "body-075",
+      "activity": "Member of Inspection Team for the establishment of research centre in Humanities in Ghatal College",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 75
+    },
+    {
+      "id": "body-076",
+      "activity": "External Expert in Final PhD Viva voce Bankura University 22.11.23",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 76
+    },
+    {
+      "id": "body-077",
+      "activity": "External Expert in Final PhD Viva voce University of Kalyani 21.11.23",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 77
+    },
+    {
+      "id": "body-078",
+      "activity": "NAAC Peer Team visit as Chairperson, UES Mahila Mahavidyalaya Solapur Maharashtra",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 78
+    },
+    {
+      "id": "body-079",
+      "activity": "NAAC Peer Team visit as Member Coordinator, College of Arts and Commerce, Gulbarga",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 79
+    },
+    {
+      "id": "body-080",
+      "activity": "NAAC Peer Team visit as Member Coordinator, Government College, Patharia (CG)",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 80
+    },
+    {
+      "id": "body-081",
+      "activity": "NAAC Peer Team visit as Member Coordinator, Government College (Autonomous), Vellore, Tamil Nadu",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 81
+    },
+    {
+      "id": "body-082",
+      "activity": "Committee for compilation of Vidyasagar Memorial Lecture since 1998",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 82
+    },
+    {
+      "id": "body-083",
+      "activity": "Committee for compilation of speeches on the occasion of 75 years of Indian Independence",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 83
+    },
+    {
+      "id": "body-084",
+      "activity": "Jury member for Sahitya Akademi Yuva Puraskar 2023 (English)",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 84
+    },
+    {
+      "id": "body-085",
+      "activity": "Subject Expert in RAC of Midnapore City College",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 85
+    },
+    {
+      "id": "body-086",
+      "activity": "Subject Expert for CAS promotion at Sambalpur University, Odisha",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 86
+    },
+    {
+      "id": "body-087",
+      "activity": "Subject Expert in Departmental Research Committee, Amity University CG",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 87
+    },
+    {
+      "id": "body-088",
+      "activity": "Member, Steering Committee for Humanities in India partnership programme with University of East Anglia",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 88
+    },
+    {
+      "id": "body-089",
+      "activity": "Member of Inspection Team to Midnapore City College",
+      "period": "2023 to 2023",
+      "sourcePage": 14,
+      "sourceOrder": 89
+    },
+    {
+      "id": "body-090",
+      "activity": "External Expert in the DRC of the Department of English, Amity University, Chhattisgarh",
+      "period": "2023 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 90
+    },
+    {
+      "id": "body-091",
+      "activity": "Member of Ninth Executive Council of Vidyasagar University",
+      "period": "2023 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 91
+    },
+    {
+      "id": "body-092",
+      "activity": "Chairperson of UG BoS in English, Vidyasagar University",
+      "period": "2023 to 2024",
+      "sourcePage": 14,
+      "sourceOrder": 92
+    },
+    {
+      "id": "body-093",
+      "activity": "Expert in the Selection Committee in the West Bengal College Service Commission",
+      "period": "2023 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 93
+    },
+    {
+      "id": "body-094",
+      "activity": "Subject Expert in Ph.D. programme of Midnapore College Research Centre",
+      "period": "2023 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 94
+    },
+    {
+      "id": "body-095",
+      "activity": "Jury Member, Sahitya Akademi Yuva Puraskar, 2023",
+      "period": "2023 to 2025",
+      "sourcePage": 15,
+      "sourceOrder": 95
+    },
+    {
+      "id": "body-096",
+      "activity": "External member of Faculty Council of Arts of Diamond Harbour Women's University for 3 years",
+      "period": "2023 to 2026",
+      "sourcePage": 15,
+      "sourceOrder": 96
+    },
+    {
+      "id": "body-097",
+      "activity": "External Expert of DRC at University of Gour Banga",
+      "period": "2023 to 2027",
+      "sourcePage": 15,
+      "sourceOrder": 97
+    },
+    {
+      "id": "body-098",
+      "activity": "Member, PG Board of Studies, Midnapore College Autonomous",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 98
+    },
+    {
+      "id": "body-099",
+      "activity": "Member, Search Committee for Vidyasagar Puraskar, 2024",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 99
+    },
+    {
+      "id": "body-100",
+      "activity": "External expert in CAS of college teachers at Chandrakona Vidyasagar Mahavidyalaya",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 100
+    },
+    {
+      "id": "body-101",
+      "activity": "External expert in PhD examination at MS University, Tirunelveli",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 101
+    },
+    {
+      "id": "body-102",
+      "activity": "External expert in PhD examination at MS University, Tirunelveli",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 102
+    },
+    {
+      "id": "body-103",
+      "activity": "External expert in PhD examination at MS University, Tirunelveli",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 103
+    },
+    {
+      "id": "body-104",
+      "activity": "External expert in PhD viva-voce examination at Jadavpur University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 104
+    },
+    {
+      "id": "body-105",
+      "activity": "Member of Research and Development Committee, Vidyasagar University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 105
+    },
+    {
+      "id": "body-106",
+      "activity": "External expert in CAS promotion of college teachers (Chandrakona Vidyasagar Mahavidyalaya)",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 106
+    },
+    {
+      "id": "body-107",
+      "activity": "External Adjudicator, Ph.D. Programme, Cotton University, Guwahati, Assam.",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 107
+    },
+    {
+      "id": "body-108",
+      "activity": "External Adjudicator, Ph.D. Programme, North Eastern Hill University, Shillong",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 108
+    },
+    {
+      "id": "body-109",
+      "activity": "Subject Expert in English for CAS in Govt. General Degree College, Narayangarh",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 109
+    },
+    {
+      "id": "body-110",
+      "activity": "Member, Screening Committee for Supervisorship of Ph.D. Programme in V.U. and its Research Centres",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 110
+    },
+    {
+      "id": "body-111",
+      "activity": "Research Work Adjudicator in English of Cotton University, Guwahati and NEHU, Shillong",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 111
+    },
+    {
+      "id": "body-112",
+      "activity": "Member Convenor of the Screening Committee for the selection of Research Supervisors in English",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 112
+    },
+    {
+      "id": "body-113",
+      "activity": "PG BoS Member of Kharagpur College",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 113
+    },
+    {
+      "id": "body-114",
+      "activity": "Member, Editorial Board, Vidyasagar Rachana Samagra",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 114
+    },
+    {
+      "id": "body-115",
+      "activity": "External Expert at Departmental Research Committee, Department of English, The Sanskrit College and University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 115
+    },
+    {
+      "id": "body-116",
+      "activity": "Subject Expert to the Screening/ Selection Committee for Placement/ Promotion of teachers under CAS, Chandrakona Vidyasagar Mahavidyalaya",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 116
+    },
+    {
+      "id": "body-117",
+      "activity": "Member, Faculty Council of Arts, Diamond Harbour Women's University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 117
+    },
+    {
+      "id": "body-118",
+      "activity": "External Expert, Departmental Research Committee (DRC) of the Department/ Discipline of English",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 118
+    },
+    {
+      "id": "body-119",
+      "activity": "External member of the PG Board of Studies in English at Ghatal Satabarsiki Mahavidyalaya",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 119
+    },
+    {
+      "id": "body-120",
+      "activity": "External member of the PG Board of Studies in English at Kharagpur College",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 120
+    },
+    {
+      "id": "body-121",
+      "activity": "External Expert in the RAC meeting in the Biodiversity and Environmental Sciences, Research Centre of Midnapore City College",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 121
+    },
+    {
+      "id": "body-122",
+      "activity": "External member in the Research Advisory Committee, Department of English, Sidho-Kanho-Birsha University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 122
+    },
+    {
+      "id": "body-123",
+      "activity": "External Examiner for Ph.D. thesis, Ravenshaw University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 123
+    },
+    {
+      "id": "body-124",
+      "activity": "Member of Research and Development Cell (IPR, Legal & Ethical Matters, Committee 5)",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 124
+    },
+    {
+      "id": "body-125",
+      "activity": "Member, Research Policy and IPR Policy, Vidyasagar University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 125
+    },
+    {
+      "id": "body-126",
+      "activity": "External Expert for JRF to SRF upgradation at the University of Calcutta",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 126
+    },
+    {
+      "id": "body-127",
+      "activity": "External Expert for Final Viva Voce for Ph.D. in English at Rabindra Bharati University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 127
+    },
+    {
+      "id": "body-128",
+      "activity": "University Expert, CAS, Ramnagar College",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 128
+    },
+    {
+      "id": "body-129",
+      "activity": "Moderator, Sidhu-Kanu-Birsa University",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 129
+    },
+    {
+      "id": "body-130",
+      "activity": "Member of the Inspection Team to visit Ghatal Rabindra Satabarsiki Mahavidyalaya",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 130
+    },
+    {
+      "id": "body-131",
+      "activity": "Chairman of Press Media and Publicity Sub- Committee",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 131
+    },
+    {
+      "id": "body-132",
+      "activity": "Translation Project Advisor, Rupkatha Journal",
+      "period": "2024 to 2024",
+      "sourcePage": 15,
+      "sourceOrder": 132
+    },
+    {
+      "id": "body-133",
+      "activity": "Member, Steering Committee, NIRF",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 133
+    },
+    {
+      "id": "body-134",
+      "activity": "Member, Board of Research Studies, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 134
+    },
+    {
+      "id": "body-135",
+      "activity": "Member, Board of Studies, Kharagpur College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 135
+    },
+    {
+      "id": "body-136",
+      "activity": "Member, Steering Committee, NIRF, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 136
+    },
+    {
+      "id": "body-137",
+      "activity": "Subject Expert, Selection Committee, Panskura Banamali College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 137
+    },
+    {
+      "id": "body-138",
+      "activity": "Member, Board of Studies, Sidho- Kanho-Birsha University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 138
+    },
+    {
+      "id": "body-139",
+      "activity": "Subject Expert, Sabang Sajanikanta Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 139
+    },
+    {
+      "id": "body-140",
+      "activity": "Subject Expert, Selection Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 140
+    },
+    {
+      "id": "body-141",
+      "activity": "Member, Board of Research Studies, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 141
+    },
+    {
+      "id": "body-142",
+      "activity": "External Expert, Diamond Harbour Women's University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 142
+    },
+    {
+      "id": "body-143",
+      "activity": "Member, Sub-committee of Drama/ Theatre Club",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 143
+    },
+    {
+      "id": "body-144",
+      "activity": "Member, University Theme Song Committee",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 144
+    },
+    {
+      "id": "body-145",
+      "activity": "Member, Pre-submission Seminar of Research Scholars, Prabhat College, Contai",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 145
+    },
+    {
+      "id": "body-146",
+      "activity": "Member, Search Committee, Vidyasagar Puraskar, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 146
+    },
+    {
+      "id": "body-147",
+      "activity": "Subject Expert, Pre-Registration Seminar, Mahishadal Raj College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 147
+    },
+    {
+      "id": "body-148",
+      "activity": "Subject Expert, Screening Committee, Sabang Sajanikanta Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 148
+    },
+    {
+      "id": "body-149",
+      "activity": "Subject Expert, Selection Committee, Panskura Banamali College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 149
+    },
+    {
+      "id": "body-150",
+      "activity": "Member, Board of Research Studies, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 150
+    },
+    {
+      "id": "body-151",
+      "activity": "Member, screening Committee, Hijli College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 151
+    },
+    {
+      "id": "body-152",
+      "activity": "Member, Selection Committee, Sitananda College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 152
+    },
+    {
+      "id": "body-153",
+      "activity": "Member, Academic Council, Bhatter College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 153
+    },
+    {
+      "id": "body-154",
+      "activity": "Expert, Ph.D. Committee, Mahishadal Raj College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 154
+    },
+    {
+      "id": "body-155",
+      "activity": "Subject Expert, Panskura Banamali College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 155
+    },
+    {
+      "id": "body-156",
+      "activity": "Member, Inspection Team, Swarnamoyee Jogendranath Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 156
+    },
+    {
+      "id": "body-157",
+      "activity": "Committee Member, IPR, Legal & Ethical Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 157
+    },
+    {
+      "id": "body-158",
+      "activity": "Committee Member, Collaboration & Consultancy Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 158
+    },
+    {
+      "id": "body-159",
+      "activity": "Committee Member, Research Programme & Policy Development Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 159
+    },
+    {
+      "id": "body-160",
+      "activity": "Inspection Team Member, Siddhinath Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 160
+    },
+    {
+      "id": "body-161",
+      "activity": "Nodal Person, Mock Test for NET/SET for the Students",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 161
+    },
+    {
+      "id": "body-162",
+      "activity": "Nominee, Mahishadal Raj College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 162
+    },
+    {
+      "id": "body-163",
+      "activity": "Member, Research and Development Cell",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 163
+    },
+    {
+      "id": "body-164",
+      "activity": "Member, Academic Council, Bhatter College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 164
+    },
+    {
+      "id": "body-165",
+      "activity": "Member, Board of Studies, Kharagpur College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 165
+    },
+    {
+      "id": "body-166",
+      "activity": "Member, Committee, Post Graduate Board of Studies, University of Kalyani",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 166
+    },
+    {
+      "id": "body-167",
+      "activity": "Subject Expert, Selection Committee, Sitananda College.",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 167
+    },
+    {
+      "id": "body-168",
+      "activity": "University Nominee, Bhatter College (Autonomous).",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 168
+    },
+    {
+      "id": "body-169",
+      "activity": "Resource Person, Fulbright Mentoring Session, Tripura University.",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 169
+    },
+    {
+      "id": "body-170",
+      "activity": "University Nominee, Bhatter College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 170
+    },
+    {
+      "id": "body-171",
+      "activity": "Subject Expert, Selection Committee, Sitananda College",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 171
+    },
+    {
+      "id": "body-172",
+      "activity": "Subject Expert, Selection Committee, Raja Narendralal Khan Women's College (Autonomous)",
+      "period": "2025 to 2025",
+      "sourcePage": 16,
+      "sourceOrder": 172
+    },
+    {
+      "id": "body-173",
+      "activity": "External Expert, PhD Viva Announcement, Jawaharlal Nehru University",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 173
+    },
+    {
+      "id": "body-174",
+      "activity": "Chief Editor, Indigenous Wisdom, a Multidisciplinary Journal of Indigenous Studies",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 174
+    },
+    {
+      "id": "body-175",
+      "activity": "Member, Inspection Committee, Midnapore City College",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 175
+    },
+    {
+      "id": "body-176",
+      "activity": "Member, 10th Governing Body, Raja Narendralal Khan Women's College (Autonomous)",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 176
+    },
+    {
+      "id": "body-177",
+      "activity": "Member, Board of Studies(UG), Midnapore College",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 177
+    },
+    {
+      "id": "body-178",
+      "activity": "Visiting Team Member, National Council for Teacher Education",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 178
+    },
+    {
+      "id": "body-179",
+      "activity": "Subject Expert for Selection Committee, Pingla Thana Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 179
+    },
+    {
+      "id": "body-180",
+      "activity": "Subject Expert to the Selection Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 180
+    },
+    {
+      "id": "body-181",
+      "activity": "Subject Expert to the Screening Committee, Vidyasagar University",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 181
+    },
+    {
+      "id": "body-182",
+      "activity": "Subject Expert in CAS in Bhatter College, Dantan",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 182
+    },
+    {
+      "id": "body-183",
+      "activity": "Subject Expert for selection committee in Shahid Matangini Hazra Government General Degree College For Women",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 183
+    },
+    {
+      "id": "body-184",
+      "activity": "External Expert for selection committee in Debra Thana Sahid Kshudiram Smriti Mahavidyalaya",
+      "period": "2025 to 2025",
+      "sourcePage": 17,
+      "sourceOrder": 184
+    }
+  ],
+  "conferencesAttended": [
+    {
+      "id": "ca-01",
+      "title": "Biographies: Histories, Narratives, Subjects",
+      "role": "Resource Person",
+      "date": "Jul 25 2025",
+      "heldAtAndOrganiser": "Department of English, Dharanidhar University",
+      "sourcePage": 17,
+      "sourceOrder": 1
+    },
+    {
+      "id": "ca-02",
+      "title": "Khon Performance Tradition",
+      "role": "Resource Person",
+      "date": "Apr 28 2025",
+      "heldAtAndOrganiser": "Khon Academy and Research Centre, Kushimandi, Dakshin Dinajpur",
+      "sourcePage": 17,
+      "sourceOrder": 2
+    },
+    {
+      "id": "ca-03",
+      "title": "Politics of Narratives: Contextualizing Indigeneity and Cultural Anxiety in Literature",
+      "role": "Resource Person",
+      "date": "Feb 20 2025",
+      "heldAtAndOrganiser": "Department of Humanities (English), Midnapore City College",
+      "sourcePage": 17,
+      "sourceOrder": 3
+    },
+    {
+      "id": "ca-04",
+      "title": "World of Folk Narratives: Universality, Varieties and Methodology",
+      "role": "Resource Person",
+      "date": "Jan 24 2025",
+      "heldAtAndOrganiser": "The Asiatic Society, Kolkata",
+      "sourcePage": 17,
+      "sourceOrder": 4
+    },
+    {
+      "id": "ca-05",
+      "title": "Fulbright-Nehru Orientation Programme for the Recipients",
+      "role": "Registered Participant as recipient of FNAPE",
+      "date": "May 22 2024",
+      "heldAtAndOrganiser": "The Lalit, New Delhi USIEF, New Delhi & Fulbright Commission in India",
+      "sourcePage": 17,
+      "sourceOrder": 5
+    },
+    {
+      "id": "ca-06",
+      "title": "American Comparative Literature Association Annual Meet 2024",
+      "role": "Paper Presenter",
+      "date": "Mar 17 2024",
+      "heldAtAndOrganiser": "American Comparative Literature Association, Held at Montreal",
+      "sourcePage": 17,
+      "sourceOrder": 6
+    },
+    {
+      "id": "ca-07",
+      "title": "1st Aesthetix International Conference on Indian Arts and Literature",
+      "role": "Distinguished Speaker",
+      "date": "Mar 10 2024",
+      "heldAtAndOrganiser": "Aesthetix Journal of Indian Studies In Collaboration With California Institute of Integral Studies, USA Tribhuvan University, Padmakanya Multiple Campus, Nepal Government Brajalal College, Bangladesh",
+      "sourcePage": 17,
+      "sourceOrder": 7
+    },
+    {
+      "id": "ca-08",
+      "title": "Sixth International Conference on the Unfinished Legacy of Dr. B.R. Ambedkar: Law, Caste, and the Pursuit of Justice",
+      "role": "Paper Presenter",
+      "date": "Oct 21 2023",
+      "heldAtAndOrganiser": "Brandeis University",
+      "sourcePage": 17,
+      "sourceOrder": 8
+    },
+    {
+      "id": "ca-09",
+      "title": "Two-day International Conference on South Asian Literature and Culture: Interdisciplinary Perspectives",
+      "role": "Invited Speaker",
+      "date": "Apr 26 2023",
+      "heldAtAndOrganiser": "Department of English, University of Gour Banga",
+      "sourcePage": 17,
+      "sourceOrder": 9
+    },
+    {
+      "id": "ca-10",
+      "title": "Role of Women towards Sustainable Development",
+      "role": "Chairperson",
+      "date": "Mar 24 2023",
+      "heldAtAndOrganiser": "Women's Studies Centre, Vidyasagar University",
+      "sourcePage": 17,
+      "sourceOrder": 10
+    },
+    {
+      "id": "ca-11",
+      "title": "Virtual Assessors Orientation Programme",
+      "role": "Invited participant",
+      "date": "Jan 1 2021",
+      "heldAtAndOrganiser": "NAAC Bangalore organized on Cisco Webex platform 12 and 13 July 2021",
+      "sourcePage": 17,
+      "sourceOrder": 11
+    },
+    {
+      "id": "ca-12",
+      "title": "International seminar on \"Hul Revisited- The Santal Rebellion of 1855\" June 29&30, 2020",
+      "role": "Active participant",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "Online seminar; RUSA 2.0 Jadavpur University",
+      "sourcePage": 17,
+      "sourceOrder": 12
+    },
+    {
+      "id": "ca-13",
+      "title": "International Conference on Recent Advances in Interdisciplinary Humanities 20-22 August 2020",
+      "role": "Invited resource person cum session chair",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "Zoom online platform Rupkatha Journal of Interdisciplinary Studies in collaboration with IIT Patna and Shiksha Anusandhan University, Odisha",
+      "sourcePage": 17,
+      "sourceOrder": 13
+    },
+    {
+      "id": "ca-14",
+      "title": "Allure of the Archive: A Study of the Select Neo Victorian Novels",
+      "role": "External Expert",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "Department of English, University of Burdwan, 22 January 2020, Open Seminar cum PhD viva voce",
+      "sourcePage": 17,
+      "sourceOrder": 14
+    },
+    {
+      "id": "ca-15",
+      "title": "Baul Tradition: An Eternal Journey towards Mysticism",
+      "role": "Invited speaker",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "India International Centre, New Delhi; Centre for Cultural Studies and Development; 15th February, 2020",
+      "sourcePage": 17,
+      "sourceOrder": 15
+    },
+    {
+      "id": "ca-16",
+      "title": "National Folklore Conference",
+      "role": "Keynote Speaker",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "S.P. Jain Auditorium, South Campus, University of Delhi, organised by Department of English, University of Delhi, 28-29 February 2020",
+      "sourcePage": 18,
+      "sourceOrder": 16
+    },
+    {
+      "id": "ca-17",
+      "title": "International Conference on Gandhi after 150 years",
+      "role": "Plenary Speaker and Session Chair",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "S.P. Jain Auditorium, South Campus, University of Delhi, organised by the Department of English, Delhi University, 4-5 March 2020",
+      "sourcePage": 18,
+      "sourceOrder": 17
+    },
+    {
+      "id": "ca-18",
+      "title": "Open Interactive Workshop on Ethnographic Research Methods in English Studies",
+      "role": "Visiting Resource Person",
+      "date": "Jan 1 2020",
+      "heldAtAndOrganiser": "North Campus, University of Delhi, organised by the Department of English, University of Delhi, 3rd March 2020",
+      "sourcePage": 18,
+      "sourceOrder": 18
+    },
+    {
+      "id": "ca-19",
+      "title": "Dalit Literature: Texts and Contexts",
+      "role": "Invited Presenter",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "University of Delhi; Department of English, DU, 13-15 March, 2019",
+      "sourcePage": 18,
+      "sourceOrder": 19
+    },
+    {
+      "id": "ca-20",
+      "title": "Performance workshop on Banabibi Pala under the aegis of UGC SAP III DRS II Research project",
+      "role": "Co-Investigator; 11&12 Jan, 2019",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Sajnekhali Sunderban; Bhai Bhai Jatra Sangha, Sajnekhali, Gosaba, Sunderban",
+      "sourcePage": 18,
+      "sourceOrder": 20
+    },
+    {
+      "id": "ca-21",
+      "title": "PhD Open seminar and viva-voce on Chinese American Immigrant Fiction",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Scott Christian (Autonomous) College, Nagercoil, Manonmaniam Sundernar University, Tirunelveli, Tamil Nadu, 22.01.2019",
+      "sourcePage": 18,
+      "sourceOrder": 21
+    },
+    {
+      "id": "ca-22",
+      "title": "Gandhi inspired literature; 30 and 31 January 2019",
+      "role": "Invited Presenter",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Centre for Multidisciplinary Research, Dharwad, Karnataka",
+      "sourcePage": 18,
+      "sourceOrder": 22
+    },
+    {
+      "id": "ca-23",
+      "title": "Open seminar and viva voce for MPhil dissertation on folk literature for the children",
+      "role": "External expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Vidyasagar University via Skype Centre for English Studies, JNU, 07.02.19",
+      "sourcePage": 18,
+      "sourceOrder": 23
+    },
+    {
+      "id": "ca-24",
+      "title": "Performance Workshop on Kora Tribal Jatra",
+      "role": "Co Investigator",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Kora village near Jhargram; Kora Samaj; 25 March 2019",
+      "sourcePage": 18,
+      "sourceOrder": 24
+    },
+    {
+      "id": "ca-25",
+      "title": "Field based research workshop with Birhor and Kharia Sabar tribal communities; 30&31 March 2019",
+      "role": "Co- Investigator",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Baghmundi and Bandwan blocks in Purulia district; organised by UGC SAP-III,DRS-II Department of English, Vidyasagar University",
+      "sourcePage": 18,
+      "sourceOrder": 25
+    },
+    {
+      "id": "ca-26",
+      "title": "Workshop on New Humanities and Academic Social Responsibility",
+      "role": "Invited Resource Person",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Buddhadev Basu Sabhagriha Jadavpur University; organised by CENTIL, Department of Comparative Literature; 13 June 2019",
+      "sourcePage": 18,
+      "sourceOrder": 26
+    },
+    {
+      "id": "ca-27",
+      "title": "M.Phil viva voce and seminar presentation on the Naha Culture of Kurbati Irani Community",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Department of Comparative Literature, Jadavpur University, 13 June, 2019",
+      "sourcePage": 18,
+      "sourceOrder": 27
+    },
+    {
+      "id": "ca-28",
+      "title": "PhD open seminar and viva voce on Ethnic Identity and Revivalism: Compiling, Translating and Analysing Meitei Folktales",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Held via Skype in the Computer Centre, VU; organised by Centre for English Studies, JNU",
+      "sourcePage": 18,
+      "sourceOrder": 28
+    },
+    {
+      "id": "ca-29",
+      "title": "National seminar on Humanism and after: Literatures journey from humanism to cyber culture and other forms of post humanism",
+      "role": "Invited session chairperson",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Department of English, Midnapore College; 25 September, 2019",
+      "sourcePage": 18,
+      "sourceOrder": 29
+    },
+    {
+      "id": "ca-30",
+      "title": "PhD final viva voce and open seminar on Folklore, Ecology and the Plays of J.M.Synge",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Department of English Aliah University, Kolkata, 27th December 2019",
+      "sourcePage": 18,
+      "sourceOrder": 30
+    },
+    {
+      "id": "ca-31",
+      "title": "MPhil viva voce and open seminar on crime and globalisation in South Asian Fictions",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "Department of English, the University of Burdwan; 11 September, 2019",
+      "sourcePage": 18,
+      "sourceOrder": 31
+    },
+    {
+      "id": "ca-32",
+      "title": "MPhil Viva voce and open seminar on Translation Theory",
+      "role": "External Expert",
+      "date": "Jan 1 2019",
+      "heldAtAndOrganiser": "University of Hyderabad, Centre for Applied Linguistics and Translation Studies, 14 November 2019",
+      "sourcePage": 18,
+      "sourceOrder": 32
+    },
+    {
+      "id": "ca-33",
+      "title": "PhD pre-submission seminar lecture",
+      "role": "External Expert",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Department of English Aliah University, Kolkata",
+      "sourcePage": 18,
+      "sourceOrder": 33
+    },
+    {
+      "id": "ca-34",
+      "title": "National Workshop on Translation of Border Literature in Bangla",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Department of English and Culture Studies, the University of Burdwan; 05&06 December, 2018",
+      "sourcePage": 18,
+      "sourceOrder": 34
+    },
+    {
+      "id": "ca-35",
+      "title": "Workshop on Writings from the Sunderbans",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Department of Comparative Literature, Jadavpur University; Centre for Translation of Indian Languages (CENTIL) Project Anuvad;20th December",
+      "sourcePage": 18,
+      "sourceOrder": 35
+    },
+    {
+      "id": "ca-36",
+      "title": "M.Phil. Viva-Voce Presentation",
+      "role": "External Expert",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Jadavpur University Department of English",
+      "sourcePage": 18,
+      "sourceOrder": 36
+    },
+    {
+      "id": "ca-37",
+      "title": "M.Phil. Viva-Voce Presentation",
+      "role": "External Expert",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "University of Calcutta Department of English",
+      "sourcePage": 18,
+      "sourceOrder": 37
+    },
+    {
+      "id": "ca-38",
+      "title": "Literary Translation: Problems, Poetics and Politics",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Jadavpur University; Sahitya Akademi and CENTIL, Department of Comparative Literature, Jadavpur University, 24 September 2018",
+      "sourcePage": 18,
+      "sourceOrder": 38
+    },
+    {
+      "id": "ca-39",
+      "title": "84th PEN Congress on Truth, Freedom and Diversity- Language Diversity and Language Rights",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Savitribai Phule Pune University; PEN South India, Bhasha Baroda & Pune University; 27-29 September 2018",
+      "sourcePage": 18,
+      "sourceOrder": 39
+    },
+    {
+      "id": "ca-40",
+      "title": "International Workshop on the Regional Variations of the Mahabharata",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Odisha Tourism Development Corporation Complex; organized by Indira Gandhi National Centre for the Arts, Ministry of Culture, Govt. of India and Ministry of Culture, Govt. of Odisha; 27-28 August, 2018",
+      "sourcePage": 19,
+      "sourceOrder": 40
+    },
+    {
+      "id": "ca-41",
+      "title": "International Workshop on Academic Social Responsibility; 26&27 July, 2018",
+      "role": "Resource Person",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Department of Comparative Literature, Jadavpur University; Organised by Project Anuvad UGC UPE2 and University of East Anglia, United Kingdom",
+      "sourcePage": 19,
+      "sourceOrder": 41
+    },
+    {
+      "id": "ca-42",
+      "title": "M.Phil. Viva-Voce and seminar presentation",
+      "role": "External Expert",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "Department of English Central University of Sikkim Gangtok, Sikkim 20 November, 2018",
+      "sourcePage": 19,
+      "sourceOrder": 42
+    },
+    {
+      "id": "ca-43",
+      "title": "Performance and the Prospects of the Tribal Folkloric Traditions of Eastern India",
+      "role": "Session Chair",
+      "date": "Jan 1 2018",
+      "heldAtAndOrganiser": "APJ Abdul Kalam Hall, Vidyasagar University; organised by SAP- III,DRS-II, Department of English, Vidyasagar University; 20&21 March, 2018",
+      "sourcePage": 19,
+      "sourceOrder": 43
+    },
+    {
+      "id": "ca-44",
+      "title": "Changing Contours of Adivasi Society and Culture: Crises and Negotiations; 22-24 March,2017",
+      "role": "Paper presenter",
+      "date": "Jan 1 2017",
+      "heldAtAndOrganiser": "Innovative Research Project, Vidyasagar University",
+      "sourcePage": 19,
+      "sourceOrder": 44
+    },
+    {
+      "id": "ca-45",
+      "title": "Dalit & Tribal Identities, the Nation & Globalization; 29.03.17 & 30.03.17",
+      "role": "Chaired sessions",
+      "date": "Jan 1 2017",
+      "heldAtAndOrganiser": "UGC SAP-III, DRS-II, Dept. of English, Vidyasagar University",
+      "sourcePage": 19,
+      "sourceOrder": 45
+    },
+    {
+      "id": "ca-46",
+      "title": "National seminar-cum-workshop on Language Documentation; 17-21 October, 2016",
+      "role": "Paper presenter",
+      "date": "Jan 1 2016",
+      "heldAtAndOrganiser": "Manipur University and Indian Statistical Institute, Kolkata Imphal, Manipur",
+      "sourcePage": 19,
+      "sourceOrder": 46
+    },
+    {
+      "id": "ca-47",
+      "title": "Change for the Worse? Revisiting Adivasi Languages of South Bengal",
+      "role": "Paper presenter",
+      "date": "Jan 1 2016",
+      "heldAtAndOrganiser": "Vidyasagar University Innovative Research Project 27-28 April",
+      "sourcePage": 19,
+      "sourceOrder": 47
+    },
+    {
+      "id": "ca-48",
+      "title": "Bridgewater International Poetry Festival; 15-18 Jan, 2015",
+      "role": "Paper presenter",
+      "date": "Jan 1 2015",
+      "heldAtAndOrganiser": "Bridgewater College, Virginia, USA Skype presentation",
+      "sourcePage": 19,
+      "sourceOrder": 48
+    },
+    {
+      "id": "ca-49",
+      "title": "Fractious Modernities: The (Dis)Contents of the Now; 24-26 Feb 2015",
+      "role": "Paper presenter",
+      "date": "Jan 1 2015",
+      "heldAtAndOrganiser": "Jadavpur University Department of English",
+      "sourcePage": 19,
+      "sourceOrder": 49
+    },
+    {
+      "id": "ca-50",
+      "title": "South Asian Language Analysis Roundtable 14-16 May, 2015",
+      "role": "Paper presenter",
+      "date": "Jan 1 2015",
+      "heldAtAndOrganiser": "Lancaster University, United Kingdom Lancaster",
+      "sourcePage": 19,
+      "sourceOrder": 50
+    },
+    {
+      "id": "ca-51",
+      "title": "Language and Development 18-20 Nov 2015",
+      "role": "Paper presenter",
+      "date": "Jan 1 2015",
+      "heldAtAndOrganiser": "British Council The Lalit, New Delhi",
+      "sourcePage": 19,
+      "sourceOrder": 51
+    },
+    {
+      "id": "ca-52",
+      "title": "Indian Folklore Congress; 19-21 December 2014",
+      "role": "Paper presenter",
+      "date": "Jan 1 2014",
+      "heldAtAndOrganiser": "Centurion University, Odisha Parlakhemundi, Odisha",
+      "sourcePage": 19,
+      "sourceOrder": 52
+    },
+    {
+      "id": "ca-53",
+      "title": "national consultation on the completion of PLSI Volumes, 19-20 April",
+      "role": "Chaired sessions",
+      "date": "Jan 1 2014",
+      "heldAtAndOrganiser": "Bhasha, Baroda and IGNOU New Delhi",
+      "sourcePage": 19,
+      "sourceOrder": 53
+    },
+    {
+      "id": "ca-54",
+      "title": "Indian Association for the Study of Australia Biennial Conference",
+      "role": "Paper presenter",
+      "date": "Jan 1 2014",
+      "heldAtAndOrganiser": "University of Kerala Thiruvananthapuram",
+      "sourcePage": 19,
+      "sourceOrder": 54
+    },
+    {
+      "id": "ca-55",
+      "title": "Indian Folklore Congress",
+      "role": "Paper presenter",
+      "date": "Jan 1 2014",
+      "heldAtAndOrganiser": "Manipur University, Imphal",
+      "sourcePage": 19,
+      "sourceOrder": 55
+    },
+    {
+      "id": "ca-56",
+      "title": "Remapping the English Literary Canon 18 & 19 Feb 2013",
+      "role": "Paper presenter",
+      "date": "Jan 1 2013",
+      "heldAtAndOrganiser": "Dept. of English, Vidyasagar University",
+      "sourcePage": 19,
+      "sourceOrder": 56
+    },
+    {
+      "id": "ca-57",
+      "title": "Literature and Marginality 20-22 February 2013",
+      "role": "Paper presenter",
+      "date": "Jan 1 2013",
+      "heldAtAndOrganiser": "IGNOU, New Delhi",
+      "sourcePage": 19,
+      "sourceOrder": 57
+    }
+  ],
+  "conferencesOrganised": [
+    {
+      "id": "co-01",
+      "title": "ICSSR Approved International Conference ON Endangered Folk Literature and Culture of Jetor and other Indian Indigenous Communities",
+      "startDate": "Jan 17 2024",
+      "role": "Chairperson of the Organizing Committee",
+      "fundingAgency": "ICSSR",
+      "sourcePage": 19,
+      "sourceOrder": 1
+    },
+    {
+      "id": "co-02",
+      "title": "Documenting Oral History of the Jettore Community",
+      "startDate": "Jan 17 2024",
+      "role": "President Organizing Committee",
+      "fundingAgency": "ICSSR",
+      "sourcePage": 19,
+      "sourceOrder": 2
+    },
+    {
+      "id": "co-03",
+      "title": "Musics of India Project, Academic Collaboration through Joint Teaching Sessions, V.U. with Nuremberg University of Music, Bavaria, Germany",
+      "startDate": "Jul 7 2022",
+      "role": "Expert",
+      "fundingAgency": "University of Music, Bavaria, Germany",
+      "sourcePage": 19,
+      "sourceOrder": 3
+    },
+    {
+      "id": "co-04",
+      "title": "National Webinar on Online Education in the Changing Times: Problems and Prospects",
+      "startDate": "Jan 1 2020",
+      "role": "Convener",
+      "fundingAgency": "VUTA",
+      "sourcePage": 19,
+      "sourceOrder": 4
+    },
+    {
+      "id": "co-05",
+      "title": "International Folklore Conference & International Workshop on Translation of Cultural Texts; 19& 20 March, 2019",
+      "startDate": "Jan 1 2019",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC(SAP-III, DRS-II)",
+      "sourcePage": 19,
+      "sourceOrder": 5
+    },
+    {
+      "id": "co-06",
+      "title": "Film and Literature Interface",
+      "startDate": "Jan 1 2018",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC (Unassigned Grant)",
+      "sourcePage": 19,
+      "sourceOrder": 6
+    },
+    {
+      "id": "co-07",
+      "title": "Workshop on Documentation and Translation of Tribal Cultural Texts, 03 December 2018",
+      "startDate": "Jan 1 2018",
+      "role": "Joint Convener",
+      "fundingAgency": "UGC SAP- III,DRS-II",
+      "sourcePage": 19,
+      "sourceOrder": 7
+    },
+    {
+      "id": "co-08",
+      "title": "Changing Contours of Adivasi Society and Culture: Crises and Negotiations; 22-24 March,2017",
+      "startDate": "Jan 1 2017",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC (Innovative Research Project)",
+      "sourcePage": 19,
+      "sourceOrder": 8
+    },
+    {
+      "id": "co-09",
+      "title": "Environmentalism and Literature, 21.03.17",
+      "startDate": "Jan 1 2017",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC (Unassigned Grant)",
+      "sourcePage": 20,
+      "sourceOrder": 9
+    },
+    {
+      "id": "co-10",
+      "title": "Children Literature",
+      "startDate": "Jan 1 2016",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC (Unassigned Grant)",
+      "sourcePage": 20,
+      "sourceOrder": 10
+    },
+    {
+      "id": "co-11",
+      "title": "Coloniality and Postcoloniality: Adivasi Society and Culture in Transition",
+      "startDate": "Jan 1 2016",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC (Innovative Research Project)",
+      "sourcePage": 20,
+      "sourceOrder": 11
+    },
+    {
+      "id": "co-12",
+      "title": "Writing on Women, Writing by Women",
+      "startDate": "Jan 1 2014",
+      "role": "Joint Convenor",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 12
+    },
+    {
+      "id": "co-13",
+      "title": "UGC SP-III DRS-I National Workshop on Documentation of Oral Literature",
+      "startDate": "Jan 1 2013",
+      "role": "Deputy Coordinator",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 13
+    },
+    {
+      "id": "co-14",
+      "title": "International conference on Historicizing Sub- Regional Co-operation in South Asia: Society, Culture and Politics in Bangladesh and Eastern India; VU& MAKAIAS, Kolkata",
+      "startDate": "Jan 1 2012",
+      "role": "Joint Convener",
+      "fundingAgency": "MAKAIAS & VU",
+      "sourcePage": 20,
+      "sourceOrder": 14
+    },
+    {
+      "id": "co-15",
+      "title": "UGC SAP-III DRS-I National Seminar on Translation of Dalit and Tribal Literature",
+      "startDate": "Jan 1 2012",
+      "role": "Deputy Coordinator",
+      "fundingAgency": "UGC and Sahitya Akademi",
+      "sourcePage": 20,
+      "sourceOrder": 15
+    },
+    {
+      "id": "co-16",
+      "title": "UGC SAP-III DRS-I National Seminar on Documentation of Tribal Literature",
+      "startDate": "Jan 1 2011",
+      "role": "Deputy Coordinator",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 16
+    },
+    {
+      "id": "co-17",
+      "title": "UGC SAP-III DRS-I National Workshop on Translation of Dalit Literature August 2011",
+      "startDate": "Jan 1 2011",
+      "role": "Deputy Coordinator",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 17
+    },
+    {
+      "id": "co-18",
+      "title": "UGC SAP-III DRS-I National Seminar on “Translation of Dalit Literature: Problems and Prospects”",
+      "startDate": "Jan 1 2010",
+      "role": "Deputy Coordinator",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 18
+    },
+    {
+      "id": "co-19",
+      "title": "International Seminar titled “The Role of Publication Houses in the Promotion of Literature”; UGC",
+      "startDate": "Jan 1 2009",
+      "role": "joint director",
+      "fundingAgency": "UGC",
+      "sourcePage": 20,
+      "sourceOrder": 19
+    }
+  ],
+  "awards": [
+    {
+      "id": "awd-01",
+      "name": "ANIL GHORAI PURASKAR",
+      "awardedBy": "KHARAGPUR BOOKFAIR COMMITTEE",
+      "date": "2026-01-03",
+      "sourcePage": 20,
+      "sourceOrder": 1,
+      "classification": "REGIONAL",
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=3&userid=53&formdocno=128242"
+    },
+    {
+      "id": "awd-02",
+      "name": "Visiting Professor",
+      "awardedBy": "University of East Anglia, United Kingdom",
+      "date": "May 21 2025",
+      "sourcePage": 20,
+      "sourceOrder": 2,
+      "documentUrl": "https://erp.viduerp.in/IQACDocumentHandler.ashx?dyfid=3&userid=53&formdocno=128242"
+    },
+    {
+      "id": "awd-03",
+      "name": "Fulbright Nehru Academic and Professional Excellence Fellowship",
+      "awardedBy": "Fulbright Commission New Delhi and IIE, USA",
+      "date": "Sep 1 2024",
+      "sourcePage": 20,
+      "sourceOrder": 3
+    },
+    {
+      "id": "awd-04",
+      "name": "Visiting Professor",
+      "awardedBy": "University Grants Commission (Department of English, Delhi University)",
+      "date": "Jan 1 2020",
+      "sourcePage": 20,
+      "sourceOrder": 4
+    },
+    {
+      "id": "awd-05",
+      "name": "Excellence in Book Production to Smritibiloper Pore- second prize in the regional language category",
+      "awardedBy": "Federation of Indian Publishers; New Delhi 2018",
+      "date": "Nov 8 2018",
+      "sourcePage": 20,
+      "sourceOrder": 5
+    },
+    {
+      "id": "awd-06",
+      "name": "Excellence in Book Production to Paschimbanger Bhasha, second prize",
+      "awardedBy": "Federation of Indian Publishers New Delhi",
+      "date": "Oct 19 2017",
+      "sourcePage": 20,
+      "sourceOrder": 6
+    },
+    {
+      "id": "awd-07",
+      "name": "PLSI Felicitation",
+      "awardedBy": "Bhasha Research and Publication Centre",
+      "date": "Jan 1 2017",
+      "sourcePage": 20,
+      "sourceOrder": 7
+    },
+    {
+      "id": "awd-08",
+      "name": "Junior Research Fellowship",
+      "awardedBy": "University Grants Commission",
+      "date": "Dec 1 1998",
+      "sourcePage": 20,
+      "sourceOrder": 8
+    },
+    {
+      "id": "awd-09",
+      "name": "Indira Chatterjee Memorial Prize",
+      "awardedBy": "Narendrapur Ramakrishna Mission",
+      "date": "Jun 15 1995",
+      "sourcePage": 20,
+      "sourceOrder": 9
+    },
+    {
+      "id": "awd-10",
+      "name": "Swami Vivekananda Gold Medal for All-round development",
+      "awardedBy": "Purulia Ramakrishna Mission",
+      "date": "Mar 25 1990",
+      "sourcePage": 20,
+      "sourceOrder": 10
+    }
+  ]
+}

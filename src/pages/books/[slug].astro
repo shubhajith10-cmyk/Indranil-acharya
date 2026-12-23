@@ -1,0 +1,244 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookCoverTile from '../../components/BookCoverTile.astro';
+import cv from '../../data/cv.json';
+
+export function getStaticPaths() {
+  return cv.books.map((book, index) => ({
+    params: { slug: book.slug },
+    props: { book, index },
+  }));
+}
+
+const { book, index } = Astro.props;
+const isNonSale = book.category === 'review' || book.status === 'Forthcoming';
+const hasBuyLinks = Array.isArray(book.buyLinks) && book.buyLinks.length > 0;
+---
+
+<BaseLayout
+  title={`${book.title} — Books — Prof. Indranil Acharya`}
+  description={`${book.title} (${book.role}), ${book.publisher}, ${book.publishedOn}.`}
+  activeNav="books"
+>
+  <section class="section-band">
+    <div class="container">
+      <!-- Breadcrumbs -->
+      <nav aria-label="Breadcrumb" style="font-size: 0.92rem; margin-bottom: 1.25rem;">
+        <a href="/">Profile</a> &rsaquo; <a href="/books/">Books</a> &rsaquo; <span>{book.title}</span>
+      </nav>
+
+      <div class="book-detail-grid">
+        <!-- Left: Uncropped Cover + Enlarge -->
+        <div>
+          <BookCoverTile
+            title={book.title}
+            publisher={book.publisher}
+            role={book.role}
+            publishedOn={book.publishedOn}
+            category={book.category}
+            cover={book.cover}
+            coverAlt={book.coverAlt}
+            index={index}
+            large={true}
+          />
+          <button
+            type="button"
+            class="btn btn-outline-light"
+            id="enlargeBookBtn"
+            style="margin-top: 0.85rem;"
+          >
+            Enlarge Cover View
+          </button>
+        </div>
+
+        <!-- Right: Full Metadata & Purchase Action -->
+        <div class="surface-card">
+          <span class="badge-pill">{book.status === 'Forthcoming' ? 'Forthcoming' : book.role}</span>
+          <h1 class="serif" style="font-size: clamp(1.65rem, 3vw, 2.35rem); color: var(--bottle-green); margin: 0.65rem 0 0.85rem;">
+            {book.title}
+          </h1>
+
+          <dl class="meta-dl">
+            <div>
+              <dt>Contributors</dt>
+              <dd>{book.contributors}</dd>
+            </div>
+            <div>
+              <dt>Prof. Acharya's Role</dt>
+              <dd>{book.role}</dd>
+            </div>
+            <div>
+              <dt>Publisher</dt>
+              <dd>{book.publisher}</dd>
+            </div>
+            <div>
+              <dt>Publication Date</dt>
+              <dd>{book.publishedOn}</dd>
+            </div>
+            {book.isbn && (
+              <div>
+                <dt>ISBN</dt>
+                <dd>{book.isbn}</dd>
+              </div>
+            )}
+            {book.indexing && (
+              <div>
+                <dt>Indexing</dt>
+                <dd>{book.indexing}</dd>
+              </div>
+            )}
+            {book.sourceNote && (
+              <div>
+                <dt>Source Note</dt>
+                <dd>{book.sourceNote}</dd>
+              </div>
+            )}
+          </dl>
+
+          <!-- Purchase Action -->
+          {!isNonSale && (
+            <div style="margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--rule-light);">
+              {hasBuyLinks ? (
+                <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center;">
+                  {book.buyLinks.map((bl: any) => (
+                    <a
+                      class="btn btn-primary"
+                      href={bl.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Buy Book ({bl.seller})
+                    </a>
+                  ))}
+                  <span style="font-size: 0.86rem;">Opens external seller in a new tab.</span>
+                </div>
+              ) : (
+                <p style="margin: 0; font-weight: 600;">Purchase link unavailable</p>
+              )}
+            </div>
+          )}
+        </div>
+      </div>
+
+      <!-- About the Book & Related Documents -->
+      <div class="surface-card" style="margin-top: 1.5rem;">
+        <h2 class="section-heading" style="font-size: 1.35rem;">About the Book</h2>
+        {book.description ? (
+          <p>{book.description}</p>
+        ) : (
+          <p>
+            Recorded in Prof. Indranil Acharya's authoritative CV (page {book.sourcePage}, 28 May 2026).
+            {book.rawTitle && book.rawTitle !== book.title ? ` Original source entry: “${book.rawTitle}”.` : ''}
+          </p>
+        )}
+
+        {(book.documentUrl || (book.sourceUrls && book.sourceUrls.length > 0)) && (
+          <div style="margin-top: 1rem; padding-top: 0.85rem; border-top: 1px solid var(--rule-light);">
+            <h3 class="serif" style="font-size: 1.05rem; color: var(--bottle-green); margin-bottom: 0.5rem;">
+              Related Documents &amp; Links
+            </h3>
+            <ul style="margin: 0; padding-left: 1.25rem;">
+              {book.sourceUrls?.map((u: string) => (
+                <li>
+                  <a href={u} target="_blank" rel="noopener noreferrer">{u}</a>
+                </li>
+              ))}
+              {book.documentUrl && (
+                <li>
+                  <a href={book.documentUrl} target="_blank" rel="noopener noreferrer">
+                    Supporting Document (External Vidyasagar University IQAC)
+                  </a>
+                </li>
+              )}
+            </ul>
+          </div>
+        )}
+
+        <div style="margin-top: 1.25rem;">
+          <a class="btn btn-outline-light" href="/books/">Back to Books</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cover Enlarge Modal -->
+  <div class="modal-backdrop" id="bookCoverModal" role="dialog" aria-modal="true" aria-labelledby="bookCoverModalTitle">
+    <div class="modal-panel" style="width: min(520px, 100%);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
+        <h2 id="bookCoverModalTitle" class="serif" style="color: var(--bottle-green); font-size: 1.2rem;">
+          {book.title}
+        </h2>
+        <button type="button" class="btn btn-primary" id="closeBookCoverModal">Close</button>
+      </div>
+      <div style="display: flex; justify-content: center;">
+        <BookCoverTile
+          title={book.title}
+          publisher={book.publisher}
+          role={book.role}
+          publishedOn={book.publishedOn}
+          category={book.category}
+          cover={book.cover}
+          coverAlt={book.coverAlt}
+          index={index}
+          large={true}
+        />
+      </div>
+    </div>
+  </div>
+
+  <style>
+    .book-detail-grid {
+      display: grid;
+      grid-template-columns: 340px minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .meta-dl {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.85rem 1.25rem;
+      margin: 0;
+    }
+
+    .meta-dl dt {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--bottle-green);
+    }
+
+    .meta-dl dd {
+      margin: 0.15rem 0 0;
+      font-size: 0.98rem;
+    }
+
+    @media (max-width: 820px) {
+      .book-detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script>
+    const modal = document.getElementById('bookCoverModal');
+    const openBtn = document.getElementById('enlargeBookBtn');
+    const closeBtn = document.getElementById('closeBookCoverModal');
+
+    openBtn?.addEventListener('click', () => modal?.classList.add('open'));
+    closeBtn?.addEventListener('click', () => {
+      modal?.classList.remove('open');
+      openBtn?.focus();
+    });
+    modal?.addEventListener('click', (e) => {
+      if (e.target === modal) modal.classList.remove('open');
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && modal?.classList.contains('open')) {
+        modal.classList.remove('open');
+        openBtn?.focus();
+      }
+    });
+  </script>
+</BaseLayout>

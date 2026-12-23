@@ -1,0 +1,56 @@
+---
+interface Props {
+  title: string;
+  publisher: string;
+  role: string;
+  publishedOn: string;
+  category: string;
+  cover?: string | null;
+  coverAlt?: string;
+  index?: number;
+  large?: boolean;
+}
+
+const {
+  title,
+  publisher,
+  role,
+  publishedOn,
+  category,
+  cover = null,
+  coverAlt = `Designed title card for ${title}`,
+  index = 0,
+  large = false,
+} = Astro.props;
+
+const tones = ['', 'tone-brass', 'tone-yellow'];
+const toneClass = tones[index % tones.length];
+---
+
+{cover ? (
+  <div class="book-cover-img-wrap" style={large ? 'max-width: 340px;' : ''}>
+    <img
+      src={cover}
+      alt={coverAlt}
+      style="display: block; width: 100%; height: auto; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+    />
+  </div>
+) : (
+  <div
+    class={`book-tile-cover ${toneClass}`}
+    role="img"
+    aria-label={coverAlt}
+    style={large ? 'min-height: 360px; padding: 1.5rem; max-width: 340px;' : ''}
+  >
+    <div class="book-tile-spine-meta">
+      {category === 'forthcoming' ? 'Forthcoming' : role} &middot; {publishedOn}
+    </div>
+    <div
+      class="book-tile-title"
+      style={large ? 'font-size: 1.45rem; margin: 1.25rem 0;' : ''}
+    >
+      {title}
+    </div>
+    <div class="book-tile-pub">{publisher}</div>
+  </div>
+)}

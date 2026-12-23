@@ -1,0 +1,846 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BookCoverTile from '../components/BookCoverTile.astro';
+import cv from '../data/cv.json';
+
+const selectedSlugs = [
+  'book-21',
+  'book-07',
+  'book-05',
+];
+const selectedBooks = selectedSlugs
+  .map((id) => cv.books.find((b) => b.id === id))
+  .filter((b): b is NonNullable<typeof b> => Boolean(b));
+
+const sectionMeta = [
+  { id: 'sec-01', num: '01', title: 'Biography', count: null },
+  { id: 'sec-02', num: '02', title: 'Academic Interests', count: null },
+  { id: 'sec-03', num: '03', title: 'Educational Qualifications', count: cv.education.length },
+  { id: 'sec-04', num: '04', title: 'Title of the Ph.D. Thesis', count: 1 },
+  { id: 'sec-05', num: '05', title: 'Career Profile and Teaching Experience', count: cv.career.length },
+  { id: 'sec-06', num: '06', title: 'Specialization and Research Areas', count: cv.specializations.length },
+  { id: 'sec-07', num: '07', title: 'Courses and Subjects Taught', count: cv.courses.length },
+  { id: 'sec-08', num: '08', title: 'Journal, Magazine and Newspaper Publications', count: cv.journals.length },
+  { id: 'sec-09', num: '09', title: 'Books and Related Works', count: cv.books.length },
+  { id: 'sec-10', num: '10', title: 'Book Chapters', count: cv.bookChapters.length },
+  { id: 'sec-11', num: '11', title: 'Ph.D. Supervision', count: cv.phdSupervision.length },
+  { id: 'sec-12', num: '12', title: 'Research Projects', count: cv.researchProjects.length },
+  { id: 'sec-13', num: '13', title: 'Invited Lectures', count: cv.invitedLectures.length },
+  { id: 'sec-14', num: '14', title: 'Membership of Learned Societies', count: cv.learnedSocieties.length },
+  { id: 'sec-15', num: '15', title: 'Association with Professional Bodies', count: cv.professionalBodies.length },
+  { id: 'sec-16', num: '16', title: 'Conferences, Seminars and Workshops Attended', count: cv.conferencesAttended.length },
+  { id: 'sec-17', num: '17', title: 'Conferences, Seminars and Workshops Organised', count: cv.conferencesOrganised.length },
+  { id: 'sec-18', num: '18', title: 'Awards and Fellowships', count: cv.awards.length },
+];
+---
+
+<BaseLayout activeNav="profile">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="portrait-frame">
+        <img
+          src={cv.profile.portrait}
+          alt="Prof. Indranil Acharya seated at his desk"
+          width="360"
+          height="479"
+        />
+      </div>
+
+      <div>
+        <h1 class="hero-name">{cv.profile.name}</h1>
+        <div class="hero-identity-lines">
+          {cv.profile.designation}<br />
+          {cv.profile.department}<br />
+          {cv.profile.university}
+        </div>
+
+        <p class="hero-intro">{cv.profile.shortIntro}</p>
+
+        <div class="fellowship-callout">
+          <strong>{cv.profile.featuredFellowship.title}</strong> ({cv.profile.featuredFellowship.session})<br />
+          Research Host: {cv.profile.featuredFellowship.host}
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/books/">Explore Books</a>
+          <a class="btn btn-outline-dark" href="#academic-profile">View Academic Profile</a>
+          <a class="btn btn-outline-dark" href={cv.meta.cvFile} download>Download CV</a>
+          <span class="cv-date-note">File date: {cv.meta.recordDateDisplay}</span>
+        </div>
+
+        <div class="profile-links-row" aria-label="Academic Profile Links">
+          {cv.profile.academicProfiles.map((p) => (
+            <a href={p.url} target="_blank" rel="noopener noreferrer">{p.label}</a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected Works Strip -->
+  <section class="section-band">
+    <div class="container">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 1rem;">
+        <div>
+          <h2 class="section-heading">Selected Works</h2>
+          <p style="margin: 0;">Key edited volumes and translations from the bibliography.</p>
+        </div>
+        <a class="btn btn-outline-light" href="/books/">View All Books &amp; Related Works</a>
+      </div>
+
+      <div class="selected-works-grid">
+        {selectedBooks.map((book, idx) => (
+          <article class="surface-card" style="display: flex; flex-direction: column; justify-content: space-between; gap: 0.85rem;">
+            <div>
+              <a href={`/books/${book.slug}/`} style="text-decoration: none; display: block;">
+                <BookCoverTile
+                  title={book.title}
+                  publisher={book.publisher}
+                  role={book.role}
+                  publishedOn={book.publishedOn}
+                  category={book.category}
+                  cover={book.cover}
+                  coverAlt={book.coverAlt}
+                  index={idx}
+                />
+              </a>
+              <h3 class="serif" style="font-size: 1.12rem; color: var(--bottle-green); margin-top: 0.75rem;">
+                <a href={`/books/${book.slug}/`}>{book.title}</a>
+              </h3>
+              <p style="font-size: 0.92rem; margin: 0.25rem 0 0;">
+                {book.role} &middot; {book.publisher} ({book.publishedOn})
+              </p>
+            </div>
+            <div>
+              <a
+                class="btn btn-primary"
+                href={`/books/${book.slug}/`}
+                aria-label={`View Details for ${book.title}`}
+              >
+                View Details
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Profile Directory -->
+  <section id="academic-profile">
+    <div class="container directory-layout">
+      <!-- Sticky Contents Column (Desktop) -->
+      <aside class="sticky-index" aria-label="Profile Section Index">
+        <div class="sticky-index-title">Academic Profile</div>
+        <ol class="index-list">
+          {sectionMeta.map((s) => (
+            <li>
+              <a href={`#${s.id}`} data-jump-sec={s.id}>
+                <span>{s.num} {s.title}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </aside>
+
+      <!-- Main Reading Column -->
+      <div>
+        <div class="mobile-jump">
+          <label for="mobileJumpSelect" style="display: block; font-weight: 700; margin-bottom: 0.35rem;">
+            Jump to section
+          </label>
+          <select id="mobileJumpSelect" class="select-field" style="width: 100%;">
+            <option value="">Select a section...</option>
+            {sectionMeta.map((s) => (
+              <option value={s.id}>{s.num} {s.title}</option>
+            ))}
+          </select>
+        </div>
+
+        <div class="directory-controls">
+          <div>
+            <h2 class="section-heading" style="margin-bottom: 0.15rem;">Complete Academic Record</h2>
+            <p style="margin: 0; font-size: 0.94rem;">
+              Authoritative record as of {cv.meta.recordDateDisplay}. Select any numbered heading to expand.
+            </p>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <button type="button" class="btn btn-outline-light" id="expandAllBtn">Expand All</button>
+            <button type="button" class="btn btn-outline-light" id="collapseAllBtn">Collapse All</button>
+          </div>
+        </div>
+
+        <div class="accordion-list" id="accordionList">
+          <!-- 01 Biography (Open initially) -->
+          <article class="accordion-item" id="sec-01">
+            <button
+              type="button"
+              class="accordion-trigger"
+              aria-expanded="true"
+              aria-controls="panel-sec-01"
+            >
+              <span class="acc-title-group">
+                <span class="acc-num">01</span>
+                <span class="acc-title">Biography</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-icon" aria-hidden="true">&minus;</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-01">
+              {cv.biography.map((para) => (
+                <p>{para}</p>
+              ))}
+              <a href="#sec-01" style="font-size: 0.88rem;">Direct link to 01 Biography</a>
+            </div>
+          </article>
+
+          <!-- 02 Academic Interests -->
+          <article class="accordion-item" id="sec-02">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-02">
+              <span class="acc-title-group">
+                <span class="acc-num">02</span>
+                <span class="acc-title">Academic Interests</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-02" hidden>
+              {cv.academicInterests.map((para) => (
+                <p>{para}</p>
+              ))}
+              <div style="display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1rem;">
+                <a class="btn btn-primary" href="/books/">Browse Full Bibliography</a>
+                <a href="#sec-02" style="font-size: 0.88rem;">Direct link to 02 Academic Interests</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Educational Qualifications -->
+          <article class="accordion-item" id="sec-03">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-03">
+              <span class="acc-title-group">
+                <span class="acc-num">03</span>
+                <span class="acc-title">Educational Qualifications</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.education.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-03" hidden>
+              <div class="record-list">
+                {cv.education.map((ed) => (
+                  <div class="record-row">
+                    <div class="record-title">{ed.degree} &mdash; {ed.institute}</div>
+                    <div class="record-meta">Year of Award: {ed.year}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 Title of the Ph.D. Thesis -->
+          <article class="accordion-item" id="sec-04">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-04">
+              <span class="acc-title-group">
+                <span class="acc-num">04</span>
+                <span class="acc-title">Title of the Ph.D. Thesis</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-04" hidden>
+              <div class="record-row">
+                <div class="record-title">&ldquo;{cv.phdThesis.title}&rdquo;</div>
+                <div class="record-meta">{cv.phdThesis.awardingInstitute}</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 Career Profile and Teaching Experience -->
+          <article class="accordion-item" id="sec-05">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-05">
+              <span class="acc-title-group">
+                <span class="acc-num">05</span>
+                <span class="acc-title">Career Profile and Teaching Experience</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.career.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-05" hidden>
+              <div class="record-list">
+                {cv.career.map((c) => (
+                  <div class={`record-row ${c.highlight ? 'record-highlight' : ''}`}>
+                    <span class="badge-pill">{c.period}</span>
+                    <div class="record-title" style="margin-top: 0.35rem;">
+                      {c.position}, {c.department}
+                    </div>
+                    <div class="record-meta">{c.institution}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 Specialization and Research Areas -->
+          <article class="accordion-item" id="sec-06">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-06">
+              <span class="acc-title-group">
+                <span class="acc-num">06</span>
+                <span class="acc-title">Specialization and Research Areas</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.specializations.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-06" hidden>
+              <div class="record-list">
+                {cv.specializations.map((sp) => (
+                  <div class="record-row">
+                    <span class="badge-pill">{sp.category}</span>
+                    <div class="record-title" style="margin-top: 0.35rem;">{sp.description}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 Courses and Subjects Taught -->
+          <article class="accordion-item" id="sec-07">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-07">
+              <span class="acc-title-group">
+                <span class="acc-num">07</span>
+                <span class="acc-title">Courses and Subjects Taught</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.courses.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-07" hidden>
+              <ul style="margin: 0; padding-left: 1.25rem; display: grid; gap: 0.35rem;">
+                {cv.courses.map((c) => (
+                  <li>{c.name}</li>
+                ))}
+              </ul>
+            </div>
+          </article>
+
+          <!-- 08 Journal, Magazine and Newspaper Publications -->
+          <article class="accordion-item" id="sec-08">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-08">
+              <span class="acc-title-group">
+                <span class="acc-num">08</span>
+                <span class="acc-title">Journal, Magazine and Newspaper Publications</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.journals.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-08" hidden>
+              <p>Showing the 6 most recent entries. View all {cv.journals.length} publications with search, sorting, and citation copy in the archive.</p>
+              <div class="record-list">
+                {cv.journals.slice(0, 6).map((j) => (
+                  <div class="record-row">
+                    <span class="badge-pill">{j.publicationType}</span>
+                    <div class="record-title" style="margin-top: 0.35rem;">{j.title}</div>
+                    <div class="record-meta">
+                      {j.authors} &middot; <em>{j.publishedIn}</em> ({j.publishedOn}) &middot; {j.publisher}
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div style="margin-top: 1rem;">
+                <a class="btn btn-primary" href="/publications/">Open Publications Archive ({cv.journals.length})</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 09 Books and Related Works -->
+          <article class="accordion-item" id="sec-09">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-09">
+              <span class="acc-title-group">
+                <span class="acc-num">09</span>
+                <span class="acc-title">Books and Related Works</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.books.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-09" hidden>
+              <p>
+                Includes 25 source rows from the Book Published table (books, edited volumes, translations, journal volumes, contributions, and a review) plus 4 forthcoming works from the Page 1 narrative.
+              </p>
+              <div class="record-list">
+                {cv.books.slice(0, 6).map((b) => (
+                  <div class="record-row">
+                    <span class="badge-pill">{b.role}</span>
+                    <div class="record-title" style="margin-top: 0.35rem;">
+                      <a href={`/books/${b.slug}/`}>{b.title}</a>
+                    </div>
+                    <div class="record-meta">
+                      {b.publisher} ({b.publishedOn}) {b.isbn ? `· ISBN: ${b.isbn}` : ''}
+                    </div>
+                    <div style="margin-top: 0.5rem;">
+                      <a
+                        class="btn btn-outline-light"
+                        href={`/books/${b.slug}/`}
+                        aria-label={`View Details for ${b.title}`}
+                      >
+                        View Details
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div style="margin-top: 1rem;">
+                <a class="btn btn-primary" href="/books/">View Full Bookshelf ({cv.books.length})</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10 Book Chapters -->
+          <article class="accordion-item" id="sec-10">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-10">
+              <span class="acc-title-group">
+                <span class="acc-num">10</span>
+                <span class="acc-title">Book Chapters</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.bookChapters.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-10" hidden>
+              <div class="record-list">
+                {cv.bookChapters.map((ch) => (
+                  <div class="record-row">
+                    <span class="badge-pill">{ch.role}</span>
+                    <div class="record-title" style="margin-top: 0.35rem;">{ch.chapterTitle}</div>
+                    <div class="record-meta">
+                      In <em>{ch.bookTitle}</em> &middot; {ch.publisher} ({ch.publishedOn})
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div style="margin-top: 1rem;">
+                <a class="btn btn-outline-light" href="/publications/?tab=chapters">View in Publications Archive</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 11 Ph.D. Supervision -->
+          <article class="accordion-item" id="sec-11">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-11">
+              <span class="acc-title-group">
+                <span class="acc-num">11</span>
+                <span class="acc-title">Ph.D. Supervision</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.phdSupervision.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-11" hidden>
+              <div class="record-list">
+                {cv.phdSupervision.map((s) => (
+                  <div class="record-row">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      <span class="badge-pill">{s.status}</span>
+                      {s.enrollmentDate && <span style="font-size: 0.88rem;">Date: {s.enrollmentDate}</span>}
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{s.scholar}</div>
+                    <div class="record-meta">
+                      <strong>Thesis:</strong> {s.thesisTitle}
+                      {s.coSupervisor && <><br /><strong>Co-Supervisor:</strong> {s.coSupervisor}</>}
+                      {s.anomalyNote && <><br /><em>Note: {s.anomalyNote}</em></>}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 12 Research Projects -->
+          <article class="accordion-item" id="sec-12">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-12">
+              <span class="acc-title-group">
+                <span class="acc-num">12</span>
+                <span class="acc-title">Research Projects</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.researchProjects.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-12" hidden>
+              <div class="record-list">
+                {cv.researchProjects.map((p) => (
+                  <div class="record-row">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      <span class="badge-pill">{p.status}</span>
+                      <span style="font-size: 0.9rem; font-weight: 600;">{p.agency} &middot; {p.fromYear}–{p.toYear}</span>
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{p.title}</div>
+                    <div class="record-meta">
+                      <strong>Investigators:</strong> {p.investigators}<br />
+                      <strong>Role:</strong> {p.role} &middot; <strong>Sanctioned Amount:</strong> INR {p.amountInr} &middot; <strong>Duration:</strong> {p.durationYears} yr(s) {p.durationMonths !== '0' ? `${p.durationMonths} mo(s)` : ''}
+                      {p.sanctionLetterUrl && (
+                        <>
+                          <br />
+                          <a href={p.sanctionLetterUrl} target="_blank" rel="noopener noreferrer">
+                            Sanction Letter (External IQAC Document)
+                          </a>
+                        </>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 13 Invited Lectures -->
+          <article class="accordion-item" id="sec-13">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-13">
+              <span class="acc-title-group">
+                <span class="acc-num">13</span>
+                <span class="acc-title">Invited Lectures</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.invitedLectures.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-13" hidden>
+              <p>Showing the 6 most recent invited lectures. Browse all {cv.invitedLectures.length} lectures in the dedicated archive.</p>
+              <div class="record-list">
+                {cv.invitedLectures.slice(0, 6).map((l) => (
+                  <div class="record-row">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      {l.level && <span class="badge-pill">{l.level}</span>}
+                      <span style="font-size: 0.88rem;">{l.date}</span>
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{l.title}</div>
+                    <div class="record-meta">{l.organizer} &middot; {l.venue}</div>
+                    <div style="margin-top: 0.5rem;">
+                      <a
+                        class="btn btn-outline-light"
+                        href={`/lectures/${l.slug}/`}
+                        aria-label={`See More about ${l.title}`}
+                      >
+                        See More
+                      </a>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <div style="margin-top: 1rem;">
+                <a class="btn btn-primary" href="/lectures/">View All Lectures ({cv.invitedLectures.length})</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 14 Membership of Learned Societies -->
+          <article class="accordion-item" id="sec-14">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-14">
+              <span class="acc-title-group">
+                <span class="acc-num">14</span>
+                <span class="acc-title">Membership of Learned Societies</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.learnedSocieties.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-14" hidden>
+              <div class="record-list">
+                {cv.learnedSocieties.map((s) => (
+                  <div class="record-row">
+                    <div class="record-title">{s.society}</div>
+                    {s.membershipTitle && <div class="record-meta">Role: {s.membershipTitle}</div>}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 15 Association with Professional Bodies (searchable by institution & role) -->
+          <article class="accordion-item" id="sec-15">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-15">
+              <span class="acc-title-group">
+                <span class="acc-num">15</span>
+                <span class="acc-title">Association with Professional Bodies</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.professionalBodies.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-15" hidden>
+              <div style="margin-bottom: 0.85rem;">
+                <label for="bodiesSearchInput" style="display: block; font-weight: 600; margin-bottom: 0.35rem;">
+                  Filter appointments by institution, committee, or role
+                </label>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+                  <input
+                    type="search"
+                    id="bodiesSearchInput"
+                    class="input-field"
+                    style="flex: 1 1 260px;"
+                    placeholder="e.g. Vidyasagar, NAAC, Sahitya Akademi, Jadavpur..."
+                  />
+                  <span id="bodiesCount" style="font-size: 0.9rem; font-weight: 600;">
+                    Showing {cv.professionalBodies.length} appointments
+                  </span>
+                </div>
+              </div>
+              <div class="record-list" id="bodiesList" style="max-height: 460px; overflow-y: auto; padding-right: 0.25rem;">
+                {cv.professionalBodies.map((b) => (
+                  <div class="record-row" data-body-text={`${b.activity} ${b.period}`.toLowerCase()}>
+                    <div class="record-title" style="font-size: 0.98rem;">{b.activity}</div>
+                    <div class="record-meta">
+                      Period: {b.period}
+                      {b.documentUrl && (
+                        <>
+                          {' '}&middot;{' '}
+                          <a href={b.documentUrl} target="_blank" rel="noopener noreferrer">
+                            Supporting Document (External IQAC)
+                          </a>
+                        </>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 16 Conferences, Seminars and Workshops Attended -->
+          <article class="accordion-item" id="sec-16">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-16">
+              <span class="acc-title-group">
+                <span class="acc-num">16</span>
+                <span class="acc-title">Conferences, Seminars and Workshops Attended</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.conferencesAttended.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-16" hidden>
+              <div class="record-list" style="max-height: 460px; overflow-y: auto; padding-right: 0.25rem;">
+                {cv.conferencesAttended.map((c) => (
+                  <div class="record-row">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      <span class="badge-pill">{c.role}</span>
+                      <span style="font-size: 0.88rem;">{c.date}</span>
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{c.title}</div>
+                    <div class="record-meta">{c.heldAtAndOrganiser}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 17 Conferences, Seminars and Workshops Organised -->
+          <article class="accordion-item" id="sec-17">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-17">
+              <span class="acc-title-group">
+                <span class="acc-num">17</span>
+                <span class="acc-title">Conferences, Seminars and Workshops Organised</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.conferencesOrganised.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-17" hidden>
+              <div class="record-list">
+                {cv.conferencesOrganised.map((c) => (
+                  <div class="record-row">
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      <span class="badge-pill">{c.role}</span>
+                      <span style="font-size: 0.88rem;">{c.startDate}</span>
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{c.title}</div>
+                    {c.fundingAgency && <div class="record-meta">Funding / Partner: {c.fundingAgency}</div>}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+
+          <!-- 18 Awards and Fellowships -->
+          <article class="accordion-item" id="sec-18">
+            <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="panel-sec-18">
+              <span class="acc-title-group">
+                <span class="acc-num">18</span>
+                <span class="acc-title">Awards and Fellowships</span>
+              </span>
+              <span class="acc-meta-right">
+                <span class="acc-count">{cv.awards.length}</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </span>
+            </button>
+            <div class="accordion-panel" id="panel-sec-18" hidden>
+              <!-- Ceremony Photo in landscape format with enlarged view -->
+              <figure class="surface-card" style="margin: 0 0 1.25rem; background-color: var(--pale-yellow);">
+                <img
+                  src={cv.profile.ceremonyPhoto}
+                  alt="Prof. Indranil Acharya receiving a recognition at a public stage ceremony"
+                  width="644"
+                  height="460"
+                  style="display: block; width: 100%; max-width: 560px; height: auto; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+                />
+                <figcaption style="margin-top: 0.6rem; font-size: 0.92rem; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem;">
+                  <span>Ceremony photograph from the academic CV (page 1).</span>
+                  <button type="button" class="btn btn-outline-light" id="enlargeCeremonyBtn">
+                    Enlarge Photograph
+                  </button>
+                </figcaption>
+              </figure>
+
+              <div class="record-list">
+                {cv.awards.map((a, idx) => (
+                  <div class={`record-row ${idx === 0 || idx === 2 ? 'record-highlight' : ''}`}>
+                    <div style="display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;">
+                      {a.classification && <span class="badge-pill">{a.classification}</span>}
+                      <span style="font-size: 0.88rem;">{a.date}</span>
+                    </div>
+                    <div class="record-title" style="margin-top: 0.35rem;">{a.name}</div>
+                    <div class="record-meta">
+                      Awarded by: {a.awardedBy}
+                      {a.documentUrl && (
+                        <>
+                          <br />
+                          <a href={a.documentUrl} target="_blank" rel="noopener noreferrer">
+                            Award Document (External IQAC)
+                          </a>
+                        </>
+                      )}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ceremony Enlarge Modal -->
+  <div class="modal-backdrop" id="ceremonyModal" role="dialog" aria-modal="true" aria-labelledby="ceremonyModalTitle">
+    <div class="modal-panel" style="width: min(860px, 100%);">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+        <h2 id="ceremonyModalTitle" class="serif" style="color: var(--bottle-green); font-size: 1.25rem;">
+          Ceremony Photograph
+        </h2>
+        <button type="button" class="btn btn-primary" id="closeCeremonyModal">Close</button>
+      </div>
+      <img
+        src={cv.profile.ceremonyPhoto}
+        alt="Prof. Indranil Acharya receiving a recognition at a public stage ceremony"
+        style="display: block; width: 100%; height: auto; border: 1px solid var(--antique-brass); border-radius: var(--radius-sm);"
+      />
+    </div>
+  </div>
+
+  <script>
+    const triggers = Array.from(document.querySelectorAll('.accordion-trigger')) as HTMLButtonElement[];
+
+    function setExpanded(trigger: HTMLButtonElement, expanded: boolean) {
+      const panelId = trigger.getAttribute('aria-controls');
+      const panel = panelId ? document.getElementById(panelId) : null;
+      const icon = trigger.querySelector('.acc-icon');
+      trigger.setAttribute('aria-expanded', String(expanded));
+      if (panel) panel.hidden = !expanded;
+      if (icon) icon.textContent = expanded ? '−' : '+';
+    }
+
+    triggers.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+        setExpanded(btn, !isExpanded);
+      });
+    });
+
+    document.getElementById('expandAllBtn')?.addEventListener('click', () => {
+      triggers.forEach((t) => setExpanded(t, true));
+    });
+
+    document.getElementById('collapseAllBtn')?.addEventListener('click', () => {
+      triggers.forEach((t) => setExpanded(t, false));
+    });
+
+    function openSectionByHash(hash: string) {
+      const id = hash.replace(/^#/, '');
+      if (!id.startsWith('sec-')) return;
+      const item = document.getElementById(id);
+      const trigger = item?.querySelector('.accordion-trigger') as HTMLButtonElement | null;
+      if (trigger) {
+        setExpanded(trigger, true);
+        item?.classList.add('search-highlight');
+        setTimeout(() => item?.classList.remove('search-highlight'), 2200);
+        item?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+
+    if (window.location.hash) {
+      openSectionByHash(window.location.hash);
+    }
+    window.addEventListener('hashchange', () => openSectionByHash(window.location.hash));
+
+    document.querySelectorAll('[data-jump-sec]').forEach((a) => {
+      a.addEventListener('click', () => {
+        const sec = a.getAttribute('data-jump-sec');
+        if (sec) openSectionByHash('#' + sec);
+      });
+    });
+
+    const mobileSelect = document.getElementById('mobileJumpSelect') as HTMLSelectElement | null;
+    mobileSelect?.addEventListener('change', () => {
+      if (mobileSelect.value) {
+        window.location.hash = mobileSelect.value;
+        openSectionByHash('#' + mobileSelect.value);
+      }
+    });
+
+    // Professional Bodies live search
+    const bodiesInput = document.getElementById('bodiesSearchInput') as HTMLInputElement | null;
+    const bodiesList = document.getElementById('bodiesList');
+    const bodiesCount = document.getElementById('bodiesCount');
+    bodiesInput?.addEventListener('input', () => {
+      const q = bodiesInput.value.trim().toLowerCase();
+      const rows = Array.from(bodiesList?.querySelectorAll('[data-body-text]') || []) as HTMLElement[];
+      let visible = 0;
+      rows.forEach((row) => {
+        const match = !q || (row.getAttribute('data-body-text') || '').includes(q);
+        row.style.display = match ? '' : 'none';
+        if (match) visible++;
+      });
+      if (bodiesCount) bodiesCount.textContent = `Showing ${visible} appointments`;
+    });
+
+    // Ceremony modal
+    const ceremonyModal = document.getElementById('ceremonyModal');
+    const enlargeCeremonyBtn = document.getElementById('enlargeCeremonyBtn');
+    const closeCeremonyModal = document.getElementById('closeCeremonyModal');
+    enlargeCeremonyBtn?.addEventListener('click', () => ceremonyModal?.classList.add('open'));
+    closeCeremonyModal?.addEventListener('click', () => ceremonyModal?.classList.remove('open'));
+    ceremonyModal?.addEventListener('click', (e) => {
+      if (e.target === ceremonyModal) ceremonyModal.classList.remove('open');
+    });
+  </script>
+</BaseLayout>

@@ -1,0 +1,355 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BookCoverTile from '../../components/BookCoverTile.astro';
+import cv from '../../data/cv.json';
+
+const publishedBooks = cv.books.filter((b) => b.status !== 'Forthcoming');
+const forthcomingBooks = cv.books.filter((b) => b.status === 'Forthcoming');
+
+const publishers = Array.from(new Set(cv.books.map((b) => b.publisher).filter(Boolean))).sort();
+const years = Array.from(
+  new Set(
+    cv.books
+      .map((b) => {
+        const m = b.publishedOn.match(/\b(20\d{2}|19\d{2})\b/);
+        return m ? m[1] : '';
+      })
+      .filter(Boolean)
+  )
+).sort((a, b) => Number(b) - Number(a));
+
+const categoryLabels: Record<string, string> = {
+  book: 'Authored / Co-authored Book',
+  'edited-volume': 'Edited Volume',
+  translation: 'Translation',
+  'journal-volume': 'Journal Volume (Janajati Darpan)',
+  contribution: 'Foreword / Introduction',
+  review: 'Book Review',
+  forthcoming: 'Forthcoming',
+};
+---
+
+<BaseLayout
+  title="Books & Related Works — Prof. Indranil Acharya"
+  description="Complete bibliography of books, edited volumes, translations, journal volumes, and forthcoming works by Prof. Indranil Acharya."
+  activeNav="books"
+>
+  <section class="hero" style="padding: 2.25rem 0 2rem;">
+    <div class="container">
+      <h1 class="hero-name" style="font-size: clamp(2rem, 3.5vw, 3rem);">Books &amp; Related Works</h1>
+      <p class="hero-intro" style="margin-bottom: 0;">
+        All 25 records from the Book Published table (books, edited volumes, translations, <em>Janajati Darpan</em> volumes, contributions, and a review) plus 4 forthcoming works as recorded on {cv.meta.recordDateDisplay}.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-band">
+    <div class="container">
+      <!-- Filter & View Controls -->
+      <div class="surface-card" style="margin-bottom: 1.5rem;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.75rem; align-items: end;">
+          <div>
+            <label for="bookSearch" style="display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem;">
+              Search title or ISBN
+            </label>
+            <input type="search" id="bookSearch" class="input-field" style="width: 100%;" placeholder="Search books..." />
+          </div>
+
+          <div>
+            <label for="bookCategory" style="display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem;">
+              Classification
+            </label>
+            <select id="bookCategory" class="select-field" style="width: 100%;">
+              <option value="ALL">All Classifications</option>
+              {Object.entries(categoryLabels).map(([k, label]) => (
+                <option value={k}>{label}</option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label for="bookYear" style="display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem;">
+              Year
+            </label>
+            <select id="bookYear" class="select-field" style="width: 100%;">
+              <option value="ALL">All Years</option>
+              {years.map((y) => (
+                <option value={y}>{y}</option>
+              ))}
+            </select>
+          </div>
+
+          <div>
+            <label for="bookPublisher" style="display: block; font-weight: 600; font-size: 0.9rem; margin-bottom: 0.3rem;">
+              Publisher
+            </label>
+            <select id="bookPublisher" class="select-field" style="width: 100%;">
+              <option value="ALL">All Publishers</option>
+              {publishers.map((p) => (
+                <option value={p}>{p}</option>
+              ))}
+            </select>
+          </div>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; margin-top: 1rem; padding-top: 0.85rem; border-top: 1px solid var(--rule-light);">
+          <div style="display: flex; gap: 0.65rem; align-items: center; flex-wrap: wrap;">
+            <span id="booksCount" style="font-weight: 700;">Showing {cv.books.length} of {cv.books.length} records</span>
+            <button type="button" class="btn btn-outline-light" id="clearBookFilters" style="min-height: 44px;">
+              Clear Filters
+            </button>
+          </div>
+
+          <div style="display: flex; gap: 0.5rem;" role="group" aria-label="View layout">
+            <button type="button" class="btn btn-primary" id="gridViewBtn" aria-pressed="true">Grid View</button>
+            <button type="button" class="btn btn-outline-light" id="listViewBtn" aria-pressed="false">List View</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Published Bookshelf -->
+      <h2 class="section-heading" style="margin-bottom: 1rem;">Published Works &amp; Records ({publishedBooks.length})</h2>
+      <div class="books-grid" id="booksGrid">
+        {publishedBooks.map((book, idx) => {
+          const yrMatch = book.publishedOn.match(/\b(20\d{2}|19\d{2})\b/);
+          const yr = yrMatch ? yrMatch[1] : '';
+          return (
+            <article
+              class="surface-card book-card-item"
+              data-title={book.title.toLowerCase()}
+              data-isbn={(book.isbn || '').toLowerCase()}
+              data-category={book.category}
+              data-year={yr}
+              data-publisher={book.publisher}
+            >
+              <div class="book-card-cover-slot">
+                <a href={`/books/${book.slug}/`} style="text-decoration: none; display: block;">
+                  <BookCoverTile
+                    title={book.title}
+                    publisher={book.publisher}
+                    role={book.role}
+                    publishedOn={book.publishedOn}
+                    category={book.category}
+                    cover={book.cover}
+                    coverAlt={book.coverAlt}
+                    index={idx}
+                  />
+                </a>
+              </div>
+              <div class="book-card-body">
+                <span class="badge-pill">{categoryLabels[book.category] || book.role}</span>
+                <h3 class="serif" style="font-size: 1.12rem; color: var(--bottle-green); margin-top: 0.5rem;">
+                  <a href={`/books/${book.slug}/`}>{book.title}</a>
+                </h3>
+                <p style="font-size: 0.92rem; margin: 0.35rem 0 0;">
+                  <strong>Role:</strong> {book.role}<br />
+                  <strong>Publisher:</strong> {book.publisher} ({book.publishedOn})
+                  {book.isbn && <><br /><strong>ISBN:</strong> {book.isbn}</>}
+                </p>
+                <div style="margin-top: 0.75rem;">
+                  <a
+                    class="btn btn-primary"
+                    href={`/books/${book.slug}/`}
+                    aria-label={`View Details for ${book.title}`}
+                  >
+                    View Details
+                  </a>
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+
+      <!-- Empty State -->
+      <div id="booksEmpty" class="surface-card" style="display: none; text-align: center; padding: 2rem; margin-top: 1rem;">
+        <p style="margin: 0 auto 1rem;">No books match the selected filters.</p>
+        <button type="button" class="btn btn-primary" id="emptyResetBtn">Reset Filters</button>
+      </div>
+
+      <!-- Forthcoming Section -->
+      <div style="margin-top: 2.5rem; padding-top: 1.75rem; border-top: 2px solid var(--antique-brass);">
+        <h2 class="section-heading">Forthcoming Works (as recorded on {cv.meta.recordDateDisplay})</h2>
+        <p>Listed in the Page 1 Academic Interest narrative as forthcoming as of 28 May 2026.</p>
+        <div class="books-grid" id="forthcomingGrid">
+          {forthcomingBooks.map((book, idx) => {
+            const yrMatch = book.publishedOn.match(/\b(20\d{2})\b/);
+            const yr = yrMatch ? yrMatch[1] : '';
+            return (
+              <article
+                class="surface-card book-card-item"
+                data-title={book.title.toLowerCase()}
+                data-isbn=""
+                data-category="forthcoming"
+                data-year={yr}
+                data-publisher={book.publisher}
+              >
+                <div class="book-card-cover-slot">
+                  <a href={`/books/${book.slug}/`} style="text-decoration: none; display: block;">
+                    <BookCoverTile
+                      title={book.title}
+                      publisher={book.publisher}
+                      role={book.role}
+                      publishedOn={book.publishedOn}
+                      category={book.category}
+                      cover={book.cover}
+                      coverAlt={book.coverAlt}
+                      index={idx + 1}
+                    />
+                  </a>
+                </div>
+                <div class="book-card-body">
+                  <span class="badge-pill">Forthcoming</span>
+                  <h3 class="serif" style="font-size: 1.12rem; color: var(--bottle-green); margin-top: 0.5rem;">
+                    <a href={`/books/${book.slug}/`}>{book.title}</a>
+                  </h3>
+                  <p style="font-size: 0.92rem; margin: 0.35rem 0 0;">
+                    <strong>Publisher:</strong> {book.publisher} ({book.publishedOn})
+                  </p>
+                  <div style="margin-top: 0.75rem;">
+                    <a
+                      class="btn btn-primary"
+                      href={`/books/${book.slug}/`}
+                      aria-label={`View Details for ${book.title}`}
+                    >
+                      View Details
+                    </a>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <style>
+    .books-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .book-card-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .books-grid.is-list {
+      grid-template-columns: 1fr;
+    }
+
+    .books-grid.is-list .book-card-item {
+      flex-direction: row;
+      align-items: start;
+    }
+
+    .books-grid.is-list .book-card-cover-slot {
+      width: 190px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 960px) {
+      .books-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .books-grid,
+      .books-grid.is-list .book-card-item {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+      }
+      .books-grid.is-list .book-card-cover-slot {
+        width: 100%;
+      }
+    }
+  </style>
+
+  <script>
+    const searchEl = document.getElementById('bookSearch') as HTMLInputElement | null;
+    const catEl = document.getElementById('bookCategory') as HTMLSelectElement | null;
+    const yearEl = document.getElementById('bookYear') as HTMLSelectElement | null;
+    const pubEl = document.getElementById('bookPublisher') as HTMLSelectElement | null;
+    const countEl = document.getElementById('booksCount');
+    const emptyEl = document.getElementById('booksEmpty');
+    const grids = [document.getElementById('booksGrid'), document.getElementById('forthcomingGrid')];
+    const items = Array.from(document.querySelectorAll('.book-card-item')) as HTMLElement[];
+
+    const gridBtn = document.getElementById('gridViewBtn');
+    const listBtn = document.getElementById('listViewBtn');
+
+    function setView(mode: 'grid' | 'list') {
+      grids.forEach((g) => g?.classList.toggle('is-list', mode === 'list'));
+      gridBtn?.setAttribute('aria-pressed', String(mode === 'grid'));
+      listBtn?.setAttribute('aria-pressed', String(mode === 'list'));
+      gridBtn?.classList.toggle('btn-primary', mode === 'grid');
+      gridBtn?.classList.toggle('btn-outline-light', mode !== 'grid');
+      listBtn?.classList.toggle('btn-primary', mode === 'list');
+      listBtn?.classList.toggle('btn-outline-light', mode !== 'list');
+    }
+
+    gridBtn?.addEventListener('click', () => setView('grid'));
+    listBtn?.addEventListener('click', () => setView('list'));
+
+    function applyFilters() {
+      const q = (searchEl?.value || '').trim().toLowerCase();
+      const cat = catEl?.value || 'ALL';
+      const yr = yearEl?.value || 'ALL';
+      const pub = pubEl?.value || 'ALL';
+
+      let visible = 0;
+      items.forEach((el) => {
+        const matchQ =
+          !q ||
+          (el.dataset.title || '').includes(q) ||
+          (el.dataset.isbn || '').includes(q);
+        const matchCat = cat === 'ALL' || el.dataset.category === cat;
+        const matchYr = yr === 'ALL' || el.dataset.year === yr;
+        const matchPub = pub === 'ALL' || el.dataset.publisher === pub;
+        const show = matchQ && matchCat && matchYr && matchPub;
+        el.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+
+      if (countEl) countEl.textContent = `Showing ${visible} of ${items.length} records`;
+      if (emptyEl) emptyEl.style.display = visible === 0 ? 'block' : 'none';
+
+      const params = new URLSearchParams();
+      if (q) params.set('q', q);
+      if (cat !== 'ALL') params.set('cat', cat);
+      if (yr !== 'ALL') params.set('year', yr);
+      if (pub !== 'ALL') params.set('pub', pub);
+      const qs = params.toString();
+      history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname);
+    }
+
+    // Restore from URL
+    const initParams = new URLSearchParams(window.location.search);
+    if (searchEl && initParams.get('q')) searchEl.value = initParams.get('q') || '';
+    if (catEl && initParams.get('cat')) catEl.value = initParams.get('cat') || 'ALL';
+    if (yearEl && initParams.get('year')) yearEl.value = initParams.get('year') || 'ALL';
+    if (pubEl && initParams.get('pub')) pubEl.value = initParams.get('pub') || 'ALL';
+
+    [searchEl, catEl, yearEl, pubEl].forEach((el) => {
+      el?.addEventListener('input', applyFilters);
+      el?.addEventListener('change', applyFilters);
+    });
+
+    function resetAll() {
+      if (searchEl) searchEl.value = '';
+      if (catEl) catEl.value = 'ALL';
+      if (yearEl) yearEl.value = 'ALL';
+      if (pubEl) pubEl.value = 'ALL';
+      applyFilters();
+    }
+
+    document.getElementById('clearBookFilters')?.addEventListener('click', resetAll);
+    document.getElementById('emptyResetBtn')?.addEventListener('click', resetAll);
+
+    applyFilters();
+  </script>
+</BaseLayout>
