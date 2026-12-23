@@ -54,7 +54,7 @@ const hasBuyLinks = Array.isArray(book.buyLinks) && book.buyLinks.length > 0;
         <!-- Right: Full Metadata & Purchase Action -->
         <div class="surface-card">
           <span class="badge-pill">{book.status === 'Forthcoming' ? 'Forthcoming' : book.role}</span>
-          <h1 class="serif" style="font-size: clamp(1.65rem, 3vw, 2.35rem); color: var(--bottle-green); margin: 0.65rem 0 0.85rem;">
+          <h1 class="serif" style="font-size: clamp(1.65rem, 3vw, 2.35rem); color: var(--charcoal-green); margin: 0.65rem 0 0.85rem;">
             {book.title}
           </h1>
 
@@ -134,7 +134,7 @@ const hasBuyLinks = Array.isArray(book.buyLinks) && book.buyLinks.length > 0;
 
         {(book.documentUrl || (book.sourceUrls && book.sourceUrls.length > 0)) && (
           <div style="margin-top: 1rem; padding-top: 0.85rem; border-top: 1px solid var(--rule-light);">
-            <h3 class="serif" style="font-size: 1.05rem; color: var(--bottle-green); margin-bottom: 0.5rem;">
+            <h3 class="serif" style="font-size: 1.05rem; color: var(--charcoal-green); margin-bottom: 0.5rem;">
               Related Documents &amp; Links
             </h3>
             <ul style="margin: 0; padding-left: 1.25rem;">
@@ -165,7 +165,7 @@ const hasBuyLinks = Array.isArray(book.buyLinks) && book.buyLinks.length > 0;
   <div class="modal-backdrop" id="bookCoverModal" role="dialog" aria-modal="true" aria-labelledby="bookCoverModalTitle">
     <div class="modal-panel" style="width: min(520px, 100%);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.85rem;">
-        <h2 id="bookCoverModalTitle" class="serif" style="color: var(--bottle-green); font-size: 1.2rem;">
+        <h2 id="bookCoverModalTitle" class="serif" style="color: var(--charcoal-green); font-size: 1.2rem;">
           {book.title}
         </h2>
         <button type="button" class="btn btn-primary" id="closeBookCoverModal">Close</button>
@@ -206,7 +206,7 @@ const hasBuyLinks = Array.isArray(book.buyLinks) && book.buyLinks.length > 0;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.05em;
-      color: var(--bottle-green);
+      color: var(--charcoal-green);
     }
 
     .meta-dl dd {
